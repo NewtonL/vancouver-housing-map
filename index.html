@@ -279,10 +279,13 @@
 <script src="data/properties-data.js"></script>
 <script>
 const BC_INFO_URL = (oid) => `https://www.bcassessment.ca/Property/Info/${oid}`;
+const MAX_PINS_PER_AREA = 8;
 
 let allProperties = [];
 let activeMetric = 'yoy_1y_pct';
 let activeType = 'all';
+let focusedOid = null;
+let tempMarker = null;
 
 const map = L.map('map', { zoomControl: true }).setView([49.20, -122.98], 11);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
@@ -381,6 +384,78 @@ function groupBy(items, keyFn) {
     return mapObj;
 }
 
+function selectSpreadSubset(props, maxCount) {
+    const pinned = props.filter((p) => p.lat !== null && p.lon !== null);
+    if (pinned.length <= maxCount) return pinned;
+
+    // Farthest-point sampling: deterministic, evenly spaced dots across the area
+    const sorted = [...pinned].sort((a, b) => a.oid.localeCompare(b.oid));
+    const chosen = [sorted[0]];
+    const remaining = sorted.slice(1);
+
+    const distSq = (a, b) => {
+        const dy = a.lat - b.lat;
+        const dx = (a.lon - b.lon) * Math.cos((a.lat * Math.PI) / 180);
+        return dx * dx + dy * dy;
+    };
+
+    while (chosen.length < maxCount && remaining.length) {
+        let bestIdx = 0;
+        let bestMinDist = -1;
+        for (let i = 0; i < remaining.length; i++) {
+            const cand = remaining[i];
+            let minD = Infinity;
+            for (const c of chosen) {
+                const d = distSq(cand, c);
+                if (d < minD) minD = d;
+            }
+            if (minD > bestMinDist) {
+                bestMinDist = minD;
+                bestIdx = i;
+            }
+        }
+        chosen.push(remaining.splice(bestIdx, 1)[0]);
+    }
+    return chosen;
+}
+
+function buildPopupHtml(p) {
+    const sizeStr = p.living_area_sqft ? `${p.living_area_sqft.toLocaleString()} sqft (${p.size_bucket})` : '—';
+    return `
+        <div class="popup-title">${p.address}</div>
+        <div style="font-size:11px;color:rgba(248,250,252,0.7);">${p.area} • ${p.property_type}</div>
+        <div class="popup-grid">
+            <span class="popup-key">Assessed Value</span><span><b>${fmtMoney(p.total_value)}</b></span>
+            <span class="popup-key">1Y YoY</span><span>${fmtPct(p.yoy_1y_pct)}</span>
+            <span class="popup-key">5Y Change</span><span>${fmtPct(p.yoy_5y_pct)}</span>
+            <span class="popup-key">10Y Change</span><span>${fmtPct(p.yoy_10y_pct)}</span>
+            <span class="popup-key">Size</span><span>${sizeStr}</span>
+            <span class="popup-key">Year Built</span><span>${p.year_built ?? '—'}</span>
+            <span class="popup-key">Type Detail</span><span>${p.description || '—'}</span>
+        </div>
+        <a class="popup-btn" href="${BC_INFO_URL(p.oid)}" target="_blank" rel="noopener noreferrer">
+            Open on BC Assessment ↗
+        </a>
+    `;
+}
+
+function createPropertyMarker(p) {
+    const val = p[activeMetric];
+    const color = colorForPct(val);
+    const marker = L.circleMarker([p.lat, p.lon], {
+        radius: 7,
+        fillColor: color,
+        color: '#ffffff',
+        weight: 1.8,
+        opacity: 1,
+        fillOpacity: 0.92
+    }).addTo(markerLayer);
+    marker.bindTooltip(`${p.address} • ${fmtPct(val)}`, { direction: 'top', offset: [0, -6] });
+    marker.bindPopup(buildPopupHtml(p));
+    markerByOid.set(p.oid, marker);
+    return marker;
+}
+
 function render() {
     polygonLayer.clearLayers();
     labelLayer.clearLayers();
@@ -391,8 +466,24 @@ function render() {
     const byArea = groupBy(filtered, (p) => p.area);
     const byMuni = groupBy(filtered, (p) => normalizeMunicipality(p.municipality));
 
-    const pinnedCount = filtered.filter((p) => p.lat !== null && p.lon !== null).length;
-    document.getElementById('badge-count').textContent = `${filtered.length} properties (${pinnedCount} pinned)`;
+    // Choose an evenly spread subset of pins per area for the map
+    const visiblePins = [];
+    const visibleOids = new Set();
+    for (const props of byArea.values()) {
+        for (const p of selectSpreadSubset(props, MAX_PINS_PER_AREA)) {
+            visiblePins.push(p);
+            visibleOids.add(p.oid);
+        }
+    }
+    if (focusedOid && !visibleOids.has(focusedOid)) {
+        const fp = filtered.find((p) => p.oid === focusedOid && p.lat !== null && p.lon !== null);
+        if (fp) {
+            visiblePins.push(fp);
+            visibleOids.add(fp.oid);
+        }
+    }
+
+    document.getElementById('badge-count').textContent = `${filtered.length} properties (${visiblePins.length} pins shown)`;
     document.getElementById('badge-areas').textContent = `${byArea.size} areas`;
 
     const metricLabels = {
@@ -460,39 +551,9 @@ function render() {
         });
     }
 
-    // 2. Highlighted sampled property markers with direct BC Assessment links
-    for (const p of filtered) {
-        if (p.lat === null || p.lon === null) continue;
-        const val = p[activeMetric];
-        const color = colorForPct(val);
-        const marker = L.circleMarker([p.lat, p.lon], {
-            radius: 7,
-            fillColor: color,
-            color: '#ffffff',
-            weight: 1.8,
-            opacity: 1,
-            fillOpacity: 0.92
-        }).addTo(markerLayer);
-
-        const sizeStr = p.living_area_sqft ? `${p.living_area_sqft.toLocaleString()} sqft (${p.size_bucket})` : '—';
-        marker.bindTooltip(`${p.address} • ${fmtPct(val)}`, { direction: 'top', offset: [0, -6] });
-        marker.bindPopup(`
-            <div class="popup-title">${p.address}</div>
-            <div style="font-size:11px;color:rgba(248,250,252,0.7);">${p.area} • ${p.property_type}</div>
-            <div class="popup-grid">
-                <span class="popup-key">Assessed Value</span><span><b>${fmtMoney(p.total_value)}</b></span>
-                <span class="popup-key">1Y YoY</span><span>${fmtPct(p.yoy_1y_pct)}</span>
-                <span class="popup-key">5Y Change</span><span>${fmtPct(p.yoy_5y_pct)}</span>
-                <span class="popup-key">10Y Change</span><span>${fmtPct(p.yoy_10y_pct)}</span>
-                <span class="popup-key">Size</span><span>${sizeStr}</span>
-                <span class="popup-key">Year Built</span><span>${p.year_built ?? '—'}</span>
-                <span class="popup-key">Type Detail</span><span>${p.description || '—'}</span>
-            </div>
-            <a class="popup-btn" href="${BC_INFO_URL(p.oid)}" target="_blank" rel="noopener noreferrer">
-                Open on BC Assessment ↗
-            </a>
-        `);
-        markerByOid.set(p.oid, marker);
+    // 2. Highlighted subset of evenly spread property markers with direct BC Assessment links
+    for (const p of visiblePins) {
+        createPropertyMarker(p);
     }
 
     // 3. Sidebar list grouped by area (sorted by avg change desc)
@@ -544,7 +605,29 @@ function render() {
                 </div>
             `;
             row.addEventListener('click', () => {
-                const m = markerByOid.get(p.oid);
+                // Remove any previous temporary pin for a non-subset property
+                if (tempMarker) {
+                    markerLayer.removeLayer(tempMarker);
+                    if (focusedOid) markerByOid.delete(focusedOid);
+                    tempMarker = null;
+                    focusedOid = null;
+                }
+                let m = markerByOid.get(p.oid);
+                if (!m && p.lat !== null && p.lon !== null) {
+                    focusedOid = p.oid;
+                    m = createPropertyMarker(p);
+                    tempMarker = m;
+                    const createdMarker = m;
+                    const createdOid = p.oid;
+                    createdMarker.once('popupclose', () => {
+                        if (tempMarker === createdMarker) {
+                            markerLayer.removeLayer(createdMarker);
+                            markerByOid.delete(createdOid);
+                            tempMarker = null;
+                            focusedOid = null;
+                        }
+                    });
+                }
                 if (m) {
                     map.setView(m.getLatLng(), Math.max(map.getZoom(), 14));
                     m.openPopup();
