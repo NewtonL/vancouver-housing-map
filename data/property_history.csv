@@ -1,0 +1,901 @@
+oid,area_id,area,municipality,property_type,living_area_sqft,size_bucket,year,value,yoy_pct,jurisdiction_yoy_pct
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2018,654000,25,7
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2019,719000,10,2
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2020,611000,-15,-10
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2021,632000,3,3
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2022,707000,12,13
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2023,768000,9,11
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2024,805000,5,3
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2025,793000,-1,1
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2026,766000,-3,-5
+QTAwMDAzVlU5OA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,995,900+ sqft,2027,684000,-11,-9
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2018,495000,14,7
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2019,571000,15,2
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2020,510000,-11,-10
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2021,528000,4,3
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2022,637000,21,13
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2023,683000,7,11
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2024,710000,4,3
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2025,688000,-3,1
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2026,678000,-1,-5
+RDAwMDAxN0ZKRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,858,600-899 sqft,2027,595000,-12,-9
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2018,618000,14,7
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2019,715000,16,2
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2020,607000,-15,-10
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2021,628000,3,3
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2022,706000,12,13
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2023,762000,8,11
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2024,749000,-2,3
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2025,730000,-3,1
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2026,748000,2,-5
+RDAwMDAyQ0xaRw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,959,900+ sqft,2027,671000,-10,-9
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2018,,,
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2019,,,
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2020,477000,,-10
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2021,426000,-11,3
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2022,525000,23,13
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2023,573000,9,11
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2024,557000,-3,3
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2025,522000,-6,1
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2026,469000,-10,-5
+RDAwMDFOQ1k1Rw==,bby-brentwood,Brentwood / North Burnaby,Burnaby,condo,547,<600 sqft,2027,434000,-7,-9
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2018,1823000,1,7
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2019,1772000,-3,2
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2020,1659000,-6,-10
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2021,1603000,-3,3
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2022,2007000,25,13
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2023,2240000,12,11
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2024,2374000,6,3
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2025,2417000,2,1
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2026,2316000,-4,-5
+QTAwMDAzVk1IQQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,3838,3000+ sqft,2027,2160000,-7,-9
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2018,1537000,2,7
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2019,1460000,-5,2
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2020,1369000,-6,-10
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2021,1423000,4,3
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2022,1774000,25,13
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2023,1946000,10,11
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2024,2014000,3,3
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2025,2095000,4,1
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2026,1948000,-7,-5
+QTAwMDAzVkxYOQ==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2290,2000-2999 sqft,2027,1758000,-10,-9
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2018,1490000,1,7
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2019,1403000,-6,2
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2020,1328000,-5,-10
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2021,1412000,6,3
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2022,1716000,22,13
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2023,1926000,12,11
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2024,1930000,0,3
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2025,2017000,5,1
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2026,1878000,-7,-5
+QTAwMDAzVlFLMg==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2424,2000-2999 sqft,2027,1747000,-7,-9
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2018,1554000,9,7
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2019,1499000,-4,2
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2020,1411000,-6,-10
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2021,1553000,10,3
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2022,1918000,24,13
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2023,2054000,7,11
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2024,2166000,5,3
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2025,2255000,4,1
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2026,2114000,-6,-5
+RDAwMDA0RUdVRA==,bby-brentwood,Brentwood / North Burnaby,Burnaby,house,2214,2000-2999 sqft,2027,1927000,-9,-9
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2018,486000,28,7
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2019,588000,21,2
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2020,505000,-14,-10
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2021,514000,2,3
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2022,546000,6,13
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2023,574000,5,11
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2024,600000,5,3
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2025,600000,0,1
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2026,582000,-3,-5
+QTAwMDAzVzhYMQ==,bby-metrotown,Metrotown,Burnaby,condo,763,600-899 sqft,2027,503000,-14,-9
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2018,777000,,7
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2019,775000,0,2
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2020,689000,-11,-10
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2021,701000,2,3
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2022,791000,13,13
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2023,869000,10,11
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2024,885000,2,3
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2025,843000,-5,1
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2026,782000,-7,-5
+RDAwMDEzQlU5Tg==,bby-metrotown,Metrotown,Burnaby,condo,737,600-899 sqft,2027,705000,-10,-9
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2018,,,
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2019,,,
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2020,,,
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2021,,,
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2022,807000,,13
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2023,882000,9,11
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2024,840000,-5,3
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2025,857000,2,1
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2026,746000,-13,-5
+RDAwMDFTVTVMSg==,bby-metrotown,Metrotown,Burnaby,condo,802,600-899 sqft,2027,710000,-5,-9
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2018,2492000,53,7
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2019,2373000,-5,2
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2020,2178000,-8,-10
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2021,2288000,5,3
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2022,2443000,7,13
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2023,2613000,7,11
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2024,2802000,7,3
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2025,2901000,4,1
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2026,2758000,-5,-5
+QTAwMDAzV0NWRA==,bby-metrotown,Metrotown,Burnaby,house,3966,3000+ sqft,2027,2471000,-10,-9
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2018,1867000,-4,7
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2019,1833000,-2,2
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2020,1659000,-9,-10
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2021,1729000,4,3
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2022,1992000,15,13
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2023,2216000,11,11
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2024,2330000,5,3
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2025,2422000,4,1
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2026,2293000,-5,-5
+QTAwMDAzV0RTVg==,bby-metrotown,Metrotown,Burnaby,house,3551,3000+ sqft,2027,2021000,-12,-9
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2018,1195300,-1,7
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2019,1182300,-1,2
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2020,1029600,-13,-10
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2021,1114400,8,3
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2022,1364400,22,13
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2023,1480700,9,11
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2024,1478800,0,3
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2025,1556900,5,1
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2026,1475300,-5,-5
+QTAwMDAzV0VHQw==,bby-metrotown,Metrotown,Burnaby,house,1448,<2000 sqft,2027,1270500,-14,-9
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2018,485000,17,7
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2019,525000,8,2
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2020,486000,-7,-10
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2021,464000,-5,3
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2022,481000,4,13
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2023,539000,12,11
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2024,517000,-4,3
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2025,523000,1,1
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2026,506000,-3,-5
+RDAwMDBRRkVaNg==,bby-metrotown,Metrotown,Burnaby,townhouse,509,<1400 sqft,2027,480000,-5,-9
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2018,615000,15,10
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2019,631000,3,4
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2020,599000,-5,-10
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2021,679000,13,5
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2022,727000,7,20
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2023,805000,11,11
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2024,804000,0,3
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2025,817000,2,1
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2026,739000,-10,-5
+RDAwMDA1NkRVTg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1001,900+ sqft,2027,712000,-4,-8
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2018,388000,24,10
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2019,438000,13,4
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2020,397000,-9,-10
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2021,407000,3,5
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2022,451000,11,20
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2023,489000,8,11
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2024,521000,7,3
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2025,495000,-5,1
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2026,478000,-3,-5
+RDAwMDBIM1VXMQ==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,516,<600 sqft,2027,375000,-22,-8
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2018,1204000,26,10
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2019,1409000,17,4
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2020,1217000,-14,-10
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2021,1310000,8,5
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2022,1482000,13,20
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2023,1412000,-5,11
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2024,1437000,2,3
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2025,1430000,0,1
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2026,1434000,0,-5
+RDAwMDBXMkFIMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,1318,900+ sqft,2027,1123000,-22,-8
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2018,550000,20,10
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2019,622000,13,4
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2020,564000,-9,-10
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2021,607000,8,5
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2022,649000,7,20
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2023,731000,13,11
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2024,726000,-1,3
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2025,695000,-4,1
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2026,671000,-3,-5
+RDAwMDBYQ1RBWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,condo,786,600-899 sqft,2027,598000,-11,-8
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2018,908100,5,11
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2019,961100,6,6
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2020,872000,-9,-9
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2021,925300,6,6
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2022,1195800,29,25
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2023,1288300,8,13
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2024,1364400,6,3
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2025,1375300,1,1
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2026,1350300,-2,-4
+QTAwMDAzVjJMMg==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,2069,2000-2999 sqft,2027,1249400,-7,-9
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2018,3787400,20,17
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2019,3939800,4,11
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2020,3363800,-15,-3
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2021,3609900,7,0
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2022,4300900,19,18
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2023,4615000,7,54
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2024,4808000,4,-20
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2025,4888000,2,-2
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2026,4744000,-3,0
+QTAwMDAzWEY2Ng==,coq-town-centre,Coquitlam Town Centre,Coquitlam,house,,unknown,2027,4473000,-6,-5
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2018,884000,-1,10
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2019,899000,2,4
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2020,812000,-10,-10
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2021,880000,8,5
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2022,1082000,23,20
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2023,1165000,8,11
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2024,1251000,7,3
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2025,1244000,-1,1
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2026,1164000,-6,-5
+RDAwMDAyOEtVWA==,coq-town-centre,Coquitlam Town Centre,Coquitlam,townhouse,1715,1400-1999 sqft,2027,1077000,-7,-8
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2018,996200,-3,3
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2019,1055000,6,2
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2020,823500,-22,-8
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2021,959300,16,6
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2022,1141300,19,28
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2023,1284000,12,11
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2024,1221900,-5,-1
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2025,1228200,1,1
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2026,1189900,-3,-4
+QTAwMDA1Vk4xSA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2866,2000-2999 sqft,2027,1107100,-7,-7
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2018,886300,2,3
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2019,895900,1,2
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2020,837600,-7,-8
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2021,824300,-2,6
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2022,1123000,36,28
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2023,1222500,9,11
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2024,1236900,1,-1
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2025,1244700,1,1
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2026,1209200,-3,-4
+QTAwMDA1VlVVMA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,1615,<2000 sqft,2027,1108300,-8,-7
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2018,871500,3,3
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2019,884600,2,2
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2020,826600,-7,-8
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2021,817600,-1,6
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2022,1107200,35,28
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2023,1234700,12,11
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2024,1251200,1,-1
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2025,1267000,1,1
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2026,1227300,-3,-4
+QTAwMDA1VlZDQQ==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2080,2000-2999 sqft,2027,1126000,-8,-7
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2018,1180000,4,3
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2019,1159000,-2,2
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2020,1056000,-9,-8
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2021,1191000,13,6
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2022,1493000,25,28
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2023,1625000,9,11
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2024,1650000,2,-1
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2025,1676000,2,1
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2026,1662000,-1,-4
+RDAwMDA1QTE1SA==,dlt-ladner-tsawwassen,Delta (Ladner / Tsawwassen),Delta,house,2472,2000-2999 sqft,2027,1520000,-9,-7
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2018,261000,31,19
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2019,329000,26,14
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2020,304000,-8,-4
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2021,310000,2,2
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2022,389000,25,27
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2023,473000,22,16
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2024,497000,5,-1
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2025,496000,0,0
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2026,473000,-5,-6
+QTAwMDBGNDJFVw==,lng-willoughby,Langley,Langley,condo,863,600-899 sqft,2027,404000,-15,-9
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2018,955000,19,17
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2019,1051000,10,8
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2020,915000,-13,-5
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2021,956000,4,6
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2022,1321000,38,30
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2023,1443000,9,11
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2024,1470000,2,0
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2025,1454000,-1,0
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2026,1399000,-4,-3
+QTAwMDBGNTFUWA==,lng-willoughby,Langley,Langley,house,3389,3000+ sqft,2027,1276000,-9,-8
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2018,696000,17,17
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2019,765000,10,8
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2020,735000,-4,-5
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2021,784000,7,6
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2022,900000,15,30
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2023,1031000,15,11
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2024,1027000,0,0
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2025,1019000,-1,0
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2026,1000000,-2,-3
+RDAwMDBHUkJZNQ==,lng-willoughby,Langley,Langley,townhouse,1647,1400-1999 sqft,2027,924000,-8,-8
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2018,900000,19,10
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2019,922000,2,4
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2020,833000,-10,-7
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2021,848000,2,4
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2022,895000,6,15
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2023,1000000,12,9
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2024,988000,-1,0
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2025,1013000,3,-1
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2026,976000,-4,-4
+RDAwMDA1Q1I1Qw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,948,900+ sqft,2027,889000,-9,-6
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2018,647000,25,10
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2019,670000,4,4
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2020,607000,-9,-7
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2021,615000,1,4
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2022,686000,12,15
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2023,761000,11,9
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2024,751000,-1,0
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2025,751000,0,-1
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2026,724000,-4,-4
+RDAwMDAxOEJKVw==,nvn-lonsdale,North Vancouver,North Vancouver,condo,701,600-899 sqft,2027,717000,-1,-6
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2018,750000,,10
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2019,799000,7,4
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2020,688000,-14,-7
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2021,706000,3,4
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2022,736000,4,15
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2023,821000,12,9
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2024,816000,-1,0
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2025,794000,-3,-1
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2026,751000,-5,-4
+RDAwMDEzUVMySA==,nvn-lonsdale,North Vancouver,North Vancouver,condo,634,600-899 sqft,2027,707000,-6,-6
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2018,1589800,2,10
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2019,1510700,-5,4
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2020,1334100,-12,-7
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2021,1454600,9,4
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2022,1753700,21,15
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2023,1922400,10,9
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2024,1944700,1,0
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2025,1945500,0,-1
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2026,1896000,-3,-4
+QTAwMDAyN044Sw==,nvn-lonsdale,North Vancouver,North Vancouver,house,3155,3000+ sqft,2027,1717000,-9,-6
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2018,1592000,2,10
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2019,1516000,-5,4
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2020,1343000,-11,-7
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2021,1463000,9,4
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2022,1789000,22,15
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2023,1960000,10,9
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2024,1971000,1,0
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2025,1963000,0,-1
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2026,1914000,-2,-4
+QTAwMDAyN05VRQ==,nvn-lonsdale,North Vancouver,North Vancouver,house,2449,2000-2999 sqft,2027,1703800,-11,-6
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2018,1393000,5,10
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2019,1338000,-4,4
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2020,1167000,-13,-7
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2021,1255000,8,4
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2022,1564000,25,15
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2023,1686000,8,9
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2024,1758000,4,0
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2025,1713000,-3,-1
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2026,1579000,-8,-4
+QTAwMDAyN1FWUA==,nvn-lonsdale,North Vancouver,North Vancouver,house,2260,2000-2999 sqft,2027,1504900,-5,-6
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2018,1951000,5,10
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2019,1970000,1,4
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2020,1828000,-7,-7
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2021,1952000,7,4
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2022,2303000,18,15
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2023,2436000,6,9
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2024,2489000,2,0
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2025,2525000,1,-1
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2026,2545000,1,-4
+RDAwMDBWQjVCVA==,nvn-lonsdale,North Vancouver,North Vancouver,house,3200,3000+ sqft,2027,2372000,-7,-6
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2018,280800,43,12
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2019,376100,34,9
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2020,348100,-7,-7
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2021,361300,4,3
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2022,391900,8,13
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2023,462800,18,11
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2024,490800,6,2
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2025,495300,1,0
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2026,474100,-4,-3
+QTAwMDAzVU5XNg==,nwm-downtown,New Westminster,New Westminster,condo,973,900+ sqft,2027,428200,-10,-10
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2018,467000,48,12
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2019,508000,9,9
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2020,515000,1,-7
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2021,553000,7,3
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2022,521000,-6,13
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2023,622000,19,11
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2024,627000,1,2
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2025,625000,0,0
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2026,586000,-6,-3
+QTAwMDAzVUdITA==,nwm-downtown,New Westminster,New Westminster,condo,944,900+ sqft,2027,521000,-11,-10
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2018,347000,21,12
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2019,430000,24,9
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2020,375000,-13,-7
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2021,372000,-1,3
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2022,404000,9,13
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2023,463000,15,11
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2024,480000,4,2
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2025,444000,-8,0
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2026,467000,5,-3
+QTAwMDAzVUo4VQ==,nwm-downtown,New Westminster,New Westminster,condo,719,600-899 sqft,2027,399000,-15,-10
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2018,581000,15,12
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2019,680000,17,9
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2020,616000,-9,-7
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2021,607000,-1,3
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2022,732000,21,13
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2023,801000,9,11
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2024,843000,5,2
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2025,808000,-4,0
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2026,696000,-14,-3
+RDAwMDBCSFNHRA==,nwm-downtown,New Westminster,New Westminster,condo,1151,900+ sqft,2027,585000,-16,-10
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2018,1292000,-2,12
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2019,1428000,11,9
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2020,1268000,-11,-7
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2021,1314000,4,3
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2022,1574000,20,13
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2023,1648000,5,11
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2024,1735000,5,2
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2025,1741000,0,0
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2026,1822000,5,-3
+QTAwMDAzVU5MMw==,nwm-downtown,New Westminster,New Westminster,house,2579,2000-2999 sqft,2027,1563000,-14,-10
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2018,1222400,-7,12
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2019,1340700,10,9
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2020,1176100,-12,-7
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2021,1365300,16,3
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2022,1590100,16,13
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2023,1662000,5,11
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2024,1803000,8,2
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2025,1810000,0,0
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2026,1907000,5,-3
+QTAwMDAzVVFTUg==,nwm-downtown,New Westminster,New Westminster,house,2899,2000-2999 sqft,2027,1657000,-13,-10
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2018,1129000,0,12
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2019,1115000,-1,9
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2020,1073000,-4,-7
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2021,1108000,3,3
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2022,1439000,30,13
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2023,1611000,12,11
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2024,1590000,-1,2
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2025,1602000,1,0
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2026,1669000,4,-3
+QTAwMDAzVVQ2NA==,nwm-downtown,New Westminster,New Westminster,house,2083,2000-2999 sqft,2027,1496000,-10,-10
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2018,1148000,10,12
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2019,1129000,-2,9
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2020,866000,-23,-7
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2021,1140000,32,3
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2022,1267000,11,13
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2023,1431000,13,11
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2024,1437000,0,2
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2025,1527000,6,0
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2026,1580000,3,-3
+QTAwMDAzVVVOTg==,nwm-downtown,New Westminster,New Westminster,house,2681,2000-2999 sqft,2027,1462000,-7,-10
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2018,543000,16,9
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2019,567000,4,8
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2020,573000,1,-8
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2021,598000,4,3
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2022,648000,8,22
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2023,725000,12,11
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2024,732000,1,1
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2025,752000,3,1
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2026,718000,-5,-4
+QTAwMDAzVkpUNQ==,pmd-suter-brook,Port Moody,Port Moody,condo,1050,900+ sqft,2027,670000,-7,-8
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2018,549000,18,9
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2019,664000,21,8
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2020,627000,-6,-8
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2021,592000,-6,3
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2022,681000,15,22
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2023,778000,14,11
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2024,744000,-4,1
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2025,766000,3,1
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2026,737000,-4,-4
+RDAwMDAyTkNHUw==,pmd-suter-brook,Port Moody,Port Moody,condo,940,900+ sqft,2027,686000,-7,-8
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2018,1065000,17,9
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2019,1214000,14,8
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2020,1155000,-5,-8
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2021,1106000,-4,3
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2022,1320000,19,22
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2023,1549000,17,11
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2024,1427000,-8,1
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2025,1519000,6,1
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2026,1481000,-2,-4
+RDAwMDAxRURYQw==,pmd-suter-brook,Port Moody,Port Moody,townhouse,1606,1400-1999 sqft,2027,1442000,-3,-8
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2018,,,
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2019,,,
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2020,,,
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2021,,,
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2022,620000,,16
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2023,662000,7,8
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2024,657000,-1,3
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2025,665000,1,1
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2026,628000,-6,-7
+RDAwMDFTNU1ZRw==,rmd-city-centre,Richmond City Centre,Richmond,condo,546,<600 sqft,2027,564000,-10,-9
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2018,504000,21,7
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2019,517000,3,2
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2020,474000,-8,-11
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2021,482000,2,3
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2022,619000,28,16
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2023,707000,14,8
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2024,698000,-1,3
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2025,771000,10,1
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2026,713000,-8,-7
+QTAwMDA1WEMyVA==,rmd-steveston,Steveston,Richmond,condo,802,600-899 sqft,2027,645000,-10,-9
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2018,997000,20,7
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2019,1021000,2,2
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2020,888000,-13,-11
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2021,900000,1,3
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2022,945000,5,16
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2023,1107000,17,8
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2024,1081000,-2,3
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2025,1257000,16,1
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2026,1124000,-11,-7
+RDAwMDAxWFhHOQ==,rmd-steveston,Steveston,Richmond,condo,1392,900+ sqft,2027,1021000,-9,-9
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2018,1461000,1,7
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2019,1658000,13,2
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2020,1396000,-16,-11
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2021,1515000,9,3
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2022,1829000,21,16
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2023,2012000,10,8
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2024,1971000,-2,3
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2025,1947000,-1,1
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2026,1872000,-4,-7
+QTAwMDA1WEEwUQ==,rmd-steveston,Steveston,Richmond,house,3166,3000+ sqft,2027,1652000,-12,-9
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2018,1618000,-1,7
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2019,1572000,-3,2
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2020,1412000,-10,-11
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2021,1504000,7,3
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2022,1792000,19,16
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2023,1855000,4,8
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2024,1962000,6,3
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2025,2014000,3,1
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2026,1825000,-9,-7
+RDAwMDA1RUJVUQ==,rmd-steveston,Steveston,Richmond,house,2498,2000-2999 sqft,2027,1638000,-10,-9
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2018,,,
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2019,1261100,,2
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2020,1470000,17,-11
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2021,1781000,21,3
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2022,1988000,12,16
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2023,2153000,8,8
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2024,2249000,4,3
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2025,2260000,0,1
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2026,2203000,-3,-7
+RDAwMDFDOUdMVA==,rmd-steveston,Steveston,Richmond,house,2151,2000-2999 sqft,2027,1990000,-10,-9
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2018,634000,11,7
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2019,674000,6,2
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2020,620000,-8,-11
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2021,632000,2,3
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2022,749000,19,16
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2023,849000,13,8
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2024,907000,7,3
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2025,918000,1,1
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2026,850000,-7,-7
+RDAwMDA0UVdCUQ==,rmd-steveston,Steveston,Richmond,townhouse,1001,<1400 sqft,2027,762000,-10,-9
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2018,391000,29,11
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2019,522000,34,6
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2020,470000,-10,-4
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2021,477000,1,4
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2022,531000,11,28
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2023,624000,18,13
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2024,653000,5,1
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2025,639000,-2,-2
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2026,565000,-12,-6
+RDAwMDBGQlRUUQ==,sry-city-centre,Surrey City Centre,Surrey,condo,924,900+ sqft,2027,501000,-11,-10
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2018,495400,39,11
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2019,541300,9,6
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2020,579600,7,-4
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2021,591800,2,4
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2022,670300,13,28
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2023,777400,16,13
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2024,812600,5,1
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2025,806300,-1,-2
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2026,775200,-4,-6
+QTAwMDA3NjlLMg==,sry-city-centre,Surrey City Centre,Surrey,townhouse,1529,1400-1999 sqft,2027,700400,-10,-10
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2018,406000,36,11
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2019,462000,14,6
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2020,424000,-8,-4
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2021,423000,0,4
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2022,482000,14,28
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2023,586000,22,13
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2024,612000,4,1
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2025,608000,-1,-2
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2026,587000,-3,-6
+QTAwMDA3NlA0Tg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,954,900+ sqft,2027,530000,-10,-10
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2018,601000,24,11
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2019,643000,7,6
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2020,592000,-8,-4
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2021,627000,6,4
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2022,658000,5,28
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2023,818000,24,13
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2024,765000,-6,1
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2025,756000,-1,-2
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2026,710000,-6,-6
+RDAwMDBSSjIxUw==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,condo,1002,900+ sqft,2027,668000,-6,-10
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2018,657700,13,11
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2019,709700,8,6
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2020,1091000,54,-4
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2021,1048000,-4,4
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2022,1232000,18,28
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2023,1275000,3,13
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2024,986000,-23,1
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2025,986000,0,-2
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2026,932000,-5,-6
+QTAwMDA3NVVZWg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,2034,2000-2999 sqft,2027,606000,-35,-10
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2018,754100,5,11
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2019,806200,7,6
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2020,742300,-8,-4
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2021,813300,10,4
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2022,1141500,40,28
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2023,1309500,15,13
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2024,1275200,-3,1
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2025,1278100,0,-2
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2026,1188600,-7,-6
+RDAwMDAxOVZXUQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,house,1318,<2000 sqft,2027,1090600,-8,-10
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2018,640000,31,11
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2019,699000,9,6
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2020,661000,-5,-4
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2021,674000,2,4
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2022,793000,18,28
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2023,914000,15,13
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2024,974000,7,1
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2025,967000,-1,-2
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2026,922000,-5,-6
+QTAwMDA3N1NTUg==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1862,1400-1999 sqft,2027,841000,-9,-10
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2018,510000,26,11
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2019,525000,3,6
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2020,520000,-1,-4
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2021,531000,2,4
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2022,670000,26,28
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2023,771000,15,13
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2024,803000,4,1
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2025,753000,-6,-2
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2026,723000,-4,-6
+RDAwMDAzUEpWOQ==,sry-guildford-fleetwood,Guildford / Fleetwood,Surrey,townhouse,1244,<1400 sqft,2027,666000,-8,-10
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2018,977000,16,11
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2019,1066000,9,6
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2020,1019000,-4,-4
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2021,1050000,3,4
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2022,1208000,15,28
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2023,1344000,11,13
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2024,1380000,3,1
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2025,1340000,-3,-2
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2026,1283000,-4,-6
+QTAwMDA3NlpYRg==,sry-south,South Surrey / White Rock,Surrey,townhouse,1875,1400-1999 sqft,2027,1192000,-7,-10
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2018,766000,16,11
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2019,748000,-2,6
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2020,760000,2,-4
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2021,775000,2,4
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2022,894000,15,28
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2023,985000,10,13
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2024,1035000,5,1
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2025,1076000,4,-2
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2026,1040000,-3,-6
+RDAwMDAxNEJSVw==,sry-south,South Surrey / White Rock,Surrey,townhouse,1242,<1400 sqft,2027,860000,-17,-10
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2018,987000,15,5
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2019,1002000,2,-2
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2020,904000,-10,-10
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2021,905000,0,4
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2022,1023000,13,11
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2023,1036000,1,4
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2024,1049000,1,1
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2025,997000,-5,-1
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2026,944000,-5,-6
+QTAwMDAwM1FBRg==,van-downtown,Downtown,Vancouver,condo,870,600-899 sqft,2027,880000,-7,-8
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2018,954000,13,5
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2019,939000,-2,-2
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2020,847000,-10,-10
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2021,920000,9,4
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2022,1104000,20,11
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2023,1124000,2,4
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2024,1048000,-7,1
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2025,1086000,4,-1
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2026,1016000,-6,-6
+QTAwMDAwM1I2UA==,van-downtown,Downtown,Vancouver,condo,1160,900+ sqft,2027,973000,-4,-8
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2018,405000,19,5
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2019,436000,8,-2
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2020,394000,-10,-10
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2021,428000,9,4
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2022,448000,5,11
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2023,470000,5,4
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2024,499000,6,1
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2025,445000,-11,-1
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2026,419000,-6,-6
+QTAwMDAwNDE0TA==,van-downtown,Downtown,Vancouver,condo,495,<600 sqft,2027,408000,-3,-8
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2018,1687000,18,5
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2019,1791000,6,-2
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2020,1497000,-16,-10
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2021,1474000,-2,4
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2022,1673000,14,11
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2023,1698000,1,4
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2024,1607000,-5,1
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2025,1562000,-3,-1
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2026,1397000,-11,-6
+QTAwMDAwNEFDNA==,van-downtown,Downtown,Vancouver,condo,1228,900+ sqft,2027,1343000,-4,-8
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2018,754000,16,5
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2019,821000,9,-2
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2020,741000,-10,-10
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2021,770000,4,4
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2022,765000,-1,11
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2023,805000,5,4
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2024,836000,4,1
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2025,830000,-1,-1
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2026,793000,-4,-6
+RDAwMDBKNTg3MQ==,van-east,East Vancouver,Vancouver,condo,971,900+ sqft,2027,739000,-7,-8
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2018,1470000,1,5
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2019,1430000,-3,-2
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2020,1261000,-12,-10
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2021,1294000,3,4
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2022,1576000,22,11
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2023,1669000,6,4
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2024,1704000,2,1
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2025,1727000,1,-1
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2026,1666000,-4,-6
+QTAwMDAwMlRLWQ==,van-east,East Vancouver,Vancouver,house,2385,2000-2999 sqft,2027,1502000,-10,-8
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2018,1501000,-2,5
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2019,1466000,-2,-2
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2020,1314000,-10,-10
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2021,1429000,9,4
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2022,1717000,20,11
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2023,1827000,6,4
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2024,2333000,28,1
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2025,2792000,20,-1
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2026,2712000,-3,-6
+QTAwMDAwMlZRNw==,van-east,East Vancouver,Vancouver,house,2876,2000-2999 sqft,2027,2579000,-5,-8
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2018,1522400,0,5
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2019,1444200,-5,-2
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2020,1277000,-12,-10
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2021,1396700,9,4
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2022,1681100,20,11
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2023,1783700,6,4
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2024,1888800,6,1
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2025,1861500,-1,-1
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2026,1811900,-3,-6
+QTAwMDAwMlo1RA==,van-east,East Vancouver,Vancouver,house,2179,2000-2999 sqft,2027,1719900,-5,-8
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2018,1568000,3,5
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2019,1515000,-3,-2
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2020,1431000,-6,-10
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2021,1528000,7,4
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2022,1766000,16,11
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2023,1897000,7,4
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2024,2024000,7,1
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2025,2009000,-1,-1
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2026,1937000,-4,-6
+QTAwMDAwMzA0WQ==,van-east,East Vancouver,Vancouver,house,2067,2000-2999 sqft,2027,1851000,-4,-8
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2018,632000,15,5
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2019,659000,4,-2
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2020,613000,-7,-10
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2021,636000,4,4
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2022,767000,21,11
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2023,745900,-3,4
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2024,751700,1,1
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2025,749500,0,-1
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2026,731100,-2,-6
+QTAwMDAwMDdEVw==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,662,600-899 sqft,2027,734600,0,-8
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2018,614000,21,5
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2019,657000,7,-2
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2020,614000,-7,-10
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2021,641000,4,4
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2022,720000,12,11
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2023,761000,6,4
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2024,779000,2,1
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2025,786000,1,-1
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2026,901000,15,-6
+QTAwMDAwMDkzWA==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,750,600-899 sqft,2027,801000,-11,-8
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2018,577000,13,5
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2019,621000,8,-2
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2020,560000,-10,-10
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2021,598000,7,4
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2022,607000,2,11
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2023,641000,6,4
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2024,682000,6,1
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2025,676000,-1,-1
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2026,693000,3,-6
+RDAwMDA1QU1ZTQ==,van-kitsilano,Kitsilano / West Side,Vancouver,condo,633,600-899 sqft,2027,637000,-8,-8
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2018,2197000,-7,5
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2019,1926000,-12,-2
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2020,1704000,-12,-10
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2021,2157000,27,4
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2022,2589000,20,11
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2023,2549000,-2,4
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2024,2553000,0,1
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2025,2821000,10,-1
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2026,2669000,-5,-6
+QTAwMDAwMENFUQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,3064,3000+ sqft,2027,2508000,-6,-8
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2018,3509000,-4,5
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2019,3174000,-10,-2
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2020,2894000,-9,-10
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2021,3153000,9,4
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2022,3482000,10,11
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2023,3560000,2,4
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2024,3570000,0,1
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2025,3543000,-1,-1
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2026,3431000,-3,-6
+QTAwMDAwMEVFQg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2788,2000-2999 sqft,2027,3300000,-4,-8
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2018,2808000,-6,5
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2019,2423000,-14,-2
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2020,2131000,-12,-10
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2021,2433000,14,4
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2022,2760700,13,11
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2023,2794700,1,4
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2024,2822100,1,1
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2025,2772600,-2,-1
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2026,2708200,-2,-6
+QTAwMDAwMEVYMQ==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2178,2000-2999 sqft,2027,2575200,-5,-8
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2018,3503000,-3,5
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2019,2968000,-15,-2
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2020,2628000,-11,-10
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2021,2895000,10,4
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2022,3283000,13,11
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2023,3329000,1,4
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2024,3350000,1,1
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2025,3285100,-2,-1
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2026,3285000,0,-6
+QTAwMDAwMEZGMg==,van-kitsilano,Kitsilano / West Side,Vancouver,house,2185,2000-2999 sqft,2027,3120000,-5,-8
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2018,707500,15,5
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2019,743000,5,-2
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2020,722500,-3,-10
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2021,698500,-3,4
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2022,810500,16,11
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2023,877700,8,4
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2024,880900,0,1
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2025,899200,2,-1
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2026,862600,-4,-6
+QTAwMDAwMDc4Mg==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,911,900+ sqft,2027,843200,-2,-8
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2018,1033000,22,5
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2019,1054000,2,-2
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2020,958000,-9,-10
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2021,949000,-1,4
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2022,1001000,5,11
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2023,1107000,11,4
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2024,1023000,-8,1
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2025,1026000,0,-1
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2026,990000,-4,-6
+RDAwMDBIQktMQQ==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,950,900+ sqft,2027,942000,-5,-8
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2018,585000,,5
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2019,607000,4,-2
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2020,553000,-9,-10
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2021,567000,3,4
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2022,617000,9,11
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2023,647000,5,4
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2024,663000,2,1
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2025,648000,-2,-1
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2026,601000,-7,-6
+RDAwMDE0UzU5Uw==,van-mount-pleasant,Mount Pleasant,Vancouver,condo,547,<600 sqft,2027,566000,-6,-8
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2018,1748100,0,5
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2019,1669400,-4,-2
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2020,1537500,-8,-10
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2021,1664900,8,4
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2022,1966900,18,11
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2023,2042900,4,4
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2024,2112900,3,1
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2025,1985500,-6,-1
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2026,1959200,-1,-6
+QTAwMDAwMjNQUg==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2326,2000-2999 sqft,2027,1819100,-7,-8
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2018,1282700,-1,5
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2019,1225400,-4,-2
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2020,1131100,-8,-10
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2021,1262700,12,4
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2022,1491800,18,11
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2023,1548400,4,4
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2024,1509100,-3,1
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2025,1416100,-6,-1
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2026,1439400,2,-6
+QTAwMDAwMjQ3RA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,1524,<2000 sqft,2027,1331100,-8,-8
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2018,1862000,0,5
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2019,1784000,-4,-2
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2020,1653000,-7,-10
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2021,1779000,8,4
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2022,2099000,18,11
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2023,2173000,4,4
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2024,2241000,3,1
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2025,2122000,-5,-1
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2026,2104000,-1,-6
+QTAwMDAwMjRXRA==,van-mount-pleasant,Mount Pleasant,Vancouver,house,2426,2000-2999 sqft,2027,1957000,-7,-8
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2018,1742000,-4,5
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2019,1720000,-1,-2
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2020,1522200,-12,-10
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2021,1675500,10,4
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2022,2014000,20,11
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2023,2072000,3,4
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2024,2161000,4,1
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2025,2094900,-3,-1
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2026,1982900,-5,-6
+QTAwMDAwMjNDMA==,van-mount-pleasant,Mount Pleasant,Vancouver,townhouse,1968,1400-1999 sqft,2027,1847700,-7,-8
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2018,3027000,-1,1
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2019,2622000,-13,-9
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2020,2133000,-19,-15
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2021,2236000,5,3
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2022,2626000,17,18
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2023,2743000,4,5
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2024,2669000,-3,-2
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2025,2556000,-4,-1
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2026,2538000,-1,-5
+QTAwMDAyOTk5MQ==,wvn-ambleside,West Vancouver,West Vancouver,house,2431,2000-2999 sqft,2027,2232000,-12,-8
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2018,3442000,13,1
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2019,3253000,-5,-9
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2020,2919000,-10,-15
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2021,3056000,5,3
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2022,3361000,10,18
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2023,3537000,5,5
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2024,3611000,2,-2
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2025,3623000,0,-1
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2026,3333000,-8,-5
+QTAwMDAyOTlMMg==,wvn-ambleside,West Vancouver,West Vancouver,house,3818,3000+ sqft,2027,3327000,0,-8
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2018,3173000,-3,1
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2019,2816000,-11,-9
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2020,2220000,-21,-15
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2021,2326000,5,3
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2022,2616000,12,18
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2023,2688000,3,5
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2024,2694000,0,-2
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2025,2672000,-1,-1
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2026,2409000,-10,-5
+QTAwMDAyOTlONQ==,wvn-ambleside,West Vancouver,West Vancouver,house,4290,3000+ sqft,2027,2341000,-3,-8

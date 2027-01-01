@@ -1,0 +1,7 @@
+# Keep only the static site + data files tracked cleanly
+node_modules/
+dist/
+coverage/
+.vscode/
+.idea/
+.DS_Store

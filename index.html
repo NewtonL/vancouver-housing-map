@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metro Vancouver Sampled Housing Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+        }
+        .app {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+        }
+        .sidebar {
+            width: 380px;
+            min-width: 320px;
+            background: #13233a;
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            z-index: 1000;
+        }
+        .header {
+            padding: 16px 18px 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(0, 0, 0, 0.18);
+        }
+        .header h1 { font-size: 17px; font-weight: 700; margin-bottom: 3px; }
+        .header p { font-size: 12px; color: rgba(248, 250, 252, 0.72); }
+        .meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+        .badge {
+            font-size: 10.5px;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: rgba(37, 99, 235, 0.35);
+            color: #bfdbfe;
+        }
+        .controls {
+            padding: 12px 18px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .label {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: rgba(248, 250, 252, 0.6);
+            margin-bottom: 4px;
+        }
+        .seg {
+            display: grid;
+            grid-auto-flow: column;
+            grid-auto-columns: 1fr;
+            gap: 3px;
+            padding: 3px;
+            border-radius: 8px;
+            background: rgba(0, 0, 0, 0.28);
+        }
+        .seg button {
+            border: none;
+            background: transparent;
+            color: rgba(248, 250, 252, 0.75);
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 6px 4px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .seg button:hover { color: #fff; background: rgba(255, 255, 255, 0.08); }
+        .seg button.active { background: #2563eb; color: #fff; }
+        .list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 10px 14px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .area-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        .area-head {
+            padding: 11px 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            gap: 10px;
+            min-height: 52px;
+        }
+        .area-head:hover { background: rgba(255, 255, 255, 0.05); }
+        .area-title { font-size: 13px; font-weight: 600; }
+        .area-sub { font-size: 11px; color: rgba(248, 250, 252, 0.62); margin-top: 2px; }
+        .pct-pill {
+            font-size: 12px;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+        .area-props {
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 6px 10px 8px;
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            background: rgba(0, 0, 0, 0.16);
+        }
+        .area-card.open .area-props { display: flex; }
+        .prop-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 7px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 11.5px;
+        }
+        .prop-row:hover { background: rgba(255, 255, 255, 0.08); }
+        .prop-addr { font-weight: 500; color: #f1f5f9; }
+        .prop-meta { font-size: 10.5px; color: rgba(248, 250, 252, 0.6); }
+        .prop-right { text-align: right; flex-shrink: 0; }
+        .prop-link {
+            display: inline-block;
+            font-size: 10px;
+            color: #60a5fa;
+            text-decoration: none;
+            margin-top: 1px;
+        }
+        .prop-link:hover { text-decoration: underline; }
+        .map-wrap { position: relative; flex: 1; }
+        #map { height: 100%; width: 100%; background: #0f172a; }
+        .legend {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            z-index: 800;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+            padding: 10px 12px;
+            font-size: 11px;
+            color: #e2e8f0;
+            backdrop-filter: blur(6px);
+        }
+        .legend-title { font-weight: 700; margin-bottom: 6px; }
+        .legend-row { display: flex; align-items: center; gap: 7px; margin-bottom: 3px; }
+        .swatch { width: 12px; height: 12px; border-radius: 3px; }
+        .area-label {
+            background: rgba(15, 23, 42, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #f8fafc;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 5px;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+            pointer-events: none;
+        }
+        .leaflet-popup-content-wrapper {
+            background: #13233a;
+            color: #f8fafc;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+        }
+        .leaflet-popup-tip { background: #13233a; }
+        .popup-title { font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+        .popup-grid {
+            display: grid;
+            grid-template-columns: auto auto;
+            gap: 3px 12px;
+            font-size: 11.5px;
+            margin: 6px 0 8px;
+        }
+        .popup-key { color: rgba(248, 250, 252, 0.65); }
+        .popup-btn {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 6px;
+            background: #2563eb;
+            color: #fff !important;
+            text-decoration: none;
+            font-size: 11.5px;
+            font-weight: 600;
+        }
+        .popup-btn:hover { background: #1d4ed8; }
+        .file-fallback {
+            padding: 12px;
+            margin: 10px 14px;
+            border-radius: 8px;
+            background: rgba(234, 179, 8, 0.15);
+            border: 1px solid rgba(234, 179, 8, 0.4);
+            font-size: 11.5px;
+            line-height: 1.45;
+        }
+        .file-fallback input { margin-top: 8px; font-size: 11px; color: #f8fafc; width: 100%; }
+    </style>
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="header">
+            <h1>Metro Vancouver Housing Map</h1>
+            <p>Sampled BC Assessment properties &amp; area avg YoY change</p>
+            <div class="meta-row">
+                <span class="badge" id="badge-count">Loading CSV…</span>
+                <span class="badge" id="badge-areas">— areas</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div>
+                <div class="label">Change Window</div>
+                <div class="seg" id="metric-seg">
+                    <button data-metric="yoy_1y_pct" class="active">1Y Avg</button>
+                    <button data-metric="yoy_5y_pct">5Y Avg</button>
+                    <button data-metric="yoy_10y_pct">10Y Avg</button>
+                </div>
+            </div>
+            <div>
+                <div class="label">Property Type</div>
+                <div class="seg" id="type-seg">
+                    <button data-type="all" class="active">All</button>
+                    <button data-type="condo">Condo</button>
+                    <button data-type="house">House</button>
+                    <button data-type="townhouse">Townhome</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="fallback-box" class="file-fallback" style="display:none;">
+            Could not auto-fetch <code>data/properties.csv</code> (browsers block local <code>file://</code> fetches).
+            Select your CSV file below or run <code>python -m http.server</code> in this folder.
+            <input type="file" id="csv-file-input" accept=".csv" />
+        </div>
+
+        <div class="list" id="area-list"></div>
+    </aside>
+
+    <div class="map-wrap">
+        <div id="map"></div>
+        <div class="legend">
+            <div class="legend-title" id="legend-title">Combined Avg YoY %</div>
+            <div class="legend-row"><span class="swatch" style="background:#b91c1c"></span> &le; -10%</div>
+            <div class="legend-row"><span class="swatch" style="background:#ea580c"></span> -10% to -5%</div>
+            <div class="legend-row"><span class="swatch" style="background:#f59e0b"></span> -5% to 0%</div>
+            <div class="legend-row"><span class="swatch" style="background:#84cc16"></span> 0% to +10%</div>
+            <div class="legend-row"><span class="swatch" style="background:#16a34a"></span> &gt; +10%</div>
+            <div class="legend-row"><span class="swatch" style="background:#475569"></span> No sample</div>
+        </div>
+    </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="data/metro-vancouver-data.js"></script>
+<script src="data/properties-data.js"></script>
+<script>
+const BC_INFO_URL = (oid) => `https://www.bcassessment.ca/Property/Info/${oid}`;
+
+let allProperties = [];
+let activeMetric = 'yoy_1y_pct';
+let activeType = 'all';
+
+const map = L.map('map', { zoomControl: true }).setView([49.20, -122.98], 11);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles &copy; Esri',
+    maxZoom: 16
+}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 16
+}).addTo(map);
+
+const polygonLayer = L.layerGroup().addTo(map);
+const labelLayer = L.layerGroup().addTo(map);
+const markerLayer = L.layerGroup().addTo(map);
+const markerByOid = new Map();
+
+function parseCSV(text) {
+    const rows = [];
+    let row = [], cell = '', inQuotes = false;
+    for (let i = 0; i < text.length; i++) {
+        const ch = text[i], next = text[i + 1];
+        if (inQuotes) {
+            if (ch === '"' && next === '"') { cell += '"'; i++; }
+            else if (ch === '"') { inQuotes = false; }
+            else { cell += ch; }
+        } else {
+            if (ch === '"') { inQuotes = true; }
+            else if (ch === ',') { row.push(cell); cell = ''; }
+            else if (ch === '\n' || ch === '\r') {
+                if (ch === '\r' && next === '\n') i++;
+                row.push(cell);
+                if (row.length > 1 || row[0] !== '') rows.push(row);
+                row = []; cell = '';
+            } else { cell += ch; }
+        }
+    }
+    if (cell.length || row.length) { row.push(cell); rows.push(row); }
+    if (!rows.length) return [];
+    const headers = rows[0].map((h) => h.trim());
+    return rows.slice(1).map((r) => {
+        const obj = {};
+        headers.forEach((h, idx) => { obj[h] = (r[idx] ?? '').trim(); });
+        return obj;
+    });
+}
+
+function toNum(v) {
+    if (v === '' || v === null || v === undefined) return null;
+    const n = Number(v);
+    return Number.isFinite(n) ? n : null;
+}
+
+function fmtPct(v) {
+    if (v === null || v === undefined) return '—';
+    return `${v >= 0 ? '+' : ''}${v.toFixed(1)}%`;
+}
+
+function fmtMoney(v) {
+    if (v === null || v === undefined) return '—';
+    return '$' + Math.round(v).toLocaleString('en-CA');
+}
+
+function colorForPct(v) {
+    if (v === null || v === undefined) return '#475569';
+    if (v <= -10) return '#b91c1c';
+    if (v <= -5) return '#ea580c';
+    if (v < 0) return '#f59e0b';
+    if (v <= 10) return '#84cc16';
+    return '#16a34a';
+}
+
+function mean(arr) {
+    if (!arr.length) return null;
+    return arr.reduce((a, b) => a + b, 0) / arr.length;
+}
+
+function normalizeMunicipality(name) {
+    const n = (name || '').toLowerCase();
+    if (n.startsWith('north vancouver')) return 'North Vancouver';
+    if (n.startsWith('langley')) return 'Langley';
+    return name;
+}
+
+function getFiltered() {
+    return activeType === 'all'
+        ? allProperties
+        : allProperties.filter((p) => p.property_type === activeType);
+}
+
+function groupBy(items, keyFn) {
+    const mapObj = new Map();
+    for (const item of items) {
+        const k = keyFn(item);
+        if (!mapObj.has(k)) mapObj.set(k, []);
+        mapObj.get(k).push(item);
+    }
+    return mapObj;
+}
+
+function render() {
+    polygonLayer.clearLayers();
+    labelLayer.clearLayers();
+    markerLayer.clearLayers();
+    markerByOid.clear();
+
+    const filtered = getFiltered();
+    const byArea = groupBy(filtered, (p) => p.area);
+    const byMuni = groupBy(filtered, (p) => normalizeMunicipality(p.municipality));
+
+    const pinnedCount = filtered.filter((p) => p.lat !== null && p.lon !== null).length;
+    document.getElementById('badge-count').textContent = `${filtered.length} properties (${pinnedCount} pinned)`;
+    document.getElementById('badge-areas').textContent = `${byArea.size} areas`;
+
+    const metricLabels = {
+        yoy_1y_pct: 'Combined Avg 1Y YoY %',
+        yoy_5y_pct: 'Combined Avg 5Y Change %',
+        yoy_10y_pct: 'Combined Avg 10Y Change %'
+    };
+    document.getElementById('legend-title').textContent = metricLabels[activeMetric];
+
+    // 1. Municipality polygons colored by combined average change
+    if (window.METRO_VANCOUVER_DATA) {
+        const geo = L.geoJSON(window.METRO_VANCOUVER_DATA, {
+            style: (feature) => {
+                const muniKey = normalizeMunicipality(feature.properties.name);
+                const props = byMuni.get(muniKey) || [];
+                const vals = props.map((p) => p[activeMetric]).filter((v) => v !== null);
+                const avg = mean(vals);
+                return {
+                    fillColor: colorForPct(avg),
+                    fillOpacity: props.length ? 0.36 : 0.08,
+                    color: props.length ? '#e2e8f0' : 'rgba(255,255,255,0.2)',
+                    weight: props.length ? 1.5 : 0.8
+                };
+            },
+            onEachFeature: (feature, layer) => {
+                const muniKey = normalizeMunicipality(feature.properties.name);
+                const props = byMuni.get(muniKey) || [];
+                if (!props.length) return;
+                const avg = mean(props.map((p) => p[activeMetric]).filter((v) => v !== null));
+                const avgVal = mean(props.map((p) => p.total_value).filter((v) => v !== null));
+                layer.bindTooltip(
+                    `<strong>${feature.properties.name}</strong><br>` +
+                    `Combined avg: <b>${fmtPct(avg)}</b> (n=${props.length})<br>` +
+                    `Avg value: ${fmtMoney(avgVal)}`,
+                    { sticky: true }
+                );
+            }
+        }).addTo(polygonLayer);
+
+        // Place one concise label per sampled municipality
+        const labeledMunis = new Set();
+        geo.eachLayer((layer) => {
+            const name = layer.feature.properties.name;
+            const muniKey = normalizeMunicipality(name);
+            if (labeledMunis.has(muniKey)) return;
+            const props = byMuni.get(muniKey) || [];
+            if (!props.length) return;
+            labeledMunis.add(muniKey);
+            const avg = mean(props.map((p) => p[activeMetric]).filter((v) => v !== null));
+            const pinCoords = props.filter((p) => p.lat !== null && p.lon !== null);
+            const center = pinCoords.length
+                ? [mean(pinCoords.map((p) => p.lat)), mean(pinCoords.map((p) => p.lon))]
+                : (() => {
+                    const c = layer.getBounds().getCenter();
+                    return [c.lat, c.lng];
+                })();
+            L.marker(center, {
+                interactive: false,
+                icon: L.divIcon({
+                    className: 'area-label',
+                    html: `${muniKey}: ${fmtPct(avg)}`,
+                    iconSize: null
+                })
+            }).addTo(labelLayer);
+        });
+    }
+
+    // 2. Highlighted sampled property markers with direct BC Assessment links
+    for (const p of filtered) {
+        if (p.lat === null || p.lon === null) continue;
+        const val = p[activeMetric];
+        const color = colorForPct(val);
+        const marker = L.circleMarker([p.lat, p.lon], {
+            radius: 7,
+            fillColor: color,
+            color: '#ffffff',
+            weight: 1.8,
+            opacity: 1,
+            fillOpacity: 0.92
+        }).addTo(markerLayer);
+
+        const sizeStr = p.living_area_sqft ? `${p.living_area_sqft.toLocaleString()} sqft (${p.size_bucket})` : '—';
+        marker.bindTooltip(`${p.address} • ${fmtPct(val)}`, { direction: 'top', offset: [0, -6] });
+        marker.bindPopup(`
+            <div class="popup-title">${p.address}</div>
+            <div style="font-size:11px;color:rgba(248,250,252,0.7);">${p.area} • ${p.property_type}</div>
+            <div class="popup-grid">
+                <span class="popup-key">Assessed Value</span><span><b>${fmtMoney(p.total_value)}</b></span>
+                <span class="popup-key">1Y YoY</span><span>${fmtPct(p.yoy_1y_pct)}</span>
+                <span class="popup-key">5Y Change</span><span>${fmtPct(p.yoy_5y_pct)}</span>
+                <span class="popup-key">10Y Change</span><span>${fmtPct(p.yoy_10y_pct)}</span>
+                <span class="popup-key">Size</span><span>${sizeStr}</span>
+                <span class="popup-key">Year Built</span><span>${p.year_built ?? '—'}</span>
+                <span class="popup-key">Type Detail</span><span>${p.description || '—'}</span>
+            </div>
+            <a class="popup-btn" href="${BC_INFO_URL(p.oid)}" target="_blank" rel="noopener noreferrer">
+                Open on BC Assessment ↗
+            </a>
+        `);
+        markerByOid.set(p.oid, marker);
+    }
+
+    // 3. Sidebar list grouped by area (sorted by avg change desc)
+    const listEl = document.getElementById('area-list');
+    listEl.innerHTML = '';
+
+    const areaSummaries = [...byArea.entries()].map(([area, props]) => {
+        const avg = mean(props.map((p) => p[activeMetric]).filter((v) => v !== null));
+        const avgVal = mean(props.map((p) => p.total_value).filter((v) => v !== null));
+        return { area, props, avg, avgVal };
+    }).sort((a, b) => (b.avg ?? -999) - (a.avg ?? -999));
+
+    for (const { area, props, avg, avgVal } of areaSummaries) {
+        const card = document.createElement('div');
+        card.className = 'area-card';
+        const pillBg = colorForPct(avg);
+
+        const head = document.createElement('div');
+        head.className = 'area-head';
+        head.innerHTML = `
+            <div>
+                <div class="area-title">${area}</div>
+                <div class="area-sub">n=${props.length} sampled • Avg ${fmtMoney(avgVal)}</div>
+            </div>
+            <div class="pct-pill" style="background:${pillBg};color:#fff;">${fmtPct(avg)}</div>
+        `;
+        head.addEventListener('click', () => {
+            card.classList.toggle('open');
+            const coords = props.filter((p) => p.lat !== null && p.lon !== null).map((p) => [p.lat, p.lon]);
+            if (coords.length) {
+                map.fitBounds(L.latLngBounds(coords).pad(0.6), { maxZoom: 14 });
+            }
+        });
+
+        const propsWrap = document.createElement('div');
+        propsWrap.className = 'area-props';
+        for (const p of props) {
+            const row = document.createElement('div');
+            row.className = 'prop-row';
+            const sz = p.living_area_sqft ? `${p.living_area_sqft.toLocaleString()} sqft` : '';
+            row.innerHTML = `
+                <div>
+                    <div class="prop-addr">${p.address}</div>
+                    <div class="prop-meta">${p.property_type}${sz ? ' • ' + sz : ''} • ${fmtMoney(p.total_value)}</div>
+                </div>
+                <div class="prop-right">
+                    <div style="font-weight:700;color:${colorForPct(p[activeMetric])};">${fmtPct(p[activeMetric])}</div>
+                    <a class="prop-link" href="${BC_INFO_URL(p.oid)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">BC Assess ↗</a>
+                </div>
+            `;
+            row.addEventListener('click', () => {
+                const m = markerByOid.get(p.oid);
+                if (m) {
+                    map.setView(m.getLatLng(), Math.max(map.getZoom(), 14));
+                    m.openPopup();
+                }
+            });
+            propsWrap.appendChild(row);
+        }
+
+        card.appendChild(head);
+        card.appendChild(propsWrap);
+        listEl.appendChild(card);
+    }
+}
+
+function loadCSVText(text) {
+    const raw = parseCSV(text);
+    allProperties = raw.map((r) => ({
+        oid: r.oid,
+        area_id: r.area_id,
+        area: r.area,
+        municipality: r.municipality,
+        property_type: r.property_type,
+        address: r.address,
+        description: r.description,
+        year_built: toNum(r.year_built),
+        living_area_sqft: toNum(r.living_area_sqft),
+        size_bucket: r.size_bucket,
+        total_value: toNum(r.total_value),
+        yoy_1y_pct: toNum(r.yoy_1y_pct),
+        yoy_5y_pct: toNum(r.yoy_5y_pct),
+        yoy_10y_pct: toNum(r.yoy_10y_pct),
+        lat: toNum(r.lat),
+        lon: toNum(r.lon)
+    })).filter((p) => p.oid);
+
+    document.getElementById('fallback-box').style.display = 'none';
+    render();
+    const coords = allProperties.filter((p) => p.lat !== null && p.lon !== null).map((p) => [p.lat, p.lon]);
+    if (coords.length) map.fitBounds(L.latLngBounds(coords).pad(0.12));
+}
+
+document.querySelectorAll('#metric-seg button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('#metric-seg button').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeMetric = btn.dataset.metric;
+        render();
+    });
+});
+
+document.querySelectorAll('#type-seg button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('#type-seg button').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeType = btn.dataset.type;
+        render();
+    });
+});
+
+document.getElementById('csv-file-input').addEventListener('change', (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    file.text().then(loadCSVText);
+});
+
+if (typeof window.PROPERTIES_CSV === 'string' && window.PROPERTIES_CSV.length) {
+    loadCSVText(window.PROPERTIES_CSV);
+} else {
+    fetch('data/properties.csv')
+        .then((res) => {
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            return res.text();
+        })
+        .then(loadCSVText)
+        .catch(() => {
+            document.getElementById('badge-count').textContent = 'Select CSV';
+            document.getElementById('fallback-box').style.display = 'block';
+        });
+}
+</script>
+</body>
+</html>
