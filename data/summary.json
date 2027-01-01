@@ -1,0 +1,5120 @@
+{
+  "total_properties": 670,
+  "series": [
+    {
+      "area_id": "bby-brentwood",
+      "area": "Brentwood / North Burnaby",
+      "municipality": "Burnaby",
+      "property_type": "condo",
+      "sample_size": 23,
+      "latest_year": 2027,
+      "latest_median_value": 664000,
+      "change_1y_pct": -10.0,
+      "change_3y_pct": -12.17,
+      "change_5y_pct": -4.73,
+      "change_10y_pct": 9.03,
+      "series": [
+        {
+          "year": 2018,
+          "n": 22,
+          "median_value": 609000,
+          "median_yoy_pct": 14.0,
+          "p25_yoy_pct": 14.0,
+          "p75_yoy_pct": 14.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 22,
+          "median_value": 704500,
+          "median_yoy_pct": 16.0,
+          "p25_yoy_pct": 10.25,
+          "p75_yoy_pct": 16.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 115.7
+        },
+        {
+          "year": 2020,
+          "n": 23,
+          "median_value": 595000,
+          "median_yoy_pct": -15.0,
+          "p25_yoy_pct": -15.0,
+          "p75_yoy_pct": -11.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 97.7
+        },
+        {
+          "year": 2021,
+          "n": 23,
+          "median_value": 615000,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 3.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 101.0
+        },
+        {
+          "year": 2022,
+          "n": 23,
+          "median_value": 697000,
+          "median_yoy_pct": 15.0,
+          "p25_yoy_pct": 12.0,
+          "p75_yoy_pct": 16.5,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 114.4
+        },
+        {
+          "year": 2023,
+          "n": 23,
+          "median_value": 755000,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 7.0,
+          "p75_yoy_pct": 8.5,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 124.0
+        },
+        {
+          "year": 2024,
+          "n": 23,
+          "median_value": 756000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": -1.5,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 124.1
+        },
+        {
+          "year": 2025,
+          "n": 23,
+          "median_value": 741000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 121.7
+        },
+        {
+          "year": 2026,
+          "n": 23,
+          "median_value": 742000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": 2.5,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 121.8
+        },
+        {
+          "year": 2027,
+          "n": 23,
+          "median_value": 664000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -11.5,
+          "p75_yoy_pct": -9.5,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 109.0
+        }
+      ]
+    },
+    {
+      "area_id": "bby-brentwood",
+      "area": "Brentwood / North Burnaby",
+      "municipality": "Burnaby",
+      "property_type": "house",
+      "sample_size": 41,
+      "latest_year": 2027,
+      "latest_median_value": 1927000,
+      "change_1y_pct": -7.0,
+      "change_3y_pct": -7.89,
+      "change_5y_pct": 7.38,
+      "change_10y_pct": 25.37,
+      "series": [
+        {
+          "year": 2018,
+          "n": 41,
+          "median_value": 1537000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 41,
+          "median_value": 1460000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 95.0
+        },
+        {
+          "year": 2020,
+          "n": 41,
+          "median_value": 1380000,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -7.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 89.8
+        },
+        {
+          "year": 2021,
+          "n": 41,
+          "median_value": 1466000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 95.4
+        },
+        {
+          "year": 2022,
+          "n": 41,
+          "median_value": 1794600,
+          "median_yoy_pct": 24.0,
+          "p25_yoy_pct": 18.0,
+          "p75_yoy_pct": 26.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 116.8
+        },
+        {
+          "year": 2023,
+          "n": 41,
+          "median_value": 2013000,
+          "median_yoy_pct": 10.0,
+          "p25_yoy_pct": 10.0,
+          "p75_yoy_pct": 12.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 131.0
+        },
+        {
+          "year": 2024,
+          "n": 41,
+          "median_value": 2092100,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 136.1
+        },
+        {
+          "year": 2025,
+          "n": 41,
+          "median_value": 2171000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 2.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 141.2
+        },
+        {
+          "year": 2026,
+          "n": 41,
+          "median_value": 2070900,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 134.7
+        },
+        {
+          "year": 2027,
+          "n": 41,
+          "median_value": 1927000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -6.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 125.4
+        }
+      ]
+    },
+    {
+      "area_id": "bby-brentwood",
+      "area": "Brentwood / North Burnaby",
+      "municipality": "Burnaby",
+      "property_type": "townhouse",
+      "sample_size": 13,
+      "latest_year": 2027,
+      "latest_median_value": 1145000,
+      "change_1y_pct": -8.0,
+      "change_3y_pct": -14.3,
+      "change_5y_pct": -1.38,
+      "change_10y_pct": 2.88,
+      "series": [
+        {
+          "year": 2018,
+          "n": 9,
+          "median_value": 1113000,
+          "median_yoy_pct": 17.0,
+          "p25_yoy_pct": 17.0,
+          "p75_yoy_pct": 17.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 9,
+          "median_value": 1173000,
+          "median_yoy_pct": 5.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 105.4
+        },
+        {
+          "year": 2020,
+          "n": 13,
+          "median_value": 1035000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 93.0
+        },
+        {
+          "year": 2021,
+          "n": 13,
+          "median_value": 1043000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 93.7
+        },
+        {
+          "year": 2022,
+          "n": 13,
+          "median_value": 1161000,
+          "median_yoy_pct": 16.0,
+          "p25_yoy_pct": 9.0,
+          "p75_yoy_pct": 19.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 104.3
+        },
+        {
+          "year": 2023,
+          "n": 13,
+          "median_value": 1329000,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 10.0,
+          "p75_yoy_pct": 14.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 119.4
+        },
+        {
+          "year": 2024,
+          "n": 13,
+          "median_value": 1336000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 120.0
+        },
+        {
+          "year": 2025,
+          "n": 13,
+          "median_value": 1307000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.0,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 117.4
+        },
+        {
+          "year": 2026,
+          "n": 13,
+          "median_value": 1244000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -11.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 111.8
+        },
+        {
+          "year": 2027,
+          "n": 13,
+          "median_value": 1145000,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 102.9
+        }
+      ]
+    },
+    {
+      "area_id": "bby-metrotown",
+      "area": "Metrotown",
+      "municipality": "Burnaby",
+      "property_type": "condo",
+      "sample_size": 28,
+      "latest_year": 2027,
+      "latest_median_value": 715000,
+      "change_1y_pct": -6.0,
+      "change_3y_pct": -14.88,
+      "change_5y_pct": -11.4,
+      "change_10y_pct": 22.64,
+      "series": [
+        {
+          "year": 2018,
+          "n": 8,
+          "median_value": 583000,
+          "median_yoy_pct": 26.0,
+          "p25_yoy_pct": 26.0,
+          "p75_yoy_pct": 27.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 8,
+          "median_value": 626500,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 21.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 107.5
+        },
+        {
+          "year": 2020,
+          "n": 8,
+          "median_value": 547500,
+          "median_yoy_pct": -11.0,
+          "p25_yoy_pct": -14.0,
+          "p75_yoy_pct": -11.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 93.9
+        },
+        {
+          "year": 2021,
+          "n": 8,
+          "median_value": 557500,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 2.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 95.6
+        },
+        {
+          "year": 2022,
+          "n": 28,
+          "median_value": 807000,
+          "median_yoy_pct": 14.0,
+          "p25_yoy_pct": 11.0,
+          "p75_yoy_pct": 15.5,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 138.4
+        },
+        {
+          "year": 2023,
+          "n": 28,
+          "median_value": 882500,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 7.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 151.4
+        },
+        {
+          "year": 2024,
+          "n": 28,
+          "median_value": 840000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": 1.25,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 144.1
+        },
+        {
+          "year": 2025,
+          "n": 28,
+          "median_value": 858500,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 0.75,
+          "p75_yoy_pct": 3.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 147.3
+        },
+        {
+          "year": 2026,
+          "n": 28,
+          "median_value": 752000,
+          "median_yoy_pct": -12.0,
+          "p25_yoy_pct": -13.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 129.0
+        },
+        {
+          "year": 2027,
+          "n": 28,
+          "median_value": 715000,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 122.6
+        }
+      ]
+    },
+    {
+      "area_id": "bby-metrotown",
+      "area": "Metrotown",
+      "municipality": "Burnaby",
+      "property_type": "house",
+      "sample_size": 18,
+      "latest_year": 2027,
+      "latest_median_value": 1867000,
+      "change_1y_pct": -12.5,
+      "change_3y_pct": -15.16,
+      "change_5y_pct": -1.89,
+      "change_10y_pct": 6.87,
+      "series": [
+        {
+          "year": 2018,
+          "n": 18,
+          "median_value": 1747000,
+          "median_yoy_pct": -1.5,
+          "p25_yoy_pct": -4.75,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 18,
+          "median_value": 1722500,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 98.6
+        },
+        {
+          "year": 2020,
+          "n": 18,
+          "median_value": 1546500,
+          "median_yoy_pct": -9.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 88.5
+        },
+        {
+          "year": 2021,
+          "n": 18,
+          "median_value": 1617000,
+          "median_yoy_pct": 5.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 8.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 92.6
+        },
+        {
+          "year": 2022,
+          "n": 18,
+          "median_value": 1903000,
+          "median_yoy_pct": 17.0,
+          "p25_yoy_pct": 14.25,
+          "p75_yoy_pct": 19.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 108.9
+        },
+        {
+          "year": 2023,
+          "n": 18,
+          "median_value": 2121000,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 7.25,
+          "p75_yoy_pct": 11.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 121.4
+        },
+        {
+          "year": 2024,
+          "n": 18,
+          "median_value": 2200500,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 2.25,
+          "p75_yoy_pct": 4.75,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 126.0
+        },
+        {
+          "year": 2025,
+          "n": 18,
+          "median_value": 2283000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 130.7
+        },
+        {
+          "year": 2026,
+          "n": 18,
+          "median_value": 2140500,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 122.5
+        },
+        {
+          "year": 2027,
+          "n": 18,
+          "median_value": 1867000,
+          "median_yoy_pct": -12.5,
+          "p25_yoy_pct": -14.0,
+          "p75_yoy_pct": -12.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 106.9
+        }
+      ]
+    },
+    {
+      "area_id": "bby-metrotown",
+      "area": "Metrotown",
+      "municipality": "Burnaby",
+      "property_type": "townhouse",
+      "sample_size": 4,
+      "latest_year": 2027,
+      "latest_median_value": 480000,
+      "change_1y_pct": -5.0,
+      "change_3y_pct": -7.16,
+      "change_5y_pct": -0.21,
+      "change_10y_pct": -1.03,
+      "series": [
+        {
+          "year": 2018,
+          "n": 4,
+          "median_value": 485000,
+          "median_yoy_pct": 17.0,
+          "p25_yoy_pct": 17.0,
+          "p75_yoy_pct": 17.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 4,
+          "median_value": 525000,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 8.0,
+          "p75_yoy_pct": 8.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 108.2
+        },
+        {
+          "year": 2020,
+          "n": 4,
+          "median_value": 486000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -7.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 100.2
+        },
+        {
+          "year": 2021,
+          "n": 4,
+          "median_value": 464000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -4.75,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 95.7
+        },
+        {
+          "year": 2022,
+          "n": 4,
+          "median_value": 481000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 3.5,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 99.2
+        },
+        {
+          "year": 2023,
+          "n": 4,
+          "median_value": 539000,
+          "median_yoy_pct": 12.0,
+          "p25_yoy_pct": 12.0,
+          "p75_yoy_pct": 12.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 111.1
+        },
+        {
+          "year": 2024,
+          "n": 4,
+          "median_value": 517000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.25,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 106.6
+        },
+        {
+          "year": 2025,
+          "n": 4,
+          "median_value": 523000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 107.8
+        },
+        {
+          "year": 2026,
+          "n": 4,
+          "median_value": 506000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -3.25,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 104.3
+        },
+        {
+          "year": 2027,
+          "n": 4,
+          "median_value": 480000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 99.0
+        }
+      ]
+    },
+    {
+      "area_id": "coq-town-centre",
+      "area": "Coquitlam Town Centre",
+      "municipality": "Coquitlam",
+      "property_type": "condo",
+      "sample_size": 23,
+      "latest_year": 2027,
+      "latest_median_value": 589000,
+      "change_1y_pct": -10.0,
+      "change_3y_pct": -7.24,
+      "change_5y_pct": 7.09,
+      "change_10y_pct": 26.39,
+      "series": [
+        {
+          "year": 2018,
+          "n": 23,
+          "median_value": 466000,
+          "median_yoy_pct": 27.0,
+          "p25_yoy_pct": 22.0,
+          "p75_yoy_pct": 35.5,
+          "jurisdiction_yoy_pct": 10.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 23,
+          "median_value": 527000,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 13.0,
+          "p75_yoy_pct": 13.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 113.1
+        },
+        {
+          "year": 2020,
+          "n": 23,
+          "median_value": 479000,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -6.5,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 102.8
+        },
+        {
+          "year": 2021,
+          "n": 23,
+          "median_value": 492000,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 3.0,
+          "p75_yoy_pct": 8.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 105.6
+        },
+        {
+          "year": 2022,
+          "n": 23,
+          "median_value": 550000,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 7.0,
+          "p75_yoy_pct": 13.5,
+          "jurisdiction_yoy_pct": 20.0,
+          "indexed_value": 118.0
+        },
+        {
+          "year": 2023,
+          "n": 23,
+          "median_value": 624000,
+          "median_yoy_pct": 14.0,
+          "p25_yoy_pct": 10.5,
+          "p75_yoy_pct": 15.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 133.9
+        },
+        {
+          "year": 2024,
+          "n": 23,
+          "median_value": 635000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.5,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 136.3
+        },
+        {
+          "year": 2025,
+          "n": 23,
+          "median_value": 650000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": -0.5,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 139.5
+        },
+        {
+          "year": 2026,
+          "n": 23,
+          "median_value": 657000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -2.5,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 141.0
+        },
+        {
+          "year": 2027,
+          "n": 23,
+          "median_value": 589000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -11.0,
+          "p75_yoy_pct": -8.5,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 126.4
+        }
+      ]
+    },
+    {
+      "area_id": "coq-town-centre",
+      "area": "Coquitlam Town Centre",
+      "municipality": "Coquitlam",
+      "property_type": "house",
+      "sample_size": 26,
+      "latest_year": 2027,
+      "latest_median_value": 1253700,
+      "change_1y_pct": -9.0,
+      "change_3y_pct": -11.12,
+      "change_5y_pct": 1.06,
+      "change_10y_pct": 19.51,
+      "series": [
+        {
+          "year": 2018,
+          "n": 26,
+          "median_value": 1049000,
+          "median_yoy_pct": 10.5,
+          "p25_yoy_pct": 9.0,
+          "p75_yoy_pct": 11.0,
+          "jurisdiction_yoy_pct": 10.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 26,
+          "median_value": 1098000,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 6.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 104.7
+        },
+        {
+          "year": 2020,
+          "n": 26,
+          "median_value": 914000,
+          "median_yoy_pct": -18.0,
+          "p25_yoy_pct": -18.0,
+          "p75_yoy_pct": -17.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 87.1
+        },
+        {
+          "year": 2021,
+          "n": 26,
+          "median_value": 1013500,
+          "median_yoy_pct": 11.0,
+          "p25_yoy_pct": 11.0,
+          "p75_yoy_pct": 11.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 96.6
+        },
+        {
+          "year": 2022,
+          "n": 26,
+          "median_value": 1240500,
+          "median_yoy_pct": 22.5,
+          "p25_yoy_pct": 22.0,
+          "p75_yoy_pct": 23.0,
+          "jurisdiction_yoy_pct": 20.0,
+          "indexed_value": 118.3
+        },
+        {
+          "year": 2023,
+          "n": 26,
+          "median_value": 1386000,
+          "median_yoy_pct": 12.0,
+          "p25_yoy_pct": 12.0,
+          "p75_yoy_pct": 12.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 132.1
+        },
+        {
+          "year": 2024,
+          "n": 26,
+          "median_value": 1410500,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 134.5
+        },
+        {
+          "year": 2025,
+          "n": 26,
+          "median_value": 1410500,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 0.75,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 134.5
+        },
+        {
+          "year": 2026,
+          "n": 26,
+          "median_value": 1375000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": -2.25,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 131.1
+        },
+        {
+          "year": 2027,
+          "n": 26,
+          "median_value": 1253700,
+          "median_yoy_pct": -9.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -9.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 119.5
+        }
+      ]
+    },
+    {
+      "area_id": "coq-town-centre",
+      "area": "Coquitlam Town Centre",
+      "municipality": "Coquitlam",
+      "property_type": "townhouse",
+      "sample_size": 3,
+      "latest_year": 2027,
+      "latest_median_value": 959000,
+      "change_1y_pct": -10.0,
+      "change_3y_pct": -7.7,
+      "change_5y_pct": 13.49,
+      "change_10y_pct": 29.95,
+      "series": [
+        {
+          "year": 2018,
+          "n": 3,
+          "median_value": 738000,
+          "median_yoy_pct": 20.0,
+          "p25_yoy_pct": 9.5,
+          "p75_yoy_pct": 20.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 3,
+          "median_value": 795000,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 8.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 107.7
+        },
+        {
+          "year": 2020,
+          "n": 3,
+          "median_value": 739000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -8.5,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 100.1
+        },
+        {
+          "year": 2021,
+          "n": 3,
+          "median_value": 735000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 3.5,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 99.6
+        },
+        {
+          "year": 2022,
+          "n": 3,
+          "median_value": 845000,
+          "median_yoy_pct": 15.0,
+          "p25_yoy_pct": 15.0,
+          "p75_yoy_pct": 19.0,
+          "jurisdiction_yoy_pct": 25.0,
+          "indexed_value": 114.5
+        },
+        {
+          "year": 2023,
+          "n": 3,
+          "median_value": 1029000,
+          "median_yoy_pct": 22.0,
+          "p25_yoy_pct": 15.0,
+          "p75_yoy_pct": 22.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 139.4
+        },
+        {
+          "year": 2024,
+          "n": 3,
+          "median_value": 1039000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 140.8
+        },
+        {
+          "year": 2025,
+          "n": 3,
+          "median_value": 1046000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -0.5,
+          "p75_yoy_pct": 0.5,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 141.7
+        },
+        {
+          "year": 2026,
+          "n": 3,
+          "median_value": 1065000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 144.3
+        },
+        {
+          "year": 2027,
+          "n": 3,
+          "median_value": 959000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -8.5,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 129.9
+        }
+      ]
+    },
+    {
+      "area_id": "dlt-ladner-tsawwassen",
+      "area": "Delta (Ladner / Tsawwassen)",
+      "municipality": "Delta",
+      "property_type": "house",
+      "sample_size": 25,
+      "latest_year": 2027,
+      "latest_median_value": 1176800,
+      "change_1y_pct": -7.0,
+      "change_3y_pct": -11.02,
+      "change_5y_pct": 0.62,
+      "change_10y_pct": 24.42,
+      "series": [
+        {
+          "year": 2018,
+          "n": 25,
+          "median_value": 945800,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 25,
+          "median_value": 953900,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -4.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 100.9
+        },
+        {
+          "year": 2020,
+          "n": 25,
+          "median_value": 847800,
+          "median_yoy_pct": -9.0,
+          "p25_yoy_pct": -11.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 89.6
+        },
+        {
+          "year": 2021,
+          "n": 25,
+          "median_value": 887100,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 93.8
+        },
+        {
+          "year": 2022,
+          "n": 25,
+          "median_value": 1169600,
+          "median_yoy_pct": 26.0,
+          "p25_yoy_pct": 20.0,
+          "p75_yoy_pct": 35.0,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 123.7
+        },
+        {
+          "year": 2023,
+          "n": 25,
+          "median_value": 1309600,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 8.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 138.5
+        },
+        {
+          "year": 2024,
+          "n": 25,
+          "median_value": 1322600,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 139.8
+        },
+        {
+          "year": 2025,
+          "n": 25,
+          "median_value": 1338500,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 141.5
+        },
+        {
+          "year": 2026,
+          "n": 25,
+          "median_value": 1290900,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 136.5
+        },
+        {
+          "year": 2027,
+          "n": 25,
+          "median_value": 1176800,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 124.4
+        }
+      ]
+    },
+    {
+      "area_id": "lng-willoughby",
+      "area": "Langley",
+      "municipality": "Langley",
+      "property_type": "condo",
+      "sample_size": 3,
+      "latest_year": 2027,
+      "latest_median_value": 430000,
+      "change_1y_pct": -15.0,
+      "change_3y_pct": -17.78,
+      "change_5y_pct": 1.18,
+      "change_10y_pct": 49.31,
+      "series": [
+        {
+          "year": 2018,
+          "n": 3,
+          "median_value": 288000,
+          "median_yoy_pct": 31.0,
+          "p25_yoy_pct": 30.0,
+          "p75_yoy_pct": 44.0,
+          "jurisdiction_yoy_pct": 19.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 3,
+          "median_value": 364000,
+          "median_yoy_pct": 26.0,
+          "p25_yoy_pct": 26.0,
+          "p75_yoy_pct": 29.5,
+          "jurisdiction_yoy_pct": 14.0,
+          "indexed_value": 126.4
+        },
+        {
+          "year": 2020,
+          "n": 3,
+          "median_value": 335000,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 116.3
+        },
+        {
+          "year": 2021,
+          "n": 3,
+          "median_value": 341000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": -0.5,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 118.4
+        },
+        {
+          "year": 2022,
+          "n": 3,
+          "median_value": 425000,
+          "median_yoy_pct": 25.0,
+          "p25_yoy_pct": 21.0,
+          "p75_yoy_pct": 25.0,
+          "jurisdiction_yoy_pct": 27.0,
+          "indexed_value": 147.6
+        },
+        {
+          "year": 2023,
+          "n": 3,
+          "median_value": 510000,
+          "median_yoy_pct": 20.0,
+          "p25_yoy_pct": 19.0,
+          "p75_yoy_pct": 21.0,
+          "jurisdiction_yoy_pct": 16.0,
+          "indexed_value": 177.1
+        },
+        {
+          "year": 2024,
+          "n": 3,
+          "median_value": 523000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 3.5,
+          "p75_yoy_pct": 4.5,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 181.6
+        },
+        {
+          "year": 2025,
+          "n": 3,
+          "median_value": 527000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 0.5,
+          "p75_yoy_pct": 2.5,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 183.0
+        },
+        {
+          "year": 2026,
+          "n": 3,
+          "median_value": 506000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.5,
+          "p75_yoy_pct": -4.5,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 175.7
+        },
+        {
+          "year": 2027,
+          "n": 3,
+          "median_value": 430000,
+          "median_yoy_pct": -15.0,
+          "p25_yoy_pct": -15.0,
+          "p75_yoy_pct": -13.5,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 149.3
+        }
+      ]
+    },
+    {
+      "area_id": "lng-willoughby",
+      "area": "Langley",
+      "municipality": "Langley",
+      "property_type": "house",
+      "sample_size": 3,
+      "latest_year": 2027,
+      "latest_median_value": 1276000,
+      "change_1y_pct": -7.0,
+      "change_3y_pct": -13.2,
+      "change_5y_pct": -3.41,
+      "change_10y_pct": 33.61,
+      "series": [
+        {
+          "year": 2018,
+          "n": 3,
+          "median_value": 955000,
+          "median_yoy_pct": 17.0,
+          "p25_yoy_pct": 9.5,
+          "p75_yoy_pct": 18.0,
+          "jurisdiction_yoy_pct": 17.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 3,
+          "median_value": 1051000,
+          "median_yoy_pct": 10.0,
+          "p25_yoy_pct": 9.5,
+          "p75_yoy_pct": 31.5,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 110.1
+        },
+        {
+          "year": 2020,
+          "n": 3,
+          "median_value": 915000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": -5.5,
+          "p75_yoy_pct": 22.5,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 95.8
+        },
+        {
+          "year": 2021,
+          "n": 3,
+          "median_value": 977000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 102.3
+        },
+        {
+          "year": 2022,
+          "n": 3,
+          "median_value": 1321000,
+          "median_yoy_pct": 30.0,
+          "p25_yoy_pct": 18.5,
+          "p75_yoy_pct": 34.0,
+          "jurisdiction_yoy_pct": 30.0,
+          "indexed_value": 138.3
+        },
+        {
+          "year": 2023,
+          "n": 3,
+          "median_value": 1443000,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 6.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 151.1
+        },
+        {
+          "year": 2024,
+          "n": 3,
+          "median_value": 1470000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 153.9
+        },
+        {
+          "year": 2025,
+          "n": 3,
+          "median_value": 1454000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 152.3
+        },
+        {
+          "year": 2026,
+          "n": 3,
+          "median_value": 1399000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": -3.0,
+          "indexed_value": 146.5
+        },
+        {
+          "year": 2027,
+          "n": 3,
+          "median_value": 1276000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -3.5,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 133.6
+        }
+      ]
+    },
+    {
+      "area_id": "lng-willoughby",
+      "area": "Langley",
+      "municipality": "Langley",
+      "property_type": "townhouse",
+      "sample_size": 4,
+      "latest_year": 2027,
+      "latest_median_value": 703000,
+      "change_1y_pct": -10.5,
+      "change_3y_pct": -12.62,
+      "change_5y_pct": 0.43,
+      "change_10y_pct": 37.17,
+      "series": [
+        {
+          "year": 2018,
+          "n": 4,
+          "median_value": 512500,
+          "median_yoy_pct": 17.5,
+          "p25_yoy_pct": 17.0,
+          "p75_yoy_pct": 18.75,
+          "jurisdiction_yoy_pct": 17.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 4,
+          "median_value": 565500,
+          "median_yoy_pct": 10.0,
+          "p25_yoy_pct": 10.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 110.3
+        },
+        {
+          "year": 2020,
+          "n": 4,
+          "median_value": 539000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.25,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 105.2
+        },
+        {
+          "year": 2021,
+          "n": 4,
+          "median_value": 560000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 109.3
+        },
+        {
+          "year": 2022,
+          "n": 4,
+          "median_value": 700000,
+          "median_yoy_pct": 25.5,
+          "p25_yoy_pct": 16.5,
+          "p75_yoy_pct": 34.0,
+          "jurisdiction_yoy_pct": 30.0,
+          "indexed_value": 136.6
+        },
+        {
+          "year": 2023,
+          "n": 4,
+          "median_value": 787500,
+          "median_yoy_pct": 12.5,
+          "p25_yoy_pct": 9.75,
+          "p75_yoy_pct": 15.25,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 153.7
+        },
+        {
+          "year": 2024,
+          "n": 4,
+          "median_value": 804500,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 1.5,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 157.0
+        },
+        {
+          "year": 2025,
+          "n": 4,
+          "median_value": 799500,
+          "median_yoy_pct": -0.5,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 156.0
+        },
+        {
+          "year": 2026,
+          "n": 4,
+          "median_value": 786500,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": -1.75,
+          "jurisdiction_yoy_pct": -3.0,
+          "indexed_value": 153.5
+        },
+        {
+          "year": 2027,
+          "n": 4,
+          "median_value": 703000,
+          "median_yoy_pct": -10.5,
+          "p25_yoy_pct": -13.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 137.2
+        }
+      ]
+    },
+    {
+      "area_id": "nvn-lonsdale",
+      "area": "North Vancouver",
+      "municipality": "North Vancouver",
+      "property_type": "condo",
+      "sample_size": 7,
+      "latest_year": 2027,
+      "latest_median_value": 717000,
+      "change_1y_pct": -7.0,
+      "change_3y_pct": -10.82,
+      "change_5y_pct": -2.58,
+      "change_10y_pct": -0.14,
+      "series": [
+        {
+          "year": 2018,
+          "n": 7,
+          "median_value": 718000,
+          "median_yoy_pct": 22.0,
+          "p25_yoy_pct": 19.0,
+          "p75_yoy_pct": 25.0,
+          "jurisdiction_yoy_pct": 10.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 7,
+          "median_value": 762000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 3.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 106.1
+        },
+        {
+          "year": 2020,
+          "n": 7,
+          "median_value": 688000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -12.0,
+          "p75_yoy_pct": -9.0,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 95.8
+        },
+        {
+          "year": 2021,
+          "n": 7,
+          "median_value": 699000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 1.5,
+          "p75_yoy_pct": 3.5,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 97.4
+        },
+        {
+          "year": 2022,
+          "n": 7,
+          "median_value": 736000,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 15.0,
+          "indexed_value": 102.5
+        },
+        {
+          "year": 2023,
+          "n": 7,
+          "median_value": 821000,
+          "median_yoy_pct": 11.0,
+          "p25_yoy_pct": 11.0,
+          "p75_yoy_pct": 12.0,
+          "jurisdiction_yoy_pct": 9.0,
+          "indexed_value": 114.3
+        },
+        {
+          "year": 2024,
+          "n": 7,
+          "median_value": 804000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -1.5,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 112.0
+        },
+        {
+          "year": 2025,
+          "n": 7,
+          "median_value": 802000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": 1.5,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 111.7
+        },
+        {
+          "year": 2026,
+          "n": 7,
+          "median_value": 776000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.5,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 108.1
+        },
+        {
+          "year": 2027,
+          "n": 7,
+          "median_value": 717000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -3.5,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 99.9
+        }
+      ]
+    },
+    {
+      "area_id": "nvn-lonsdale",
+      "area": "North Vancouver",
+      "municipality": "North Vancouver",
+      "property_type": "house",
+      "sample_size": 8,
+      "latest_year": 2027,
+      "latest_median_value": 1723000,
+      "change_1y_pct": -4.0,
+      "change_3y_pct": -11.16,
+      "change_5y_pct": -5.02,
+      "change_10y_pct": 7.32,
+      "series": [
+        {
+          "year": 2018,
+          "n": 8,
+          "median_value": 1605500,
+          "median_yoy_pct": 4.5,
+          "p25_yoy_pct": 3.5,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 8,
+          "median_value": 1549500,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -4.25,
+          "p75_yoy_pct": -1.25,
+          "jurisdiction_yoy_pct": 1.5,
+          "indexed_value": 96.5
+        },
+        {
+          "year": 2020,
+          "n": 8,
+          "median_value": 1381000,
+          "median_yoy_pct": -10.5,
+          "p25_yoy_pct": -12.0,
+          "p75_yoy_pct": -9.75,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 86.0
+        },
+        {
+          "year": 2021,
+          "n": 8,
+          "median_value": 1484500,
+          "median_yoy_pct": 7.5,
+          "p25_yoy_pct": 6.75,
+          "p75_yoy_pct": 8.25,
+          "jurisdiction_yoy_pct": 4.5,
+          "indexed_value": 92.5
+        },
+        {
+          "year": 2022,
+          "n": 8,
+          "median_value": 1814000,
+          "median_yoy_pct": 22.0,
+          "p25_yoy_pct": 20.75,
+          "p75_yoy_pct": 22.75,
+          "jurisdiction_yoy_pct": 17.5,
+          "indexed_value": 113.0
+        },
+        {
+          "year": 2023,
+          "n": 8,
+          "median_value": 1940200,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 4.75,
+          "p75_yoy_pct": 8.5,
+          "jurisdiction_yoy_pct": 7.5,
+          "indexed_value": 120.8
+        },
+        {
+          "year": 2024,
+          "n": 8,
+          "median_value": 1939350,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 1.25,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 120.8
+        },
+        {
+          "year": 2025,
+          "n": 8,
+          "median_value": 1950250,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 1.25,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 121.5
+        },
+        {
+          "year": 2026,
+          "n": 8,
+          "median_value": 1856000,
+          "median_yoy_pct": -6.5,
+          "p25_yoy_pct": -7.25,
+          "p75_yoy_pct": -2.75,
+          "jurisdiction_yoy_pct": -3.5,
+          "indexed_value": 115.6
+        },
+        {
+          "year": 2027,
+          "n": 8,
+          "median_value": 1723000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -7.5,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 107.3
+        }
+      ]
+    },
+    {
+      "area_id": "nwm-downtown",
+      "area": "New Westminster",
+      "municipality": "New Westminster",
+      "property_type": "condo",
+      "sample_size": 19,
+      "latest_year": 2027,
+      "latest_median_value": 488000,
+      "change_1y_pct": -11.0,
+      "change_3y_pct": -20.52,
+      "change_5y_pct": -4.31,
+      "change_10y_pct": 10.41,
+      "series": [
+        {
+          "year": 2018,
+          "n": 17,
+          "median_value": 442000,
+          "median_yoy_pct": 33.0,
+          "p25_yoy_pct": 21.0,
+          "p75_yoy_pct": 40.0,
+          "jurisdiction_yoy_pct": 12.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 17,
+          "median_value": 511000,
+          "median_yoy_pct": 23.0,
+          "p25_yoy_pct": 17.0,
+          "p75_yoy_pct": 23.0,
+          "jurisdiction_yoy_pct": 9.0,
+          "indexed_value": 115.6
+        },
+        {
+          "year": 2020,
+          "n": 17,
+          "median_value": 470000,
+          "median_yoy_pct": -9.0,
+          "p25_yoy_pct": -13.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 106.3
+        },
+        {
+          "year": 2021,
+          "n": 17,
+          "median_value": 484000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 109.5
+        },
+        {
+          "year": 2022,
+          "n": 17,
+          "median_value": 510000,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 115.4
+        },
+        {
+          "year": 2023,
+          "n": 17,
+          "median_value": 584000,
+          "median_yoy_pct": 11.0,
+          "p25_yoy_pct": 10.0,
+          "p75_yoy_pct": 15.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 132.1
+        },
+        {
+          "year": 2024,
+          "n": 17,
+          "median_value": 614000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 138.9
+        },
+        {
+          "year": 2025,
+          "n": 19,
+          "median_value": 581000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 131.4
+        },
+        {
+          "year": 2026,
+          "n": 19,
+          "median_value": 551000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -3.0,
+          "indexed_value": 124.7
+        },
+        {
+          "year": 2027,
+          "n": 19,
+          "median_value": 488000,
+          "median_yoy_pct": -11.0,
+          "p25_yoy_pct": -13.5,
+          "p75_yoy_pct": -10.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 110.4
+        }
+      ]
+    },
+    {
+      "area_id": "nwm-downtown",
+      "area": "New Westminster",
+      "municipality": "New Westminster",
+      "property_type": "house",
+      "sample_size": 5,
+      "latest_year": 2027,
+      "latest_median_value": 1496000,
+      "change_1y_pct": -10.0,
+      "change_3y_pct": -6.86,
+      "change_5y_pct": 3.96,
+      "change_10y_pct": 30.31,
+      "series": [
+        {
+          "year": 2018,
+          "n": 5,
+          "median_value": 1148000,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 12.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 5,
+          "median_value": 1129000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 9.0,
+          "indexed_value": 98.3
+        },
+        {
+          "year": 2020,
+          "n": 5,
+          "median_value": 1073000,
+          "median_yoy_pct": -11.0,
+          "p25_yoy_pct": -12.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 93.5
+        },
+        {
+          "year": 2021,
+          "n": 5,
+          "median_value": 1140000,
+          "median_yoy_pct": 7.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 16.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 99.3
+        },
+        {
+          "year": 2022,
+          "n": 5,
+          "median_value": 1439000,
+          "median_yoy_pct": 20.0,
+          "p25_yoy_pct": 16.0,
+          "p75_yoy_pct": 30.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 125.3
+        },
+        {
+          "year": 2023,
+          "n": 5,
+          "median_value": 1611000,
+          "median_yoy_pct": 10.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 12.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 140.3
+        },
+        {
+          "year": 2024,
+          "n": 5,
+          "median_value": 1606100,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 139.9
+        },
+        {
+          "year": 2025,
+          "n": 5,
+          "median_value": 1602000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 0.0,
+          "indexed_value": 139.5
+        },
+        {
+          "year": 2026,
+          "n": 5,
+          "median_value": 1669000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 3.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": -3.0,
+          "indexed_value": 145.4
+        },
+        {
+          "year": 2027,
+          "n": 5,
+          "median_value": 1496000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -13.0,
+          "p75_yoy_pct": -9.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 130.3
+        }
+      ]
+    },
+    {
+      "area_id": "pmd-suter-brook",
+      "area": "Port Moody",
+      "municipality": "Port Moody",
+      "property_type": "condo",
+      "sample_size": 4,
+      "latest_year": 2027,
+      "latest_median_value": 666000,
+      "change_1y_pct": -7.0,
+      "change_3y_pct": -8.26,
+      "change_5y_pct": 1.91,
+      "change_10y_pct": 23.22,
+      "series": [
+        {
+          "year": 2018,
+          "n": 4,
+          "median_value": 540500,
+          "median_yoy_pct": 17.0,
+          "p25_yoy_pct": 15.75,
+          "p75_yoy_pct": 18.0,
+          "jurisdiction_yoy_pct": 9.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 4,
+          "median_value": 609500,
+          "median_yoy_pct": 12.5,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 21.0,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 112.8
+        },
+        {
+          "year": 2020,
+          "n": 4,
+          "median_value": 594000,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -6.25,
+          "p75_yoy_pct": -4.25,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 109.9
+        },
+        {
+          "year": 2021,
+          "n": 4,
+          "median_value": 586500,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 108.5
+        },
+        {
+          "year": 2022,
+          "n": 4,
+          "median_value": 653500,
+          "median_yoy_pct": 14.0,
+          "p25_yoy_pct": 11.75,
+          "p75_yoy_pct": 16.5,
+          "jurisdiction_yoy_pct": 22.0,
+          "indexed_value": 120.9
+        },
+        {
+          "year": 2023,
+          "n": 4,
+          "median_value": 739500,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 12.0,
+          "p75_yoy_pct": 14.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 136.8
+        },
+        {
+          "year": 2024,
+          "n": 4,
+          "median_value": 726000,
+          "median_yoy_pct": -1.5,
+          "p25_yoy_pct": -4.25,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 134.3
+        },
+        {
+          "year": 2025,
+          "n": 4,
+          "median_value": 753000,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 2.75,
+          "p75_yoy_pct": 3.5,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 139.3
+        },
+        {
+          "year": 2026,
+          "n": 4,
+          "median_value": 711500,
+          "median_yoy_pct": -4.5,
+          "p25_yoy_pct": -5.25,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 131.6
+        },
+        {
+          "year": 2027,
+          "n": 4,
+          "median_value": 666000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -7.25,
+          "p75_yoy_pct": -6.75,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 123.2
+        }
+      ]
+    },
+    {
+      "area_id": "pmd-suter-brook",
+      "area": "Port Moody",
+      "municipality": "Port Moody",
+      "property_type": "townhouse",
+      "sample_size": 21,
+      "latest_year": 2027,
+      "latest_median_value": 854700,
+      "change_1y_pct": -9.0,
+      "change_3y_pct": -8.23,
+      "change_5y_pct": 4.42,
+      "change_10y_pct": 42.87,
+      "series": [
+        {
+          "year": 2018,
+          "n": 18,
+          "median_value": 598250,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 23.0,
+          "jurisdiction_yoy_pct": 9.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 18,
+          "median_value": 677250,
+          "median_yoy_pct": 14.0,
+          "p25_yoy_pct": 14.0,
+          "p75_yoy_pct": 14.0,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 113.2
+        },
+        {
+          "year": 2020,
+          "n": 18,
+          "median_value": 645100,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 107.8
+        },
+        {
+          "year": 2021,
+          "n": 18,
+          "median_value": 661300,
+          "median_yoy_pct": 2.5,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 110.5
+        },
+        {
+          "year": 2022,
+          "n": 21,
+          "median_value": 818500,
+          "median_yoy_pct": 21.0,
+          "p25_yoy_pct": 19.25,
+          "p75_yoy_pct": 22.0,
+          "jurisdiction_yoy_pct": 22.0,
+          "indexed_value": 136.8
+        },
+        {
+          "year": 2023,
+          "n": 21,
+          "median_value": 910000,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 11.0,
+          "p75_yoy_pct": 15.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 152.1
+        },
+        {
+          "year": 2024,
+          "n": 21,
+          "median_value": 931400,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 155.7
+        },
+        {
+          "year": 2025,
+          "n": 21,
+          "median_value": 975600,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 2.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 163.1
+        },
+        {
+          "year": 2026,
+          "n": 21,
+          "median_value": 920400,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 153.8
+        },
+        {
+          "year": 2027,
+          "n": 21,
+          "median_value": 854700,
+          "median_yoy_pct": -9.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 142.9
+        }
+      ]
+    },
+    {
+      "area_id": "rmd-city-centre",
+      "area": "Richmond City Centre",
+      "municipality": "Richmond",
+      "property_type": "condo",
+      "sample_size": 9,
+      "latest_year": 2027,
+      "latest_median_value": 664000,
+      "change_1y_pct": -10.0,
+      "change_3y_pct": -21.33,
+      "change_5y_pct": -9.91,
+      "change_10y_pct": 3.27,
+      "series": [
+        {
+          "year": 2018,
+          "n": 4,
+          "median_value": 643000,
+          "median_yoy_pct": 22.0,
+          "p25_yoy_pct": 22.0,
+          "p75_yoy_pct": 22.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 4,
+          "median_value": 677500,
+          "median_yoy_pct": 5.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 105.4
+        },
+        {
+          "year": 2020,
+          "n": 4,
+          "median_value": 623500,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -11.0,
+          "indexed_value": 97.0
+        },
+        {
+          "year": 2021,
+          "n": 4,
+          "median_value": 629000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 97.8
+        },
+        {
+          "year": 2022,
+          "n": 9,
+          "median_value": 737000,
+          "median_yoy_pct": 8.5,
+          "p25_yoy_pct": 6.25,
+          "p75_yoy_pct": 10.5,
+          "jurisdiction_yoy_pct": 16.0,
+          "indexed_value": 114.6
+        },
+        {
+          "year": 2023,
+          "n": 9,
+          "median_value": 788000,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 7.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 122.6
+        },
+        {
+          "year": 2024,
+          "n": 9,
+          "median_value": 844000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 131.3
+        },
+        {
+          "year": 2025,
+          "n": 9,
+          "median_value": 822000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 127.8
+        },
+        {
+          "year": 2026,
+          "n": 9,
+          "median_value": 736000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -6.0,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 114.5
+        },
+        {
+          "year": 2027,
+          "n": 9,
+          "median_value": 664000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 103.3
+        }
+      ]
+    },
+    {
+      "area_id": "rmd-city-centre",
+      "area": "Richmond City Centre",
+      "municipality": "Richmond",
+      "property_type": "house",
+      "sample_size": 18,
+      "latest_year": 2027,
+      "latest_median_value": 1462900,
+      "change_1y_pct": -14.5,
+      "change_3y_pct": -22.86,
+      "change_5y_pct": -15.61,
+      "change_10y_pct": -12.93,
+      "series": [
+        {
+          "year": 2018,
+          "n": 18,
+          "median_value": 1680100,
+          "median_yoy_pct": 5.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 18,
+          "median_value": 1568900,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -7.75,
+          "p75_yoy_pct": 0.25,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 93.4
+        },
+        {
+          "year": 2020,
+          "n": 18,
+          "median_value": 1301350,
+          "median_yoy_pct": -17.0,
+          "p25_yoy_pct": -17.0,
+          "p75_yoy_pct": -17.0,
+          "jurisdiction_yoy_pct": -11.0,
+          "indexed_value": 77.5
+        },
+        {
+          "year": 2021,
+          "n": 18,
+          "median_value": 1399750,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 7.0,
+          "p75_yoy_pct": 8.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 83.3
+        },
+        {
+          "year": 2022,
+          "n": 18,
+          "median_value": 1733500,
+          "median_yoy_pct": 23.0,
+          "p25_yoy_pct": 23.0,
+          "p75_yoy_pct": 23.0,
+          "jurisdiction_yoy_pct": 16.0,
+          "indexed_value": 103.2
+        },
+        {
+          "year": 2023,
+          "n": 18,
+          "median_value": 1823600,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 108.5
+        },
+        {
+          "year": 2024,
+          "n": 18,
+          "median_value": 1896300,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 3.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 112.9
+        },
+        {
+          "year": 2025,
+          "n": 18,
+          "median_value": 1883100,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": -0.25,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 112.1
+        },
+        {
+          "year": 2026,
+          "n": 18,
+          "median_value": 1718050,
+          "median_yoy_pct": -8.5,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -7.25,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 102.3
+        },
+        {
+          "year": 2027,
+          "n": 18,
+          "median_value": 1462900,
+          "median_yoy_pct": -14.5,
+          "p25_yoy_pct": -15.0,
+          "p75_yoy_pct": -13.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 87.1
+        }
+      ]
+    },
+    {
+      "area_id": "rmd-city-centre",
+      "area": "Richmond City Centre",
+      "municipality": "Richmond",
+      "property_type": "townhouse",
+      "sample_size": 5,
+      "latest_year": 2027,
+      "latest_median_value": 2080000,
+      "change_1y_pct": -2.0,
+      "change_3y_pct": 1.49,
+      "change_5y_pct": 28.67,
+      "change_10y_pct": 28.67,
+      "series": [
+        {
+          "year": 2022,
+          "n": 4,
+          "median_value": 1616500,
+          "median_yoy_pct": null,
+          "p25_yoy_pct": null,
+          "p75_yoy_pct": null,
+          "jurisdiction_yoy_pct": 16.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2023,
+          "n": 4,
+          "median_value": 2181000,
+          "median_yoy_pct": 35.0,
+          "p25_yoy_pct": 33.75,
+          "p75_yoy_pct": 36.0,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 134.9
+        },
+        {
+          "year": 2024,
+          "n": 4,
+          "median_value": 2049500,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -6.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 126.8
+        },
+        {
+          "year": 2025,
+          "n": 5,
+          "median_value": 2230000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 138.0
+        },
+        {
+          "year": 2026,
+          "n": 5,
+          "median_value": 2101000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -7.0,
+          "p75_yoy_pct": -6.0,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 130.0
+        },
+        {
+          "year": 2027,
+          "n": 5,
+          "median_value": 2080000,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 128.7
+        }
+      ]
+    },
+    {
+      "area_id": "rmd-steveston",
+      "area": "Steveston",
+      "municipality": "Richmond",
+      "property_type": "condo",
+      "sample_size": 16,
+      "latest_year": 2027,
+      "latest_median_value": 582100,
+      "change_1y_pct": -12.0,
+      "change_3y_pct": -14.97,
+      "change_5y_pct": 0.15,
+      "change_10y_pct": 15.77,
+      "series": [
+        {
+          "year": 2018,
+          "n": 16,
+          "median_value": 502800,
+          "median_yoy_pct": 27.0,
+          "p25_yoy_pct": 22.25,
+          "p75_yoy_pct": 27.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 16,
+          "median_value": 548950,
+          "median_yoy_pct": 15.0,
+          "p25_yoy_pct": 2.75,
+          "p75_yoy_pct": 15.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 109.2
+        },
+        {
+          "year": 2020,
+          "n": 16,
+          "median_value": 486950,
+          "median_yoy_pct": -12.0,
+          "p25_yoy_pct": -13.25,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -11.0,
+          "indexed_value": 96.8
+        },
+        {
+          "year": 2021,
+          "n": 16,
+          "median_value": 494400,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 98.3
+        },
+        {
+          "year": 2022,
+          "n": 16,
+          "median_value": 581250,
+          "median_yoy_pct": 12.0,
+          "p25_yoy_pct": 3.75,
+          "p75_yoy_pct": 17.5,
+          "jurisdiction_yoy_pct": 16.0,
+          "indexed_value": 115.6
+        },
+        {
+          "year": 2023,
+          "n": 16,
+          "median_value": 647300,
+          "median_yoy_pct": 12.0,
+          "p25_yoy_pct": 11.0,
+          "p75_yoy_pct": 19.5,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 128.7
+        },
+        {
+          "year": 2024,
+          "n": 16,
+          "median_value": 684600,
+          "median_yoy_pct": 4.5,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 136.2
+        },
+        {
+          "year": 2025,
+          "n": 16,
+          "median_value": 723600,
+          "median_yoy_pct": 3.5,
+          "p25_yoy_pct": 2.75,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 143.9
+        },
+        {
+          "year": 2026,
+          "n": 16,
+          "median_value": 668950,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -9.25,
+          "p75_yoy_pct": -7.75,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 133.0
+        },
+        {
+          "year": 2027,
+          "n": 16,
+          "median_value": 582100,
+          "median_yoy_pct": -12.0,
+          "p25_yoy_pct": -13.5,
+          "p75_yoy_pct": -9.75,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 115.8
+        }
+      ]
+    },
+    {
+      "area_id": "rmd-steveston",
+      "area": "Steveston",
+      "municipality": "Richmond",
+      "property_type": "house",
+      "sample_size": 24,
+      "latest_year": 2027,
+      "latest_median_value": 1675800,
+      "change_1y_pct": -8.0,
+      "change_3y_pct": -17.29,
+      "change_5y_pct": -9.46,
+      "change_10y_pct": 3.57,
+      "series": [
+        {
+          "year": 2018,
+          "n": 23,
+          "median_value": 1618000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 3.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 24,
+          "median_value": 1615000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -6.5,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 99.8
+        },
+        {
+          "year": 2020,
+          "n": 24,
+          "median_value": 1432000,
+          "median_yoy_pct": -14.0,
+          "p25_yoy_pct": -17.25,
+          "p75_yoy_pct": -10.0,
+          "jurisdiction_yoy_pct": -11.0,
+          "indexed_value": 88.5
+        },
+        {
+          "year": 2021,
+          "n": 24,
+          "median_value": 1582400,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 97.8
+        },
+        {
+          "year": 2022,
+          "n": 24,
+          "median_value": 1850950,
+          "median_yoy_pct": 17.5,
+          "p25_yoy_pct": 13.75,
+          "p75_yoy_pct": 20.0,
+          "jurisdiction_yoy_pct": 16.0,
+          "indexed_value": 114.4
+        },
+        {
+          "year": 2023,
+          "n": 24,
+          "median_value": 2045150,
+          "median_yoy_pct": 6.5,
+          "p25_yoy_pct": 2.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 126.4
+        },
+        {
+          "year": 2024,
+          "n": 24,
+          "median_value": 2026200,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 3.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 125.2
+        },
+        {
+          "year": 2025,
+          "n": 24,
+          "median_value": 2054500,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 127.0
+        },
+        {
+          "year": 2026,
+          "n": 24,
+          "median_value": 1854800,
+          "median_yoy_pct": -8.5,
+          "p25_yoy_pct": -11.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 114.6
+        },
+        {
+          "year": 2027,
+          "n": 24,
+          "median_value": 1675800,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 103.6
+        }
+      ]
+    },
+    {
+      "area_id": "rmd-steveston",
+      "area": "Steveston",
+      "municipality": "Richmond",
+      "property_type": "townhouse",
+      "sample_size": 3,
+      "latest_year": 2027,
+      "latest_median_value": 762000,
+      "change_1y_pct": -10.0,
+      "change_3y_pct": -15.99,
+      "change_5y_pct": 1.74,
+      "change_10y_pct": 20.19,
+      "series": [
+        {
+          "year": 2018,
+          "n": 3,
+          "median_value": 634000,
+          "median_yoy_pct": 11.0,
+          "p25_yoy_pct": -22.5,
+          "p75_yoy_pct": 11.0,
+          "jurisdiction_yoy_pct": 7.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 3,
+          "median_value": 674000,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 6.0,
+          "p75_yoy_pct": 16.0,
+          "jurisdiction_yoy_pct": 2.0,
+          "indexed_value": 106.3
+        },
+        {
+          "year": 2020,
+          "n": 3,
+          "median_value": 620000,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -11.0,
+          "indexed_value": 97.8
+        },
+        {
+          "year": 2021,
+          "n": 3,
+          "median_value": 632000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 99.7
+        },
+        {
+          "year": 2022,
+          "n": 3,
+          "median_value": 749000,
+          "median_yoy_pct": 14.0,
+          "p25_yoy_pct": 9.5,
+          "p75_yoy_pct": 16.5,
+          "jurisdiction_yoy_pct": 16.0,
+          "indexed_value": 118.1
+        },
+        {
+          "year": 2023,
+          "n": 3,
+          "median_value": 849000,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 6.5,
+          "p75_yoy_pct": 13.0,
+          "jurisdiction_yoy_pct": 8.0,
+          "indexed_value": 133.9
+        },
+        {
+          "year": 2024,
+          "n": 3,
+          "median_value": 907000,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 3.5,
+          "p75_yoy_pct": 6.5,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 143.1
+        },
+        {
+          "year": 2025,
+          "n": 3,
+          "median_value": 918000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 0.5,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 144.8
+        },
+        {
+          "year": 2026,
+          "n": 3,
+          "median_value": 850000,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -7.5,
+          "jurisdiction_yoy_pct": -7.0,
+          "indexed_value": 134.1
+        },
+        {
+          "year": 2027,
+          "n": 3,
+          "median_value": 762000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -7.5,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 120.2
+        }
+      ]
+    },
+    {
+      "area_id": "sry-city-centre",
+      "area": "Surrey City Centre",
+      "municipality": "Surrey",
+      "property_type": "condo",
+      "sample_size": 2,
+      "latest_year": 2027,
+      "latest_median_value": 496500,
+      "change_1y_pct": -10.5,
+      "change_3y_pct": -22.18,
+      "change_5y_pct": -4.79,
+      "change_10y_pct": 31.35,
+      "series": [
+        {
+          "year": 2018,
+          "n": 2,
+          "median_value": 378000,
+          "median_yoy_pct": 26.5,
+          "p25_yoy_pct": 25.25,
+          "p75_yoy_pct": 27.75,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 2,
+          "median_value": 504500,
+          "median_yoy_pct": 33.5,
+          "p25_yoy_pct": 33.25,
+          "p75_yoy_pct": 33.75,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 133.5
+        },
+        {
+          "year": 2020,
+          "n": 2,
+          "median_value": 454000,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -10.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 120.1
+        },
+        {
+          "year": 2021,
+          "n": 2,
+          "median_value": 461000,
+          "median_yoy_pct": 1.5,
+          "p25_yoy_pct": 1.25,
+          "p75_yoy_pct": 1.75,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 122.0
+        },
+        {
+          "year": 2022,
+          "n": 2,
+          "median_value": 521500,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 12.0,
+          "p75_yoy_pct": 14.0,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 138.0
+        },
+        {
+          "year": 2023,
+          "n": 2,
+          "median_value": 612500,
+          "median_yoy_pct": 17.5,
+          "p25_yoy_pct": 17.25,
+          "p75_yoy_pct": 17.75,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 162.0
+        },
+        {
+          "year": 2024,
+          "n": 2,
+          "median_value": 638000,
+          "median_yoy_pct": 4.5,
+          "p25_yoy_pct": 4.25,
+          "p75_yoy_pct": 4.75,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 168.8
+        },
+        {
+          "year": 2025,
+          "n": 2,
+          "median_value": 625500,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 165.5
+        },
+        {
+          "year": 2026,
+          "n": 2,
+          "median_value": 556500,
+          "median_yoy_pct": -11.0,
+          "p25_yoy_pct": -11.5,
+          "p75_yoy_pct": -10.5,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 147.2
+        },
+        {
+          "year": 2027,
+          "n": 2,
+          "median_value": 496500,
+          "median_yoy_pct": -10.5,
+          "p25_yoy_pct": -10.75,
+          "p75_yoy_pct": -10.25,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 131.3
+        }
+      ]
+    },
+    {
+      "area_id": "sry-city-centre",
+      "area": "Surrey City Centre",
+      "municipality": "Surrey",
+      "property_type": "house",
+      "sample_size": 25,
+      "latest_year": 2027,
+      "latest_median_value": 1166500,
+      "change_1y_pct": -11.0,
+      "change_3y_pct": -16.48,
+      "change_5y_pct": -7.48,
+      "change_10y_pct": 44.85,
+      "series": [
+        {
+          "year": 2018,
+          "n": 25,
+          "median_value": 805300,
+          "median_yoy_pct": 7.0,
+          "p25_yoy_pct": 6.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 25,
+          "median_value": 897000,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 12.25,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 111.4
+        },
+        {
+          "year": 2020,
+          "n": 25,
+          "median_value": 828800,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 102.9
+        },
+        {
+          "year": 2021,
+          "n": 25,
+          "median_value": 905700,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 8.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 112.5
+        },
+        {
+          "year": 2022,
+          "n": 25,
+          "median_value": 1260800,
+          "median_yoy_pct": 36.0,
+          "p25_yoy_pct": 36.0,
+          "p75_yoy_pct": 39.0,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 156.6
+        },
+        {
+          "year": 2023,
+          "n": 25,
+          "median_value": 1420800,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 12.0,
+          "p75_yoy_pct": 13.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 176.4
+        },
+        {
+          "year": 2024,
+          "n": 25,
+          "median_value": 1396700,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 173.4
+        },
+        {
+          "year": 2025,
+          "n": 25,
+          "median_value": 1392900,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 3.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 173.0
+        },
+        {
+          "year": 2026,
+          "n": 25,
+          "median_value": 1289200,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 160.1
+        },
+        {
+          "year": 2027,
+          "n": 25,
+          "median_value": 1166500,
+          "median_yoy_pct": -11.0,
+          "p25_yoy_pct": -13.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 144.9
+        }
+      ]
+    },
+    {
+      "area_id": "sry-city-centre",
+      "area": "Surrey City Centre",
+      "municipality": "Surrey",
+      "property_type": "townhouse",
+      "sample_size": 2,
+      "latest_year": 2027,
+      "latest_median_value": 740400,
+      "change_1y_pct": -9.5,
+      "change_3y_pct": -14.03,
+      "change_5y_pct": 3.24,
+      "change_10y_pct": 37.38,
+      "series": [
+        {
+          "year": 2018,
+          "n": 2,
+          "median_value": 538950,
+          "median_yoy_pct": 41.5,
+          "p25_yoy_pct": 40.25,
+          "p75_yoy_pct": 42.75,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 2,
+          "median_value": 588700,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 9.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 109.2
+        },
+        {
+          "year": 2020,
+          "n": 2,
+          "median_value": 625200,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 5.5,
+          "p75_yoy_pct": 6.5,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 116.0
+        },
+        {
+          "year": 2021,
+          "n": 2,
+          "median_value": 638150,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 2.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 118.4
+        },
+        {
+          "year": 2022,
+          "n": 2,
+          "median_value": 717150,
+          "median_yoy_pct": 12.5,
+          "p25_yoy_pct": 12.25,
+          "p75_yoy_pct": 12.75,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 133.1
+        },
+        {
+          "year": 2023,
+          "n": 2,
+          "median_value": 830250,
+          "median_yoy_pct": 16.0,
+          "p25_yoy_pct": 16.0,
+          "p75_yoy_pct": 16.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 154.0
+        },
+        {
+          "year": 2024,
+          "n": 2,
+          "median_value": 861200,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 3.5,
+          "p75_yoy_pct": 4.5,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 159.8
+        },
+        {
+          "year": 2025,
+          "n": 2,
+          "median_value": 854900,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 158.6
+        },
+        {
+          "year": 2026,
+          "n": 2,
+          "median_value": 818450,
+          "median_yoy_pct": -4.5,
+          "p25_yoy_pct": -4.75,
+          "p75_yoy_pct": -4.25,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 151.9
+        },
+        {
+          "year": 2027,
+          "n": 2,
+          "median_value": 740400,
+          "median_yoy_pct": -9.5,
+          "p25_yoy_pct": -9.75,
+          "p75_yoy_pct": -9.25,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 137.4
+        }
+      ]
+    },
+    {
+      "area_id": "sry-guildford-fleetwood",
+      "area": "Guildford / Fleetwood",
+      "municipality": "Surrey",
+      "property_type": "condo",
+      "sample_size": 4,
+      "latest_year": 2027,
+      "latest_median_value": 441250,
+      "change_1y_pct": -9.5,
+      "change_3y_pct": -14.63,
+      "change_5y_pct": 9.42,
+      "change_10y_pct": 47.48,
+      "series": [
+        {
+          "year": 2018,
+          "n": 4,
+          "median_value": 299200,
+          "median_yoy_pct": 38.0,
+          "p25_yoy_pct": 33.0,
+          "p75_yoy_pct": 40.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 4,
+          "median_value": 385400,
+          "median_yoy_pct": 37.0,
+          "p25_yoy_pct": 12.25,
+          "p75_yoy_pct": 60.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 128.8
+        },
+        {
+          "year": 2020,
+          "n": 4,
+          "median_value": 338950,
+          "median_yoy_pct": -13.0,
+          "p25_yoy_pct": -18.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 113.3
+        },
+        {
+          "year": 2021,
+          "n": 4,
+          "median_value": 345850,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 4.5,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 115.6
+        },
+        {
+          "year": 2022,
+          "n": 4,
+          "median_value": 403250,
+          "median_yoy_pct": 17.5,
+          "p25_yoy_pct": 11.75,
+          "p75_yoy_pct": 22.25,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 134.8
+        },
+        {
+          "year": 2023,
+          "n": 4,
+          "median_value": 500500,
+          "median_yoy_pct": 26.0,
+          "p25_yoy_pct": 23.5,
+          "p75_yoy_pct": 28.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 167.3
+        },
+        {
+          "year": 2024,
+          "n": 4,
+          "median_value": 516850,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 172.7
+        },
+        {
+          "year": 2025,
+          "n": 4,
+          "median_value": 517100,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 1.25,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 172.8
+        },
+        {
+          "year": 2026,
+          "n": 4,
+          "median_value": 488750,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -8.25,
+          "p75_yoy_pct": -5.25,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 163.4
+        },
+        {
+          "year": 2027,
+          "n": 4,
+          "median_value": 441250,
+          "median_yoy_pct": -9.5,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -8.25,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 147.5
+        }
+      ]
+    },
+    {
+      "area_id": "sry-guildford-fleetwood",
+      "area": "Guildford / Fleetwood",
+      "municipality": "Surrey",
+      "property_type": "house",
+      "sample_size": 25,
+      "latest_year": 2027,
+      "latest_median_value": 1188900,
+      "change_1y_pct": -10.0,
+      "change_3y_pct": -15.94,
+      "change_5y_pct": -6.75,
+      "change_10y_pct": 37.96,
+      "series": [
+        {
+          "year": 2018,
+          "n": 25,
+          "median_value": 861800,
+          "median_yoy_pct": 5.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 25,
+          "median_value": 917800,
+          "median_yoy_pct": 8.0,
+          "p25_yoy_pct": 7.0,
+          "p75_yoy_pct": 12.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 106.5
+        },
+        {
+          "year": 2020,
+          "n": 25,
+          "median_value": 851100,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 98.8
+        },
+        {
+          "year": 2021,
+          "n": 25,
+          "median_value": 920700,
+          "median_yoy_pct": 7.0,
+          "p25_yoy_pct": 6.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 106.8
+        },
+        {
+          "year": 2022,
+          "n": 25,
+          "median_value": 1274900,
+          "median_yoy_pct": 38.0,
+          "p25_yoy_pct": 30.0,
+          "p75_yoy_pct": 40.0,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 147.9
+        },
+        {
+          "year": 2023,
+          "n": 25,
+          "median_value": 1461300,
+          "median_yoy_pct": 14.0,
+          "p25_yoy_pct": 12.0,
+          "p75_yoy_pct": 15.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 169.6
+        },
+        {
+          "year": 2024,
+          "n": 25,
+          "median_value": 1414300,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -4.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 164.1
+        },
+        {
+          "year": 2025,
+          "n": 25,
+          "median_value": 1407900,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 163.4
+        },
+        {
+          "year": 2026,
+          "n": 25,
+          "median_value": 1307400,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 151.7
+        },
+        {
+          "year": 2027,
+          "n": 25,
+          "median_value": 1188900,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -11.0,
+          "p75_yoy_pct": -9.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 138.0
+        }
+      ]
+    },
+    {
+      "area_id": "sry-guildford-fleetwood",
+      "area": "Guildford / Fleetwood",
+      "municipality": "Surrey",
+      "property_type": "townhouse",
+      "sample_size": 3,
+      "latest_year": 2027,
+      "latest_median_value": 796000,
+      "change_1y_pct": -9.0,
+      "change_3y_pct": -13.1,
+      "change_5y_pct": 4.87,
+      "change_10y_pct": 27.77,
+      "series": [
+        {
+          "year": 2018,
+          "n": 3,
+          "median_value": 623000,
+          "median_yoy_pct": 31.0,
+          "p25_yoy_pct": 28.5,
+          "p75_yoy_pct": 31.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 3,
+          "median_value": 680000,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 6.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 109.1
+        },
+        {
+          "year": 2020,
+          "n": 3,
+          "median_value": 643000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 103.2
+        },
+        {
+          "year": 2021,
+          "n": 3,
+          "median_value": 656000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 2.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 105.3
+        },
+        {
+          "year": 2022,
+          "n": 3,
+          "median_value": 759000,
+          "median_yoy_pct": 18.0,
+          "p25_yoy_pct": 17.0,
+          "p75_yoy_pct": 22.0,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 121.8
+        },
+        {
+          "year": 2023,
+          "n": 3,
+          "median_value": 874000,
+          "median_yoy_pct": 15.0,
+          "p25_yoy_pct": 15.0,
+          "p75_yoy_pct": 15.0,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 140.3
+        },
+        {
+          "year": 2024,
+          "n": 3,
+          "median_value": 916000,
+          "median_yoy_pct": 5.0,
+          "p25_yoy_pct": 4.5,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 147.0
+        },
+        {
+          "year": 2025,
+          "n": 3,
+          "median_value": 912000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -3.5,
+          "p75_yoy_pct": -0.5,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 146.4
+        },
+        {
+          "year": 2026,
+          "n": 3,
+          "median_value": 876000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.5,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 140.6
+        },
+        {
+          "year": 2027,
+          "n": 3,
+          "median_value": 796000,
+          "median_yoy_pct": -9.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -8.5,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 127.8
+        }
+      ]
+    },
+    {
+      "area_id": "sry-south",
+      "area": "South Surrey / White Rock",
+      "municipality": "Surrey",
+      "property_type": "house",
+      "sample_size": 24,
+      "latest_year": 2027,
+      "latest_median_value": 1364750,
+      "change_1y_pct": -9.5,
+      "change_3y_pct": -16.94,
+      "change_5y_pct": -9.01,
+      "change_10y_pct": 8.15,
+      "series": [
+        {
+          "year": 2018,
+          "n": 24,
+          "median_value": 1261950,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 24,
+          "median_value": 1252250,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": 0.5,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 99.2
+        },
+        {
+          "year": 2020,
+          "n": 24,
+          "median_value": 1080400,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -14.0,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 85.6
+        },
+        {
+          "year": 2021,
+          "n": 24,
+          "median_value": 1226450,
+          "median_yoy_pct": 4.5,
+          "p25_yoy_pct": -2.25,
+          "p75_yoy_pct": 13.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 97.2
+        },
+        {
+          "year": 2022,
+          "n": 24,
+          "median_value": 1499900,
+          "median_yoy_pct": 24.5,
+          "p25_yoy_pct": 23.0,
+          "p75_yoy_pct": 27.5,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 118.9
+        },
+        {
+          "year": 2023,
+          "n": 24,
+          "median_value": 1743000,
+          "median_yoy_pct": 15.0,
+          "p25_yoy_pct": 13.75,
+          "p75_yoy_pct": 16.75,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 138.1
+        },
+        {
+          "year": 2024,
+          "n": 24,
+          "median_value": 1643000,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 3.25,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 130.2
+        },
+        {
+          "year": 2025,
+          "n": 24,
+          "median_value": 1618500,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 128.3
+        },
+        {
+          "year": 2026,
+          "n": 24,
+          "median_value": 1515050,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -7.0,
+          "p75_yoy_pct": -5.75,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 120.1
+        },
+        {
+          "year": 2027,
+          "n": 24,
+          "median_value": 1364750,
+          "median_yoy_pct": -9.5,
+          "p25_yoy_pct": -10.25,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 108.1
+        }
+      ]
+    },
+    {
+      "area_id": "sry-south",
+      "area": "South Surrey / White Rock",
+      "municipality": "Surrey",
+      "property_type": "townhouse",
+      "sample_size": 3,
+      "latest_year": 2027,
+      "latest_median_value": 860000,
+      "change_1y_pct": -8.0,
+      "change_3y_pct": -16.91,
+      "change_5y_pct": -3.8,
+      "change_10y_pct": 12.27,
+      "series": [
+        {
+          "year": 2018,
+          "n": 3,
+          "median_value": 766000,
+          "median_yoy_pct": 16.0,
+          "p25_yoy_pct": 16.0,
+          "p75_yoy_pct": 19.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 3,
+          "median_value": 748000,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 3.5,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": 6.0,
+          "indexed_value": 97.7
+        },
+        {
+          "year": 2020,
+          "n": 3,
+          "median_value": 760000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -2.5,
+          "p75_yoy_pct": 0.5,
+          "jurisdiction_yoy_pct": -4.0,
+          "indexed_value": 99.2
+        },
+        {
+          "year": 2021,
+          "n": 3,
+          "median_value": 775000,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 2.5,
+          "p75_yoy_pct": 3.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 101.2
+        },
+        {
+          "year": 2022,
+          "n": 3,
+          "median_value": 894000,
+          "median_yoy_pct": 15.0,
+          "p25_yoy_pct": 15.0,
+          "p75_yoy_pct": 23.5,
+          "jurisdiction_yoy_pct": 28.0,
+          "indexed_value": 116.7
+        },
+        {
+          "year": 2023,
+          "n": 3,
+          "median_value": 985000,
+          "median_yoy_pct": 11.0,
+          "p25_yoy_pct": 10.5,
+          "p75_yoy_pct": 13.5,
+          "jurisdiction_yoy_pct": 13.0,
+          "indexed_value": 128.6
+        },
+        {
+          "year": 2024,
+          "n": 3,
+          "median_value": 1035000,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 2.5,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 135.1
+        },
+        {
+          "year": 2025,
+          "n": 3,
+          "median_value": 1076000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": 0.5,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 140.5
+        },
+        {
+          "year": 2026,
+          "n": 3,
+          "median_value": 1040000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -3.5,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 135.8
+        },
+        {
+          "year": 2027,
+          "n": 3,
+          "median_value": 860000,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -12.5,
+          "p75_yoy_pct": -7.5,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 112.3
+        }
+      ]
+    },
+    {
+      "area_id": "van-downtown",
+      "area": "Downtown",
+      "municipality": "Vancouver",
+      "property_type": "condo",
+      "sample_size": 50,
+      "latest_year": 2027,
+      "latest_median_value": 671000,
+      "change_1y_pct": -5.0,
+      "change_3y_pct": -13.03,
+      "change_5y_pct": -10.05,
+      "change_10y_pct": -7.32,
+      "series": [
+        {
+          "year": 2018,
+          "n": 50,
+          "median_value": 724000,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 9.0,
+          "p75_yoy_pct": 15.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 50,
+          "median_value": 742500,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 2.5,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 102.6
+        },
+        {
+          "year": 2020,
+          "n": 50,
+          "median_value": 687000,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 94.9
+        },
+        {
+          "year": 2021,
+          "n": 50,
+          "median_value": 714000,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 98.6
+        },
+        {
+          "year": 2022,
+          "n": 50,
+          "median_value": 746000,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 2.25,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 103.0
+        },
+        {
+          "year": 2023,
+          "n": 50,
+          "median_value": 768500,
+          "median_yoy_pct": 3.5,
+          "p25_yoy_pct": 3.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 106.1
+        },
+        {
+          "year": 2024,
+          "n": 50,
+          "median_value": 771500,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -2.75,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 106.6
+        },
+        {
+          "year": 2025,
+          "n": 50,
+          "median_value": 750000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.0,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 103.6
+        },
+        {
+          "year": 2026,
+          "n": 50,
+          "median_value": 705500,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -7.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 97.4
+        },
+        {
+          "year": 2027,
+          "n": 50,
+          "median_value": 671000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -7.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 92.7
+        }
+      ]
+    },
+    {
+      "area_id": "van-downtown",
+      "area": "Downtown",
+      "municipality": "Vancouver",
+      "property_type": "house",
+      "sample_size": 1,
+      "latest_year": 2027,
+      "latest_median_value": 5078000,
+      "change_1y_pct": -26.0,
+      "change_3y_pct": -17.07,
+      "change_5y_pct": -28.2,
+      "change_10y_pct": -49.84,
+      "series": [
+        {
+          "year": 2019,
+          "n": 1,
+          "median_value": 10123000,
+          "median_yoy_pct": null,
+          "p25_yoy_pct": null,
+          "p75_yoy_pct": null,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2020,
+          "n": 1,
+          "median_value": 6361000,
+          "median_yoy_pct": -37.0,
+          "p25_yoy_pct": -37.0,
+          "p75_yoy_pct": -37.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 62.8
+        },
+        {
+          "year": 2021,
+          "n": 1,
+          "median_value": 6361000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 62.8
+        },
+        {
+          "year": 2022,
+          "n": 1,
+          "median_value": 7072000,
+          "median_yoy_pct": 11.0,
+          "p25_yoy_pct": 11.0,
+          "p75_yoy_pct": 11.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 69.9
+        },
+        {
+          "year": 2023,
+          "n": 1,
+          "median_value": 7073000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 69.9
+        },
+        {
+          "year": 2024,
+          "n": 1,
+          "median_value": 6123000,
+          "median_yoy_pct": -13.0,
+          "p25_yoy_pct": -13.0,
+          "p75_yoy_pct": -13.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 60.5
+        },
+        {
+          "year": 2025,
+          "n": 1,
+          "median_value": 7357000,
+          "median_yoy_pct": 20.0,
+          "p25_yoy_pct": 20.0,
+          "p75_yoy_pct": 20.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 72.7
+        },
+        {
+          "year": 2026,
+          "n": 1,
+          "median_value": 6894000,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -6.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 68.1
+        },
+        {
+          "year": 2027,
+          "n": 1,
+          "median_value": 5078000,
+          "median_yoy_pct": -26.0,
+          "p25_yoy_pct": -26.0,
+          "p75_yoy_pct": -26.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 50.2
+        }
+      ]
+    },
+    {
+      "area_id": "van-east",
+      "area": "East Vancouver",
+      "municipality": "Vancouver",
+      "property_type": "condo",
+      "sample_size": 22,
+      "latest_year": 2027,
+      "latest_median_value": 616500,
+      "change_1y_pct": -8.0,
+      "change_3y_pct": -12.99,
+      "change_5y_pct": -4.34,
+      "change_10y_pct": 1.57,
+      "series": [
+        {
+          "year": 2018,
+          "n": 22,
+          "median_value": 607000,
+          "median_yoy_pct": 16.0,
+          "p25_yoy_pct": 13.0,
+          "p75_yoy_pct": 16.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 22,
+          "median_value": 661000,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 9.0,
+          "p75_yoy_pct": 9.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 108.9
+        },
+        {
+          "year": 2020,
+          "n": 22,
+          "median_value": 602500,
+          "median_yoy_pct": -10.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -10.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 99.3
+        },
+        {
+          "year": 2021,
+          "n": 22,
+          "median_value": 626500,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 103.2
+        },
+        {
+          "year": 2022,
+          "n": 22,
+          "median_value": 644500,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 2.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 106.2
+        },
+        {
+          "year": 2023,
+          "n": 22,
+          "median_value": 680000,
+          "median_yoy_pct": 5.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 112.0
+        },
+        {
+          "year": 2024,
+          "n": 22,
+          "median_value": 708500,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 3.25,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 116.7
+        },
+        {
+          "year": 2025,
+          "n": 22,
+          "median_value": 703500,
+          "median_yoy_pct": -1.5,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 115.9
+        },
+        {
+          "year": 2026,
+          "n": 22,
+          "median_value": 670500,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 110.5
+        },
+        {
+          "year": 2027,
+          "n": 22,
+          "median_value": 616500,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 101.6
+        }
+      ]
+    },
+    {
+      "area_id": "van-east",
+      "area": "East Vancouver",
+      "municipality": "Vancouver",
+      "property_type": "house",
+      "sample_size": 25,
+      "latest_year": 2027,
+      "latest_median_value": 1797000,
+      "change_1y_pct": -5.0,
+      "change_3y_pct": -6.36,
+      "change_5y_pct": 6.57,
+      "change_10y_pct": 18.04,
+      "series": [
+        {
+          "year": 2018,
+          "n": 25,
+          "median_value": 1522400,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 25,
+          "median_value": 1449000,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -4.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 95.2
+        },
+        {
+          "year": 2020,
+          "n": 25,
+          "median_value": 1281900,
+          "median_yoy_pct": -11.0,
+          "p25_yoy_pct": -11.0,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 84.2
+        },
+        {
+          "year": 2021,
+          "n": 25,
+          "median_value": 1401500,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 7.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 92.1
+        },
+        {
+          "year": 2022,
+          "n": 25,
+          "median_value": 1686200,
+          "median_yoy_pct": 20.0,
+          "p25_yoy_pct": 19.0,
+          "p75_yoy_pct": 20.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 110.8
+        },
+        {
+          "year": 2023,
+          "n": 25,
+          "median_value": 1787500,
+          "median_yoy_pct": 7.0,
+          "p25_yoy_pct": 6.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 117.4
+        },
+        {
+          "year": 2024,
+          "n": 25,
+          "median_value": 1919000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 126.1
+        },
+        {
+          "year": 2025,
+          "n": 25,
+          "median_value": 1946000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 127.8
+        },
+        {
+          "year": 2026,
+          "n": 25,
+          "median_value": 1893000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 124.3
+        },
+        {
+          "year": 2027,
+          "n": 25,
+          "median_value": 1797000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 118.0
+        }
+      ]
+    },
+    {
+      "area_id": "van-kitsilano",
+      "area": "Kitsilano / West Side",
+      "municipality": "Vancouver",
+      "property_type": "condo",
+      "sample_size": 25,
+      "latest_year": 2027,
+      "latest_median_value": 736000,
+      "change_1y_pct": -8.0,
+      "change_3y_pct": -2.83,
+      "change_5y_pct": -0.41,
+      "change_10y_pct": 19.87,
+      "series": [
+        {
+          "year": 2018,
+          "n": 25,
+          "median_value": 614000,
+          "median_yoy_pct": 15.0,
+          "p25_yoy_pct": 13.0,
+          "p75_yoy_pct": 16.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 25,
+          "median_value": 657000,
+          "median_yoy_pct": 7.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 8.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 107.0
+        },
+        {
+          "year": 2020,
+          "n": 25,
+          "median_value": 613000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 99.8
+        },
+        {
+          "year": 2021,
+          "n": 25,
+          "median_value": 636000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 7.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 103.6
+        },
+        {
+          "year": 2022,
+          "n": 25,
+          "median_value": 739000,
+          "median_yoy_pct": 10.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 18.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 120.4
+        },
+        {
+          "year": 2023,
+          "n": 25,
+          "median_value": 745900,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 121.5
+        },
+        {
+          "year": 2024,
+          "n": 25,
+          "median_value": 757400,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 2.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 123.4
+        },
+        {
+          "year": 2025,
+          "n": 25,
+          "median_value": 755200,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 123.0
+        },
+        {
+          "year": 2026,
+          "n": 25,
+          "median_value": 794000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 129.3
+        },
+        {
+          "year": 2027,
+          "n": 25,
+          "median_value": 736000,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -9.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 119.9
+        }
+      ]
+    },
+    {
+      "area_id": "van-kitsilano",
+      "area": "Kitsilano / West Side",
+      "municipality": "Vancouver",
+      "property_type": "house",
+      "sample_size": 25,
+      "latest_year": 2027,
+      "latest_median_value": 2626000,
+      "change_1y_pct": -5.0,
+      "change_3y_pct": -9.23,
+      "change_5y_pct": -4.94,
+      "change_10y_pct": -6.54,
+      "series": [
+        {
+          "year": 2018,
+          "n": 25,
+          "median_value": 2809700,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 25,
+          "median_value": 2423000,
+          "median_yoy_pct": -12.0,
+          "p25_yoy_pct": -14.0,
+          "p75_yoy_pct": -12.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 86.2
+        },
+        {
+          "year": 2020,
+          "n": 25,
+          "median_value": 2133800,
+          "median_yoy_pct": -11.0,
+          "p25_yoy_pct": -12.0,
+          "p75_yoy_pct": -11.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 75.9
+        },
+        {
+          "year": 2021,
+          "n": 25,
+          "median_value": 2433000,
+          "median_yoy_pct": 12.0,
+          "p25_yoy_pct": 10.0,
+          "p75_yoy_pct": 14.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 86.6
+        },
+        {
+          "year": 2022,
+          "n": 25,
+          "median_value": 2762400,
+          "median_yoy_pct": 13.0,
+          "p25_yoy_pct": 12.0,
+          "p75_yoy_pct": 21.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 98.3
+        },
+        {
+          "year": 2023,
+          "n": 25,
+          "median_value": 2796400,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 99.5
+        },
+        {
+          "year": 2024,
+          "n": 25,
+          "median_value": 2893000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 103.0
+        },
+        {
+          "year": 2025,
+          "n": 25,
+          "median_value": 2960000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": 2.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 105.3
+        },
+        {
+          "year": 2026,
+          "n": 25,
+          "median_value": 2803000,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 99.8
+        },
+        {
+          "year": 2027,
+          "n": 25,
+          "median_value": 2626000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 93.5
+        }
+      ]
+    },
+    {
+      "area_id": "van-mount-pleasant",
+      "area": "Mount Pleasant",
+      "municipality": "Vancouver",
+      "property_type": "condo",
+      "sample_size": 14,
+      "latest_year": 2027,
+      "latest_median_value": 649500,
+      "change_1y_pct": -5.5,
+      "change_3y_pct": -6.95,
+      "change_5y_pct": -5.25,
+      "change_10y_pct": 5.18,
+      "series": [
+        {
+          "year": 2018,
+          "n": 12,
+          "median_value": 617500,
+          "median_yoy_pct": 16.5,
+          "p25_yoy_pct": 15.0,
+          "p75_yoy_pct": 19.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 13,
+          "median_value": 670000,
+          "median_yoy_pct": 5.5,
+          "p25_yoy_pct": 3.75,
+          "p75_yoy_pct": 9.25,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 108.5
+        },
+        {
+          "year": 2020,
+          "n": 13,
+          "median_value": 611000,
+          "median_yoy_pct": -9.0,
+          "p25_yoy_pct": -12.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 98.9
+        },
+        {
+          "year": 2021,
+          "n": 13,
+          "median_value": 628000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 101.7
+        },
+        {
+          "year": 2022,
+          "n": 14,
+          "median_value": 685500,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 11.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 111.0
+        },
+        {
+          "year": 2023,
+          "n": 14,
+          "median_value": 705000,
+          "median_yoy_pct": 6.5,
+          "p25_yoy_pct": 4.25,
+          "p75_yoy_pct": 9.5,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 114.2
+        },
+        {
+          "year": 2024,
+          "n": 14,
+          "median_value": 698000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 2.75,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 113.0
+        },
+        {
+          "year": 2025,
+          "n": 14,
+          "median_value": 700500,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": 1.5,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 113.4
+        },
+        {
+          "year": 2026,
+          "n": 14,
+          "median_value": 693000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -5.75,
+          "p75_yoy_pct": -0.5,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 112.2
+        },
+        {
+          "year": 2027,
+          "n": 14,
+          "median_value": 649500,
+          "median_yoy_pct": -5.5,
+          "p25_yoy_pct": -6.75,
+          "p75_yoy_pct": -3.5,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 105.2
+        }
+      ]
+    },
+    {
+      "area_id": "van-mount-pleasant",
+      "area": "Mount Pleasant",
+      "municipality": "Vancouver",
+      "property_type": "house",
+      "sample_size": 25,
+      "latest_year": 2027,
+      "latest_median_value": 1563300,
+      "change_1y_pct": -7.0,
+      "change_3y_pct": -13.91,
+      "change_5y_pct": -7.43,
+      "change_10y_pct": 7.37,
+      "series": [
+        {
+          "year": 2018,
+          "n": 25,
+          "median_value": 1456000,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 25,
+          "median_value": 1397300,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 96.0
+        },
+        {
+          "year": 2020,
+          "n": 25,
+          "median_value": 1290700,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -11.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 88.6
+        },
+        {
+          "year": 2021,
+          "n": 25,
+          "median_value": 1423300,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 5.0,
+          "p75_yoy_pct": 11.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 97.8
+        },
+        {
+          "year": 2022,
+          "n": 25,
+          "median_value": 1688800,
+          "median_yoy_pct": 19.0,
+          "p25_yoy_pct": 18.0,
+          "p75_yoy_pct": 20.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 116.0
+        },
+        {
+          "year": 2023,
+          "n": 25,
+          "median_value": 1755200,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 3.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 120.5
+        },
+        {
+          "year": 2024,
+          "n": 25,
+          "median_value": 1815900,
+          "median_yoy_pct": 2.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 3.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 124.7
+        },
+        {
+          "year": 2025,
+          "n": 25,
+          "median_value": 1708500,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 117.3
+        },
+        {
+          "year": 2026,
+          "n": 25,
+          "median_value": 1688500,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 116.0
+        },
+        {
+          "year": 2027,
+          "n": 25,
+          "median_value": 1563300,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -8.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 107.4
+        }
+      ]
+    },
+    {
+      "area_id": "van-mount-pleasant",
+      "area": "Mount Pleasant",
+      "municipality": "Vancouver",
+      "property_type": "townhouse",
+      "sample_size": 1,
+      "latest_year": 2027,
+      "latest_median_value": 1847700,
+      "change_1y_pct": -7.0,
+      "change_3y_pct": -14.5,
+      "change_5y_pct": -8.26,
+      "change_10y_pct": 6.07,
+      "series": [
+        {
+          "year": 2018,
+          "n": 1,
+          "median_value": 1742000,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.0,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 1,
+          "median_value": 1720000,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 98.7
+        },
+        {
+          "year": 2020,
+          "n": 1,
+          "median_value": 1522200,
+          "median_yoy_pct": -12.0,
+          "p25_yoy_pct": -12.0,
+          "p75_yoy_pct": -12.0,
+          "jurisdiction_yoy_pct": -10.0,
+          "indexed_value": 87.4
+        },
+        {
+          "year": 2021,
+          "n": 1,
+          "median_value": 1675500,
+          "median_yoy_pct": 10.0,
+          "p25_yoy_pct": 10.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 96.2
+        },
+        {
+          "year": 2022,
+          "n": 1,
+          "median_value": 2014000,
+          "median_yoy_pct": 20.0,
+          "p25_yoy_pct": 20.0,
+          "p75_yoy_pct": 20.0,
+          "jurisdiction_yoy_pct": 11.0,
+          "indexed_value": 115.6
+        },
+        {
+          "year": 2023,
+          "n": 1,
+          "median_value": 2072000,
+          "median_yoy_pct": 3.0,
+          "p25_yoy_pct": 3.0,
+          "p75_yoy_pct": 3.0,
+          "jurisdiction_yoy_pct": 4.0,
+          "indexed_value": 118.9
+        },
+        {
+          "year": 2024,
+          "n": 1,
+          "median_value": 2161000,
+          "median_yoy_pct": 4.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 4.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 124.1
+        },
+        {
+          "year": 2025,
+          "n": 1,
+          "median_value": 2094900,
+          "median_yoy_pct": -3.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 120.3
+        },
+        {
+          "year": 2026,
+          "n": 1,
+          "median_value": 1982900,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -6.0,
+          "indexed_value": 113.8
+        },
+        {
+          "year": 2027,
+          "n": 1,
+          "median_value": 1847700,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -7.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 106.1
+        }
+      ]
+    },
+    {
+      "area_id": "wvn-ambleside",
+      "area": "West Vancouver",
+      "municipality": "West Vancouver",
+      "property_type": "condo",
+      "sample_size": 24,
+      "latest_year": 2027,
+      "latest_median_value": 1599500,
+      "change_1y_pct": -2.0,
+      "change_3y_pct": -9.71,
+      "change_5y_pct": 0.19,
+      "change_10y_pct": -5.36,
+      "series": [
+        {
+          "year": 2018,
+          "n": 24,
+          "median_value": 1690000,
+          "median_yoy_pct": 18.5,
+          "p25_yoy_pct": 13.75,
+          "p75_yoy_pct": 35.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 24,
+          "median_value": 1733500,
+          "median_yoy_pct": 2.5,
+          "p25_yoy_pct": -2.25,
+          "p75_yoy_pct": 4.25,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 102.6
+        },
+        {
+          "year": 2020,
+          "n": 24,
+          "median_value": 1533000,
+          "median_yoy_pct": -12.0,
+          "p25_yoy_pct": -12.0,
+          "p75_yoy_pct": -11.0,
+          "jurisdiction_yoy_pct": -15.0,
+          "indexed_value": 90.7
+        },
+        {
+          "year": 2021,
+          "n": 24,
+          "median_value": 1478500,
+          "median_yoy_pct": -4.0,
+          "p25_yoy_pct": -4.75,
+          "p75_yoy_pct": -4.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 87.5
+        },
+        {
+          "year": 2022,
+          "n": 24,
+          "median_value": 1596500,
+          "median_yoy_pct": 9.0,
+          "p25_yoy_pct": 4.0,
+          "p75_yoy_pct": 10.0,
+          "jurisdiction_yoy_pct": 18.0,
+          "indexed_value": 94.5
+        },
+        {
+          "year": 2023,
+          "n": 24,
+          "median_value": 1576000,
+          "median_yoy_pct": 0.5,
+          "p25_yoy_pct": -2.5,
+          "p75_yoy_pct": 7.5,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 93.3
+        },
+        {
+          "year": 2024,
+          "n": 24,
+          "median_value": 1771500,
+          "median_yoy_pct": 9.5,
+          "p25_yoy_pct": -2.5,
+          "p75_yoy_pct": 17.25,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 104.8
+        },
+        {
+          "year": 2025,
+          "n": 24,
+          "median_value": 1781500,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": 6.25,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 105.4
+        },
+        {
+          "year": 2026,
+          "n": 24,
+          "median_value": 1634000,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -10.0,
+          "p75_yoy_pct": -4.25,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 96.7
+        },
+        {
+          "year": 2027,
+          "n": 24,
+          "median_value": 1599500,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -3.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 94.6
+        }
+      ]
+    },
+    {
+      "area_id": "wvn-ambleside",
+      "area": "West Vancouver",
+      "municipality": "West Vancouver",
+      "property_type": "house",
+      "sample_size": 16,
+      "latest_year": 2027,
+      "latest_median_value": 1631050,
+      "change_1y_pct": -13.0,
+      "change_3y_pct": -12.96,
+      "change_5y_pct": -19.41,
+      "change_10y_pct": -21.45,
+      "series": [
+        {
+          "year": 2018,
+          "n": 15,
+          "median_value": 2076400,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": 0.0,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": 1.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2019,
+          "n": 16,
+          "median_value": 1914600,
+          "median_yoy_pct": -8.0,
+          "p25_yoy_pct": -8.5,
+          "p75_yoy_pct": -8.0,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 92.2
+        },
+        {
+          "year": 2020,
+          "n": 16,
+          "median_value": 1628700,
+          "median_yoy_pct": -15.0,
+          "p25_yoy_pct": -19.0,
+          "p75_yoy_pct": -15.0,
+          "jurisdiction_yoy_pct": -15.0,
+          "indexed_value": 78.4
+        },
+        {
+          "year": 2021,
+          "n": 16,
+          "median_value": 1612050,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": 5.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 77.6
+        },
+        {
+          "year": 2022,
+          "n": 16,
+          "median_value": 2024000,
+          "median_yoy_pct": 25.5,
+          "p25_yoy_pct": 16.25,
+          "p75_yoy_pct": 26.0,
+          "jurisdiction_yoy_pct": 18.0,
+          "indexed_value": 97.5
+        },
+        {
+          "year": 2023,
+          "n": 16,
+          "median_value": 1987300,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": 3.25,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 95.7
+        },
+        {
+          "year": 2024,
+          "n": 16,
+          "median_value": 1874000,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -3.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 90.3
+        },
+        {
+          "year": 2025,
+          "n": 16,
+          "median_value": 1860800,
+          "median_yoy_pct": -1.0,
+          "p25_yoy_pct": -1.0,
+          "p75_yoy_pct": -1.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 89.6
+        },
+        {
+          "year": 2026,
+          "n": 16,
+          "median_value": 1872750,
+          "median_yoy_pct": 0.0,
+          "p25_yoy_pct": -1.75,
+          "p75_yoy_pct": 0.0,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 90.2
+        },
+        {
+          "year": 2027,
+          "n": 16,
+          "median_value": 1631050,
+          "median_yoy_pct": -13.0,
+          "p25_yoy_pct": -13.0,
+          "p75_yoy_pct": -11.75,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 78.6
+        }
+      ]
+    },
+    {
+      "area_id": "wvn-ambleside",
+      "area": "West Vancouver",
+      "municipality": "West Vancouver",
+      "property_type": "townhouse",
+      "sample_size": 1,
+      "latest_year": 2027,
+      "latest_median_value": 2514000,
+      "change_1y_pct": -2.0,
+      "change_3y_pct": -13.13,
+      "change_5y_pct": -13.25,
+      "change_10y_pct": -11.97,
+      "series": [
+        {
+          "year": 2019,
+          "n": 1,
+          "median_value": 2856000,
+          "median_yoy_pct": null,
+          "p25_yoy_pct": null,
+          "p75_yoy_pct": null,
+          "jurisdiction_yoy_pct": -9.0,
+          "indexed_value": 100.0
+        },
+        {
+          "year": 2020,
+          "n": 1,
+          "median_value": 2455000,
+          "median_yoy_pct": -14.0,
+          "p25_yoy_pct": -14.0,
+          "p75_yoy_pct": -14.0,
+          "jurisdiction_yoy_pct": -15.0,
+          "indexed_value": 86.0
+        },
+        {
+          "year": 2021,
+          "n": 1,
+          "median_value": 2477000,
+          "median_yoy_pct": 1.0,
+          "p25_yoy_pct": 1.0,
+          "p75_yoy_pct": 1.0,
+          "jurisdiction_yoy_pct": 3.0,
+          "indexed_value": 86.7
+        },
+        {
+          "year": 2022,
+          "n": 1,
+          "median_value": 2898000,
+          "median_yoy_pct": 17.0,
+          "p25_yoy_pct": 17.0,
+          "p75_yoy_pct": 17.0,
+          "jurisdiction_yoy_pct": 18.0,
+          "indexed_value": 101.5
+        },
+        {
+          "year": 2023,
+          "n": 1,
+          "median_value": 2721000,
+          "median_yoy_pct": -6.0,
+          "p25_yoy_pct": -6.0,
+          "p75_yoy_pct": -6.0,
+          "jurisdiction_yoy_pct": 5.0,
+          "indexed_value": 95.3
+        },
+        {
+          "year": 2024,
+          "n": 1,
+          "median_value": 2894000,
+          "median_yoy_pct": 6.0,
+          "p25_yoy_pct": 6.0,
+          "p75_yoy_pct": 6.0,
+          "jurisdiction_yoy_pct": -2.0,
+          "indexed_value": 101.3
+        },
+        {
+          "year": 2025,
+          "n": 1,
+          "median_value": 2740000,
+          "median_yoy_pct": -5.0,
+          "p25_yoy_pct": -5.0,
+          "p75_yoy_pct": -5.0,
+          "jurisdiction_yoy_pct": -1.0,
+          "indexed_value": 95.9
+        },
+        {
+          "year": 2026,
+          "n": 1,
+          "median_value": 2561000,
+          "median_yoy_pct": -7.0,
+          "p25_yoy_pct": -7.0,
+          "p75_yoy_pct": -7.0,
+          "jurisdiction_yoy_pct": -5.0,
+          "indexed_value": 89.7
+        },
+        {
+          "year": 2027,
+          "n": 1,
+          "median_value": 2514000,
+          "median_yoy_pct": -2.0,
+          "p25_yoy_pct": -2.0,
+          "p75_yoy_pct": -2.0,
+          "jurisdiction_yoy_pct": -8.0,
+          "indexed_value": 88.0
+        }
+      ]
+    }
+  ]
+}
