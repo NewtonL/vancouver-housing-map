@@ -23,8 +23,8 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Fetch live Zealty listings & match BC Assessment
-        run: python scripts/fetch_listings.py --limit-per-region 12 --delay 0.7
+      - name: Fetch live Zealty listings & match BC Assessment (below assessment only)
+        run: python scripts/fetch_listings.py --limit-per-region 50 --delay 0.5 --below-only
 
       - name: Commit & push updated listings if changed
         run: |

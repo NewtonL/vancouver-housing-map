@@ -94,13 +94,14 @@ def normalize_for_bca(street_address: str, city: str) -> str:
 
 
 def fetch_zealty_listings(session: requests.Session, region_code: str, limit: int) -> List[Dict]:
+    safe_limit = max(1, min(int(limit), 50))  # Zealty MCP max limit is 50 per call
     payload = {
         "jsonrpc": "2.0",
         "id": 1,
         "method": "tools/call",
         "params": {
             "name": "search_listings",
-            "arguments": {"cityOrRegion": region_code, "limit": limit},
+            "arguments": {"cityOrRegion": region_code, "limit": safe_limit},
         },
     }
     try:
@@ -176,9 +177,13 @@ def lookup_bca(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Fetch live Zealty listings matched to BC Assessment.")
-    parser.add_argument("--limit-per-region", type=int, default=12, help="Max active listings per region.")
-    parser.add_argument("--delay", type=float, default=0.7, help="Base delay between BC Assessment calls.")
+    parser.add_argument("--limit-per-region", type=int, default=50, help="Max active listings to scan per region (Zealty max: 50).")
+    parser.add_argument("--delay", type=float, default=0.5, help="Base delay between BC Assessment calls.")
+    parser.add_argument("--below-only", action="store_true", default=True, help="Save only listings priced below assessment.")
+    parser.add_argument("--include-all", action="store_true", help="Include listings at/above assessment.")
     args = parser.parse_args()
+    if args.include_all:
+        args.below_only = False
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     cache: Dict[str, Dict] = {}
@@ -249,6 +254,10 @@ def main() -> None:
     # Sort best deals (most below assessment) first
     rows.sort(key=lambda r: (r["diff_pct"] if r["diff_pct"] is not None else 9999))
 
+    matched_count = sum(1 for r in rows if r["assessed_value"] is not None)
+    below_rows = [r for r in rows if r["below_assessment"]]
+    out_rows = below_rows if args.below_only else rows
+
     fieldnames = [
         "region", "area_name", "address", "city", "property_type",
         "listing_price", "assessed_value", "diff_amount", "diff_pct", "below_assessment",
@@ -257,20 +266,22 @@ def main() -> None:
     with LISTINGS_CSV.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fieldnames)
         w.writeheader()
-        w.writerows(rows)
+        w.writerows(out_rows)
 
     payload = {
         "updated_at": utc_now(),
-        "total_listings": len(rows),
-        "matched_count": sum(1 for r in rows if r["assessed_value"] is not None),
-        "below_count": sum(1 for r in rows if r["below_assessment"]),
-        "listings": rows,
+        "total_scanned": len(rows),
+        "matched_count": matched_count,
+        "below_count": len(below_rows),
+        "total_listings": len(out_rows),
+        "below_only": bool(args.below_only),
+        "listings": out_rows,
     }
     LISTINGS_JS.write_text("window.LISTINGS_DATA = " + json.dumps(payload, indent=2) + ";\n", encoding="utf-8")
 
     print(
-        f"\nSaved {len(rows)} listings ({payload['matched_count']} matched, "
-        f"{payload['below_count']} below assessment) -> {LISTINGS_CSV} & {LISTINGS_JS}"
+        f"\nScanned {len(rows)} listings ({matched_count} matched, {len(below_rows)} below assessment). "
+        f"Saved {len(out_rows)} rows -> {LISTINGS_CSV} & {LISTINGS_JS}"
     )
 
 

@@ -255,11 +255,10 @@
                 </div>
             </div>
             <div>
-                <div class="label">Live Listings (Zealty)</div>
+                <div class="label">Below-Assessment Listings (Zealty)</div>
                 <div class="seg" id="listings-seg">
                     <button data-listings="off" class="active">Off</button>
-                    <button data-listings="below">Below Assessed</button>
-                    <button data-listings="all">All Active</button>
+                    <button data-listings="below">Show Below Assessed</button>
                 </div>
                 <div class="listing-meta" id="listings-status">Updated daily via GitHub Actions</div>
             </div>
@@ -690,21 +689,21 @@ function renderListings() {
     listingLayer.clearLayers();
     const statusEl = document.getElementById('listings-status');
     const data = window.LISTINGS_DATA;
-    const allListings = (data && Array.isArray(data.listings)) ? data.listings : [];
+    const allListings = (data && Array.isArray(data.listings))
+        ? data.listings.filter((l) => l.below_assessment)
+        : [];
+    const scannedTxt = data && data.total_scanned ? ` (from ${data.total_scanned} scanned)` : '';
     const updatedTxt = data && data.updated_at ? `Updated ${data.updated_at.slice(0, 10)}` : 'No listings snapshot yet';
 
     if (listingsMode === 'off') {
         statusEl.textContent = allListings.length
-            ? `${allListings.length} active (${data.below_count || 0} below) • ${updatedTxt}`
+            ? `${allListings.length} below assessment${scannedTxt} • ${updatedTxt}`
             : updatedTxt;
         return;
     }
 
-    const shown = listingsMode === 'below'
-        ? allListings.filter((l) => l.below_assessment)
-        : allListings;
-
-    statusEl.textContent = `Showing ${shown.length}/${allListings.length} listings • ${updatedTxt}`;
+    const shown = allListings;
+    statusEl.textContent = `Showing ${shown.length} below assessment${scannedTxt} • ${updatedTxt}`;
 
     for (const l of shown) {
         if (l.lat === null || l.lat === undefined || l.lon === null || l.lon === undefined) continue;
