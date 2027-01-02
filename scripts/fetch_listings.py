@@ -52,11 +52,20 @@ REGIONS = [
     ("mapnw", "New Westminster"),
     ("mappm", "Port Moody"),
     ("coquitlam", "Coquitlam"),
+    ("port-coquitlam", "Port Coquitlam"),
+    ("pitt-meadows", "Pitt Meadows"),
+    ("maple-ridge", "Maple Ridge"),
     ("mapnv", "North Vancouver"),
     ("mapwv", "West Vancouver"),
     ("ladner", "Ladner"),
     ("tsawwassen", "Tsawwassen"),
-    ("surrey-city", "Surrey"),
+    ("delta", "North Delta"),
+    ("north-surrey", "North Surrey"),
+    ("central-surrey", "Central Surrey"),
+    ("cloverdale", "Cloverdale"),
+    ("south-surrey", "South Surrey"),
+    ("white-rock", "White Rock"),
+    ("langley", "Langley"),
 ]
 
 

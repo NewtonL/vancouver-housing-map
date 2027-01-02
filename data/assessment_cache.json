@@ -1,12 +1,19 @@
 {
   "1 1848 E 49TH AVE VANCOUVER": {},
+  "1 19148 124 AVE PITT MEADOWS": {
+    "assessed_value": 746000,
+    "oid": "QTAwMDBGN05GVg==",
+    "yoy_1y_pct": -2.36
+  },
   "1 2036 W 60TH AVE VANCOUVER": {},
   "1 2038 W 60TH AVE VANCOUVER": {},
+  "1 20575 BATTLE AVE MAPLE RIDGE": {},
   "1 2243 BELLEVUE AVE WEST VANCOUVER": {
     "assessed_value": 1600000,
     "oid": "QTAwMDAyOTQyRQ==",
     "yoy_1y_pct": -4.13
   },
+  "1 23175 124B AVE MAPLE RIDGE": {},
   "1 2658 E 4TH AVE VANCOUVER": {
     "assessed_value": 749000,
     "oid": "SjAwMDAwRzVEUw==",
@@ -19,7 +26,13 @@
     "oid": "QTAwMDAyN1hXUg==",
     "yoy_1y_pct": -3.32
   },
+  "1 7716 207 ST LANGLEY": {
+    "assessed_value": 724000,
+    "oid": "SjAwMDAwRzFEMA==",
+    "yoy_1y_pct": null
+  },
   "1 7742 VICTORIA DR VANCOUVER": {},
+  "1 8039 197 ST LANGLEY": {},
   "10 1209 CECILE DR PORT MOODY": {},
   "10 3871 W RIVER RD DELTA": {
     "assessed_value": 728800,
@@ -31,15 +44,30 @@
     "oid": "RDAwMDFMNkNUQw==",
     "yoy_1y_pct": -4.74
   },
+  "1001 13768 100 AVE SURREY": {
+    "assessed_value": 400000,
+    "oid": "SjAwMDAwRDBGRA==",
+    "yoy_1y_pct": -13.79
+  },
   "1001 588 BROUGHTON ST VANCOUVER": {
     "assessed_value": 967000,
     "oid": "QTAwMDAwM0gzTQ==",
     "yoy_1y_pct": -7.55
   },
+  "1002 1441 JOHNSTON RD WHITE ROCK": {
+    "assessed_value": 494000,
+    "oid": "RDAwMDFRTEZTUg==",
+    "yoy_1y_pct": -8.18
+  },
   "1003 1238 BURRARD ST VANCOUVER": {
     "assessed_value": 540000,
     "oid": "QTAwMDAwNDAwSg==",
     "yoy_1y_pct": -5.26
+  },
+  "10036 130 ST SURREY": {
+    "assessed_value": 1469000,
+    "oid": "QTAwMDA3NkE0Sg==",
+    "yoy_1y_pct": -11.51
   },
   "1005 210 SALTER ST NEW WESTMINSTER": {
     "assessed_value": 871000,
@@ -57,12 +85,34 @@
     "oid": "QTAwMDA1V0wwNw==",
     "yoy_1y_pct": -10.38
   },
+  "10088 121 ST SURREY": {
+    "assessed_value": 1766000,
+    "oid": "RDAwMDBVNUU5NQ==",
+    "yoy_1y_pct": -9.3
+  },
   "1009 1289 HORNBY ST VANCOUVER": {
     "assessed_value": 665000,
     "oid": "SjAwMDAwMUtaRA==",
     "yoy_1y_pct": -6.21
   },
+  "101 11046 146 ST SURREY": {},
+  "101 16716 20A AVE SURREY": {
+    "assessed_value": 1044000,
+    "oid": "SjAwMDAwRzVGQQ==",
+    "yoy_1y_pct": null
+  },
+  "101 16717 20 AVE SURREY": {
+    "assessed_value": 1055000,
+    "oid": "SjAwMDAwRzVERg==",
+    "yoy_1y_pct": null
+  },
+  "101 17059 0 AVE SURREY": {
+    "assessed_value": 1164000,
+    "oid": "SjAwMDAwRjNMMQ==",
+    "yoy_1y_pct": null
+  },
   "101 8040 RYAN RD RICHMOND": {},
+  "101 9820 130 ST SURREY": {},
   "101 FOREST PARK WAY PORT MOODY": {
     "assessed_value": 1296000,
     "oid": "QTAwMDAzVkdEVQ==",
@@ -73,12 +123,33 @@
     "oid": "QTAwMDA1WDMxSw==",
     "yoy_1y_pct": -4.15
   },
+  "102 11046 146 ST SURREY": {},
   "102 1125 CARTIER AVE COQUITLAM": {
     "assessed_value": 1197000,
     "oid": "SjAwMDAwRFdWSw==",
     "yoy_1y_pct": null
   },
+  "102 11881 88 AVE DELTA": {
+    "assessed_value": 468000,
+    "oid": "QTAwMDA1VkpZSw==",
+    "yoy_1y_pct": -5.26
+  },
   "102 15024 PHEASANT DR SURREY": {},
+  "102 16716 20A AVE SURREY": {
+    "assessed_value": 1044000,
+    "oid": "SjAwMDAwRzVEUQ==",
+    "yoy_1y_pct": null
+  },
+  "102 16717 20 AVE SURREY": {
+    "assessed_value": 1055000,
+    "oid": "SjAwMDAwRzVFRg==",
+    "yoy_1y_pct": null
+  },
+  "102 2277 HAWTHORNE AVE PORT COQUITLAM": {
+    "assessed_value": 456000,
+    "oid": "SjAwMDAwREcxWg==",
+    "yoy_1y_pct": -16.33
+  },
   "102 3085 PRIMROSE LANE COQUITLAM": {
     "assessed_value": 526000,
     "oid": "QTAwMDAzWFZXMQ==",
@@ -89,16 +160,33 @@
     "oid": "SjAwMDAwRjdGVg==",
     "yoy_1y_pct": null
   },
+  "102 9820 130 ST SURREY": {},
+  "10238 SHEAVES COURT DELTA": {
+    "assessed_value": 971000,
+    "oid": "QTAwMDA1VlRGSg==",
+    "yoy_1y_pct": -10.18
+  },
+  "10284 167 ST SURREY": {
+    "assessed_value": 2320000,
+    "oid": "QTAwMDA3NVgzVQ==",
+    "yoy_1y_pct": 61.79
+  },
   "103 10996 148 ST SURREY": {
     "assessed_value": 890000,
     "oid": "SjAwMDAwRlU4OQ==",
     "yoy_1y_pct": null
+  },
+  "103 12040 222 ST MAPLE RIDGE": {
+    "assessed_value": 350000,
+    "oid": "RDAwMDBUUEVCMQ==",
+    "yoy_1y_pct": -13.37
   },
   "103 1300 HUNTER RD DELTA": {
     "assessed_value": 621000,
     "oid": "QTAwMDA1VlE4NA==",
     "yoy_1y_pct": -7.86
   },
+  "103 1539 MAPLE ST WHITE ROCK": {},
   "103 1950 W 8TH AVE VANCOUVER": {
     "assessed_value": 442400,
     "oid": "QTAwMDAwMEJOMg==",
@@ -113,6 +201,11 @@
     "assessed_value": 7528000,
     "oid": "QTAwMDAyOUJLMg==",
     "yoy_1y_pct": -4.6
+  },
+  "104 10151 240 ST MAPLE RIDGE": {
+    "assessed_value": 576000,
+    "oid": "RDAwMDBaMENZRw==",
+    "yoy_1y_pct": -7.99
   },
   "104 1363 CLYDE AVE WEST VANCOUVER": {
     "assessed_value": 567500,
@@ -135,10 +228,25 @@
     "oid": "QTAwMDAzVkc1TA==",
     "yoy_1y_pct": -5.6
   },
+  "10446 FRASERGLEN DR SURREY": {
+    "assessed_value": 1298900,
+    "oid": "QTAwMDA3NVdFRQ==",
+    "yoy_1y_pct": -11.15
+  },
+  "105 1441 BLACKWOOD ST WHITE ROCK": {
+    "assessed_value": 479000,
+    "oid": "QTAwMDA3NUg4Ug==",
+    "yoy_1y_pct": -9.62
+  },
   "105 1706 56 ST DELTA": {
     "assessed_value": 668000,
     "oid": "RDAwMDAxNzNMOA==",
     "yoy_1y_pct": -11.64
+  },
+  "105 2178 PRAIRIE AVE PORT COQUITLAM": {
+    "assessed_value": 618000,
+    "oid": "SjAwMDAwRkExUw==",
+    "yoy_1y_pct": null
   },
   "105 5556 14 AVE DELTA": {
     "assessed_value": 690000,
@@ -154,6 +262,16 @@
     "assessed_value": 583000,
     "oid": "RDAwMDBBN0hVUw==",
     "yoy_1y_pct": -8.33
+  },
+  "107 19530 65 AVE SURREY": {
+    "assessed_value": 411000,
+    "oid": "RDAwMDBGS1pUSw==",
+    "yoy_1y_pct": -8.46
+  },
+  "107 2228 WELCHER AVE PORT COQUITLAM": {
+    "assessed_value": 567000,
+    "oid": "RDAwMDBCNUVORA==",
+    "yoy_1y_pct": -8.55
   },
   "107 7533 GILLEY AVE BURNABY": {
     "assessed_value": 910000,
@@ -171,11 +289,22 @@
     "oid": "QTAwMDAwMFg1Uw==",
     "yoy_1y_pct": -13.89
   },
+  "1072 HABGOOD ST WHITE ROCK": {
+    "assessed_value": 3020000,
+    "oid": "QTAwMDA3NU1RVw==",
+    "yoy_1y_pct": -8.26
+  },
   "1075 GLADWIN DR NORTH VANCOUVER": {
     "assessed_value": 1024100,
     "oid": "QTAwMDAyODNCMg==",
     "yoy_1y_pct": -5.66
   },
+  "108 11639 227 ST MAPLE RIDGE": {
+    "assessed_value": 360200,
+    "oid": "SjAwMDAwNk0wVQ==",
+    "yoy_1y_pct": -18.32
+  },
+  "108 1539 MAPLE ST WHITE ROCK": {},
   "108 3018 ST GEORGE ST PORT MOODY": {
     "assessed_value": 535000,
     "oid": "RDAwMDFTN1JESA==",
@@ -191,10 +320,20 @@
     "oid": "QTAwMDAwMUVKOA==",
     "yoy_1y_pct": -4.0
   },
+  "10830 85A AVE DELTA": {
+    "assessed_value": 1133100,
+    "oid": "QTAwMDA1VzFRSg==",
+    "yoy_1y_pct": -6.61
+  },
   "10850 156 ST SURREY": {
     "assessed_value": 1620000,
     "oid": "RDAwMDE0OUNIWQ==",
     "yoy_1y_pct": -8.42
+  },
+  "10871 280 ST MAPLE RIDGE": {
+    "assessed_value": 1709000,
+    "oid": "QTAwMDBGNVRDQQ==",
+    "yoy_1y_pct": -5.94
   },
   "109 1292 ROSENBURG WAY COQUITLAM": {
     "assessed_value": 1228000,
@@ -210,6 +349,21 @@
     "assessed_value": 955000,
     "oid": "RDAwMDFQV0UzSA==",
     "yoy_1y_pct": -4.21
+  },
+  "11 2495 DAVIES AVE PORT COQUITLAM": {
+    "assessed_value": 896000,
+    "oid": "RDAwMDA1REFGVQ==",
+    "yoy_1y_pct": -5.49
+  },
+  "11 5550 LANGLEY BYPASS": {
+    "assessed_value": 579100,
+    "oid": "QTAwMDBGM1kyQg==",
+    "yoy_1y_pct": -11.17
+  },
+  "110 22611 116 AVE MAPLE RIDGE": {
+    "assessed_value": 321900,
+    "oid": "QTAwMDBGNjBYMA==",
+    "yoy_1y_pct": -11.2
   },
   "110 300 SALTER ST NEW WESTMINSTER": {
     "assessed_value": 729000,
@@ -227,12 +381,27 @@
     "oid": "RDAwMDAxV0hVWA==",
     "yoy_1y_pct": -8.47
   },
+  "11015 81A AVE DELTA": {
+    "assessed_value": 1811000,
+    "oid": "QTAwMDA1VkozMg==",
+    "yoy_1y_pct": 40.65
+  },
   "1102 555 13TH ST WEST VANCOUVER": {
     "assessed_value": 941000,
     "oid": "QTAwMDAyOTZYTA==",
     "yoy_1y_pct": 3.18
   },
   "1102 8538 RIVER DISTRICT CROSSING VANCOUVER": {},
+  "1103 2180 KELLY AVE PORT COQUITLAM": {
+    "assessed_value": 370700,
+    "oid": "SjAwMDAwMURVTQ==",
+    "yoy_1y_pct": -14.98
+  },
+  "1104 10899 UNIVERSITY DR SURREY": {
+    "assessed_value": 273000,
+    "oid": "QTAwMDA3NjUwMw==",
+    "yoy_1y_pct": -17.77
+  },
   "1104 1135 QUAYSIDE DR NEW WESTMINSTER": {
     "assessed_value": 553000,
     "oid": "QTAwMDAzVUZNTA==",
@@ -253,15 +422,31 @@
     "oid": "RDAwMDBKVjhKRg==",
     "yoy_1y_pct": 0.83
   },
+  "11067 LINCOLN DR DELTA": {
+    "assessed_value": 1370800,
+    "oid": "QTAwMDA1VkNTTg==",
+    "yoy_1y_pct": -10.22
+  },
   "1107 5911 ALDERBRIDGE WAY RICHMOND": {
     "assessed_value": 403000,
     "oid": "QTAwMDA1V0QxSA==",
     "yoy_1y_pct": -6.06
   },
+  "11088 84 AVE DELTA": {
+    "assessed_value": 1569000,
+    "oid": "QTAwMDA1VkhWSg==",
+    "yoy_1y_pct": -6.83
+  },
   "1109 4488 JUNEAU ST BURNABY": {
     "assessed_value": 495000,
     "oid": "RDAwMDFUMzhTVQ==",
     "yoy_1y_pct": -8.84
+  },
+  "111 2345 RINDALL AVE PORT COQUITLAM": {},
+  "111 2432 WELCHER AVE PORT COQUITLAM": {
+    "assessed_value": 546000,
+    "oid": "QTAwMDAzVVlIVA==",
+    "yoy_1y_pct": -6.98
   },
   "111 4768 53 ST DELTA": {
     "assessed_value": 589000,
@@ -279,30 +464,105 @@
     "yoy_1y_pct": -10.72
   },
   "1112 ALDERSIDE RD PORT MOODY": {},
+  "11149 CARTER CLOSE PITT MEADOWS": {
+    "assessed_value": 1264000,
+    "oid": "RDAwMDAzTDVXMQ==",
+    "yoy_1y_pct": -0.63
+  },
+  "11155 LARSON RD DELTA": {
+    "assessed_value": 1172000,
+    "oid": "QTAwMDA1VkRHRA==",
+    "yoy_1y_pct": -6.73
+  },
+  "11171 132 ST SURREY": {
+    "assessed_value": 1144700,
+    "oid": "QTAwMDA3NjVLSw==",
+    "yoy_1y_pct": -9.92
+  },
   "1118 TUXEDO DR PORT MOODY": {
     "assessed_value": 1425000,
     "oid": "QTAwMDAzVkpERQ==",
     "yoy_1y_pct": -5.82
+  },
+  "11183 74A AVE DELTA": {
+    "assessed_value": 1123900,
+    "oid": "QTAwMDA1VkRQQw==",
+    "yoy_1y_pct": -6.75
   },
   "112 1111 LYNN VALLEY RD NORTH VANCOUVER": {
     "assessed_value": 596000,
     "oid": "QTAwMDAyOFhDUA==",
     "yoy_1y_pct": -6.73
   },
+  "11217 250B ST MAPLE RIDGE": {
+    "assessed_value": 1180000,
+    "oid": "RDAwMDFVV1czRw==",
+    "yoy_1y_pct": -19.29
+  },
+  "11259 BLANEY CRES PITT MEADOWS": {
+    "assessed_value": 1342000,
+    "oid": "QTAwMDBGN0tLTg==",
+    "yoy_1y_pct": -3.52
+  },
+  "11274 243 ST MAPLE RIDGE": {
+    "assessed_value": 1246000,
+    "oid": "RDAwMDBXVjJLVA==",
+    "yoy_1y_pct": -8.85
+  },
   "113 1292 ROSENBURG WAY COQUITLAM": {
     "assessed_value": 1245000,
     "oid": "SjAwMDAwRUwxSw==",
     "yoy_1y_pct": null
+  },
+  "113 19528 FRASER HWY SURREY": {
+    "assessed_value": 366700,
+    "oid": "QTAwMDA3OExZQQ==",
+    "yoy_1y_pct": -2.96
+  },
+  "11302 91 AVE DELTA": {
+    "assessed_value": 1183000,
+    "oid": "SjAwMDAwRlVCVw==",
+    "yoy_1y_pct": null
+  },
+  "11304 91 AVE DELTA": {
+    "assessed_value": 1183000,
+    "oid": "SjAwMDAwRlVFTA==",
+    "yoy_1y_pct": null
+  },
+  "11324 96 AVE DELTA": {
+    "assessed_value": 1039200,
+    "oid": "QTAwMDA1VlRQOA==",
+    "yoy_1y_pct": -8.36
   },
   "114 8115 121A ST SURREY": {
     "assessed_value": 351100,
     "oid": "QTAwMDA3ODJKSw==",
     "yoy_1y_pct": -13.97
   },
+  "11427 85A AVE DELTA": {
+    "assessed_value": 1966000,
+    "oid": "QTAwMDA1VkhRTg==",
+    "yoy_1y_pct": -6.2
+  },
+  "11435 88 AVE DELTA": {
+    "assessed_value": 1096100,
+    "oid": "QTAwMDA1VzJENQ==",
+    "yoy_1y_pct": -8.3
+  },
   "1145 SUTTON PL WEST VANCOUVER": {
     "assessed_value": 2574000,
     "oid": "QTAwMDAyOUNLMA==",
     "yoy_1y_pct": -10.5
+  },
+  "1147 EARLS COURT PORT COQUITLAM": {
+    "assessed_value": 1396000,
+    "oid": "QTAwMDAzVjA2Qw==",
+    "yoy_1y_pct": -9.23
+  },
+  "11475 92A AVE DELTA": {
+    "assessed_value": 950600,
+    "oid": "QTAwMDA1VzJZTA==",
+    "yoy_1y_pct": -8.35
   },
   "115 1292 ROSENBURG WAY COQUITLAM": {
     "assessed_value": 1196000,
@@ -314,6 +574,17 @@
     "oid": "RDAwMDFOVlY5Vg==",
     "yoy_1y_pct": -18.34
   },
+  "115 1539 MAPLE ST WHITE ROCK": {},
+  "115 1999 SUFFOLK AVE PORT COQUITLAM": {
+    "assessed_value": 534000,
+    "oid": "QTAwMDAzVjUzMA==",
+    "yoy_1y_pct": -7.93
+  },
+  "11529 72A AVE DELTA": {
+    "assessed_value": 1104500,
+    "oid": "QTAwMDA1VkYyNQ==",
+    "yoy_1y_pct": -9.74
+  },
   "11600 KINGFISHER DR RICHMOND": {
     "assessed_value": 2742000,
     "oid": "QTAwMDA1WDlIMA==",
@@ -324,10 +595,45 @@
     "oid": "QTAwMDAzVkpGSw==",
     "yoy_1y_pct": -8.48
   },
+  "11692 96 AVE DELTA": {
+    "assessed_value": 1935000,
+    "oid": "RDAwMDFWRDJLVw==",
+    "yoy_1y_pct": 45.05
+  },
+  "11695 64 AVE DELTA": {
+    "assessed_value": 1084000,
+    "oid": "QTAwMDA1VkJKUw==",
+    "yoy_1y_pct": -11.04
+  },
+  "117 19677 MEADOW GARDENS WAY PITT MEADOWS": {
+    "assessed_value": 490000,
+    "oid": "RDAwMDA0RFBLRw==",
+    "yoy_1y_pct": -12.34
+  },
+  "117 20696 EASTLEIGH CRES LANGLEY": {
+    "assessed_value": 583000,
+    "oid": "RDAwMDFOS1YwVw==",
+    "yoy_1y_pct": -5.66
+  },
   "117 4638 ORCA WAY TSAWWASSEN": {
     "assessed_value": 956000,
     "oid": "RDAwMDFQV0U0Mg==",
     "yoy_1y_pct": -4.11
+  },
+  "11721 79A AVE DELTA": {
+    "assessed_value": 1217900,
+    "oid": "QTAwMDA1VkVGMQ==",
+    "yoy_1y_pct": -9.93
+  },
+  "11722 272 ST MAPLE RIDGE": {
+    "assessed_value": 2698000,
+    "oid": "QTAwMDBGNVRLRg==",
+    "yoy_1y_pct": -9.46
+  },
+  "11738 LYON RD DELTA": {
+    "assessed_value": 1258000,
+    "oid": "QTAwMDA1VkJDWQ==",
+    "yoy_1y_pct": -9.17
   },
   "1175 E 57TH AVE VANCOUVER": {
     "assessed_value": 1751000,
@@ -339,17 +645,87 @@
     "oid": "QTAwMDAyOEJHRg==",
     "yoy_1y_pct": -4.98
   },
+  "11752 HARRIS RD PITT MEADOWS": {
+    "assessed_value": 1043000,
+    "oid": "QTAwMDBGN0syQw==",
+    "yoy_1y_pct": -5.44
+  },
+  "11760 GEE ST MAPLE RIDGE": {
+    "assessed_value": 1001000,
+    "oid": "QTAwMDBGNjROUA==",
+    "yoy_1y_pct": -5.3
+  },
+  "11771 HERRING PL PITT MEADOWS": {
+    "assessed_value": 1304000,
+    "oid": "QTAwMDBGN0tGMA==",
+    "yoy_1y_pct": -4.68
+  },
+  "11784 193 ST PITT MEADOWS": {
+    "assessed_value": 1123000,
+    "oid": "SjAwMDAwRzgwVg==",
+    "yoy_1y_pct": null
+  },
+  "118 1740 SOUTHMERE CRES SURREY": {
+    "assessed_value": 434800,
+    "oid": "QTAwMDA3NlBTUg==",
+    "yoy_1y_pct": -4.31
+  },
+  "118 18701 66 AVE SURREY": {
+    "assessed_value": 698000,
+    "oid": "RDAwMDAxUkZFNw==",
+    "yoy_1y_pct": -7.92
+  },
+  "11823 82 AVE DELTA": {
+    "assessed_value": 1066000,
+    "oid": "SjAwMDAwRjhCTg==",
+    "yoy_1y_pct": null
+  },
+  "11884 87 AVE DELTA": {
+    "assessed_value": 1574000,
+    "oid": "RDAwMDFRTDlWTg==",
+    "yoy_1y_pct": -7.03
+  },
+  "11890 GILMOUR CRES DELTA": {
+    "assessed_value": 2205000,
+    "oid": "QTAwMDA1VkVIVw==",
+    "yoy_1y_pct": -6.65
+  },
+  "11892 GILMOUR CRES DELTA": {
+    "assessed_value": 1197400,
+    "oid": "QTAwMDA1VkVIVg==",
+    "yoy_1y_pct": -9.98
+  },
+  "11925 92A AVE DELTA": {
+    "assessed_value": 1102900,
+    "oid": "QTAwMDA1VkpERg==",
+    "yoy_1y_pct": -8.28
+  },
+  "11972 90 AVE DELTA": {
+    "assessed_value": 626700,
+    "oid": "QTAwMDA1Vks2TQ==",
+    "yoy_1y_pct": -13.15
+  },
   "12 1209 CECILE DR PORT MOODY": {},
   "12 14085 NICO WYND PL SURREY": {
     "assessed_value": 731000,
     "oid": "QTAwMDA3NzI3SA==",
     "yoy_1y_pct": -8.93
   },
+  "12 2957 OXFORD ST PORT COQUITLAM": {
+    "assessed_value": 601900,
+    "oid": "QTAwMDAzVjU4Nw==",
+    "yoy_1y_pct": -14.05
+  },
   "12 4898 57 ST DELTA": {},
   "12 728 LEA AVE COQUITLAM": {
     "assessed_value": 1048000,
     "oid": "SjAwMDAwREVNNA==",
     "yoy_1y_pct": -6.09
+  },
+  "120 15268 105 AVE SURREY": {
+    "assessed_value": 433600,
+    "oid": "QTAwMDA3NVZFUw==",
+    "yoy_1y_pct": -11.69
   },
   "120 JACOBS RD PORT MOODY": {
     "assessed_value": 1765300,
@@ -371,26 +747,67 @@
     "oid": "RDAwMDBGOFNaNg==",
     "yoy_1y_pct": -3.72
   },
+  "12029 BONSON RD PITT MEADOWS": {
+    "assessed_value": 1723000,
+    "oid": "SjAwMDAwRDhZVA==",
+    "yoy_1y_pct": 72.82
+  },
   "1204 125 E 14TH ST NORTH VANCOUVER": {
     "assessed_value": 1139000,
     "oid": "RDAwMDEzUVJVNA==",
     "yoy_1y_pct": -3.06
+  },
+  "12043 BONSON RD PITT MEADOWS": {
+    "assessed_value": 1407000,
+    "oid": "SjAwMDAwRDNOMg==",
+    "yoy_1y_pct": 47.48
   },
   "1205 128 W 15TH ST NORTH VANCOUVER": {
     "assessed_value": 1484000,
     "oid": "SjAwMDAwRjVNQQ==",
     "yoy_1y_pct": null
   },
+  "12080 193A ST PITT MEADOWS": {
+    "assessed_value": 1218000,
+    "oid": "RDAwMDFOVllBTQ==",
+    "yoy_1y_pct": -4.55
+  },
+  "12106 214 ST MAPLE RIDGE": {
+    "assessed_value": 969000,
+    "oid": "QTAwMDBGNVdCOA==",
+    "yoy_1y_pct": -10.94
+  },
   "1211 W CORDOVA ST VANCOUVER": {
     "assessed_value": 2578000,
     "oid": "QTAwMDAwM1pSMA==",
     "yoy_1y_pct": -7.17
+  },
+  "12111 84 AVE SURREY": {
+    "assessed_value": 1147100,
+    "oid": "QTAwMDA3ODJNRQ==",
+    "yoy_1y_pct": -8.75
+  },
+  "12137 FABER CRES MAPLE RIDGE": {
+    "assessed_value": 554100,
+    "oid": "QTAwMDBGNVZQRA==",
+    "yoy_1y_pct": -6.76
+  },
+  "12150 CHESTNUT CRES PITT MEADOWS": {
+    "assessed_value": 1121000,
+    "oid": "QTAwMDBGN0pOWQ==",
+    "yoy_1y_pct": -5.4
   },
   "1221 RICHARDS ST VANCOUVER": {
     "assessed_value": 1437000,
     "oid": "QTAwMDAwNDNNOA==",
     "yoy_1y_pct": -2.51
   },
+  "12255 270 ST MAPLE RIDGE": {
+    "assessed_value": 1863000,
+    "oid": "QTAwMDBGNVRUMw==",
+    "yoy_1y_pct": -9.52
+  },
+  "12309 193RD ST PITT MEADOWS": {},
   "12320 NO 3 RD RICHMOND": {
     "assessed_value": 4229000,
     "oid": "QTAwMDA1VzlDQQ==",
@@ -406,6 +823,26 @@
     "oid": "SjAwMDAwRUwwTg==",
     "yoy_1y_pct": null
   },
+  "12484 SKILLEN ST MAPLE RIDGE": {
+    "assessed_value": 1013000,
+    "oid": "QTAwMDBGNVcwVg==",
+    "yoy_1y_pct": -10.91
+  },
+  "12485 188 ST PITT MEADOWS": {
+    "assessed_value": 1942000,
+    "oid": "QTAwMDBGN01HTg==",
+    "yoy_1y_pct": 1.89
+  },
+  "12498 DAVENPORT DR MAPLE RIDGE": {
+    "assessed_value": 1568000,
+    "oid": "RDAwMDA0R1k0Rw==",
+    "yoy_1y_pct": -9.83
+  },
+  "1252 GATEWAY PL PORT COQUITLAM": {
+    "assessed_value": 1408000,
+    "oid": "QTAwMDAzVjBVMQ==",
+    "yoy_1y_pct": -9.1
+  },
   "1253 HUNTER RD DELTA": {
     "assessed_value": 1104100,
     "oid": "QTAwMDA1VlFKMw==",
@@ -415,6 +852,21 @@
     "assessed_value": 1073900,
     "oid": "QTAwMDAzWFhCMw==",
     "yoy_1y_pct": -7.09
+  },
+  "12633 18 AVE SURREY": {
+    "assessed_value": 1422200,
+    "oid": "QTAwMDA3NlVDSA==",
+    "yoy_1y_pct": -8.26
+  },
+  "12635 266 ST MAPLE RIDGE": {
+    "assessed_value": 1896000,
+    "oid": "RDAwMDBIVEszVQ==",
+    "yoy_1y_pct": -4.58
+  },
+  "12655 16 AVE SURREY": {
+    "assessed_value": 1846000,
+    "oid": "QTAwMDA3NlVDRw==",
+    "yoy_1y_pct": -3.4
   },
   "1267 E 53RD AVE VANCOUVER": {
     "assessed_value": 2471000,
@@ -426,6 +878,16 @@
     "oid": "QTAwMDA1VlFKMQ==",
     "yoy_1y_pct": -7.1
   },
+  "12746 114A AVE SURREY": {
+    "assessed_value": 747600,
+    "oid": "QTAwMDA3NjJCOQ==",
+    "yoy_1y_pct": -14.34
+  },
+  "12772 56 AVE SURREY": {
+    "assessed_value": 1835000,
+    "oid": "QTAwMDA3NzJVUQ==",
+    "yoy_1y_pct": -10.0
+  },
   "128 4738 HEMLOCK WAY TSAWWASSEN": {
     "assessed_value": 849000,
     "oid": "RDAwMDFWWDRGUA==",
@@ -435,6 +897,11 @@
     "assessed_value": 883800,
     "oid": "RDAwMDFGNkpQMA==",
     "yoy_1y_pct": -14.09
+  },
+  "12854 CARLUKE CRES SURREY": {
+    "assessed_value": 1154200,
+    "oid": "QTAwMDA3ODVMMg==",
+    "yoy_1y_pct": -8.69
   },
   "1288 E 24TH AVE VANCOUVER": {
     "assessed_value": 1267000,
@@ -450,6 +917,11 @@
     "assessed_value": 1016000,
     "oid": "SjAwMDAwQVpRVA==",
     "yoy_1y_pct": -7.72
+  },
+  "13 2183 PRAIRIE AVE PORT COQUITLAM": {
+    "assessed_value": 1060000,
+    "oid": "RDAwMDBLSFg5Mg==",
+    "yoy_1y_pct": -7.5
   },
   "13 3459 W RIVER RD DELTA": {
     "assessed_value": 798000,
@@ -468,10 +940,20 @@
     "oid": "SjAwMDAwRjhBMA==",
     "yoy_1y_pct": null
   },
+  "13017 64 AVE SURREY": {
+    "assessed_value": 1057600,
+    "oid": "QTAwMDA3N0U3Qw==",
+    "yoy_1y_pct": -8.58
+  },
   "1302 1675 LIONS GATE LANE NORTH VANCOUVER": {
     "assessed_value": 853000,
     "oid": "SjAwMDAwMzRLUQ==",
     "yoy_1y_pct": -9.74
+  },
+  "1304 21937 48 AVE LANGLEY": {
+    "assessed_value": 558000,
+    "oid": "QTAwMDBGNUVDWA==",
+    "yoy_1y_pct": -8.97
   },
   "1306 6651 MINORU BLVD RICHMOND": {
     "assessed_value": 385800,
@@ -483,10 +965,30 @@
     "oid": "SjAwMDAwRDA4Rw==",
     "yoy_1y_pct": -12.37
   },
+  "1315 PITT RIVER RD PORT COQUITLAM": {
+    "assessed_value": 981000,
+    "oid": "QTAwMDAzVjBYRQ==",
+    "yoy_1y_pct": -13.11
+  },
+  "13178 236B ST MAPLE RIDGE": {
+    "assessed_value": 1781000,
+    "oid": "RDAwMDFOVUo2Sw==",
+    "yoy_1y_pct": -5.57
+  },
+  "13180 55A AVE SURREY": {
+    "assessed_value": 2127600,
+    "oid": "QTAwMDA3NzJTOQ==",
+    "yoy_1y_pct": -5.78
+  },
   "1329 APPIN RD NORTH VANCOUVER": {
     "assessed_value": 2438000,
     "oid": "QTAwMDAyOEZFRQ==",
     "yoy_1y_pct": -1.34
+  },
+  "13305 87B AVE SURREY": {
+    "assessed_value": 1698000,
+    "oid": "QTAwMDA3ODBaMw==",
+    "yoy_1y_pct": -8.46
   },
   "13424 98A AVE SURREY": {
     "assessed_value": 1172800,
@@ -498,12 +1000,38 @@
     "oid": "QTAwMDA3NkNUUQ==",
     "yoy_1y_pct": -37.15
   },
+  "1346 LEE ST WHITE ROCK": {
+    "assessed_value": 2991000,
+    "oid": "QTAwMDA3NU4wVw==",
+    "yoy_1y_pct": -6.27
+  },
+  "13550 60A AVE SURREY": {
+    "assessed_value": 1240000,
+    "oid": "QTAwMDA3NzVXTQ==",
+    "yoy_1y_pct": -8.96
+  },
   "136 2450 161A ST SURREY": {
     "assessed_value": 759000,
     "oid": "RDAwMDBDRzIxVg==",
     "yoy_1y_pct": -10.07
   },
   "136 3546 3546 MONSON CRES COQUITLAM": {},
+  "13618 232ST ST MAPLE RIDGE": {},
+  "13889 79A AVE SURREY": {
+    "assessed_value": 1029700,
+    "oid": "QTAwMDA3N1BBNw==",
+    "yoy_1y_pct": -9.33
+  },
+  "14 19913 70 AVE LANGLEY": {
+    "assessed_value": 864000,
+    "oid": "RDAwMDBYOUIySA==",
+    "yoy_1y_pct": -1.37
+  },
+  "14 21163 LOUGHEED HWY MAPLE RIDGE": {
+    "assessed_value": 91000,
+    "oid": "QTAwMDBGNVUyOQ==",
+    "yoy_1y_pct": -2.36
+  },
   "14 7651 FRANCIS RD RICHMOND": {
     "assessed_value": 839200,
     "oid": "QTAwMDA1V1NSMw==",
@@ -514,10 +1042,20 @@
     "oid": "QTAwMDAwMjFKOQ==",
     "yoy_1y_pct": -5.39
   },
+  "1404 1441 JOHNSTON RD WHITE ROCK": {
+    "assessed_value": 1738000,
+    "oid": "RDAwMDFRTEZWTg==",
+    "yoy_1y_pct": -9.15
+  },
   "1404 CHARLOTTE CRES ANMORE": {
     "assessed_value": 3008000,
     "oid": "QTAwMDAzWTUzMg==",
     "yoy_1y_pct": -12.96
+  },
+  "14042 110 AVE SURREY": {
+    "assessed_value": 1172200,
+    "oid": "QTAwMDA3NjNUNA==",
+    "yoy_1y_pct": -9.71
   },
   "1405 1632 LIONS GATE LANE NORTH VANCOUVER": {
     "assessed_value": 1030000,
@@ -541,10 +1079,31 @@
     "yoy_1y_pct": -6.12
   },
   "142 3546 MONSON CRES COQUITLAM": {},
+  "14206 N BLUFF RD WHITE ROCK": {},
+  "14215 61B AVE SURREY": {
+    "assessed_value": 1487000,
+    "oid": "RDAwMDFDUTdWWA==",
+    "yoy_1y_pct": -6.6
+  },
+  "14232 101 AVE SURREY": {
+    "assessed_value": 1702000,
+    "oid": "QTAwMDA3NjgwMA==",
+    "yoy_1y_pct": -11.08
+  },
+  "14237 VINE AVE WHITE ROCK": {
+    "assessed_value": 2523000,
+    "oid": "QTAwMDA3NUZZNQ==",
+    "yoy_1y_pct": -0.67
+  },
   "14260 82A AVE SURREY": {
     "assessed_value": 1578000,
     "oid": "QTAwMDA3N1lWWQ==",
     "yoy_1y_pct": -7.5
+  },
+  "14312 20 AVE SURREY": {
+    "assessed_value": 1162500,
+    "oid": "QTAwMDA3NlFYMA==",
+    "yoy_1y_pct": -8.81
   },
   "1436 SANDHURST PL WEST VANCOUVER": {
     "assessed_value": 6989000,
@@ -566,30 +1125,79 @@
     "oid": "QTAwMDA1VlE0Sw==",
     "yoy_1y_pct": -4.14
   },
+  "14523 MAGDALEN AVE WHITE ROCK": {
+    "assessed_value": 2838000,
+    "oid": "RDAwMDA0VkU3OA==",
+    "yoy_1y_pct": -6.68
+  },
+  "14611 60A AVE SURREY": {
+    "assessed_value": 1596000,
+    "oid": "SjAwMDAwQUo1WQ==",
+    "yoy_1y_pct": 80.34
+  },
   "14654 106 AVE SURREY": {
     "assessed_value": 1288000,
     "oid": "QTAwMDA3NVRRTA==",
     "yoy_1y_pct": -10.43
   },
+  "14667 W BEACH AVE WHITE ROCK": {},
+  "14750 VINE AVE WHITE ROCK": {
+    "assessed_value": 2773000,
+    "oid": "QTAwMDA3NUc5Sg==",
+    "yoy_1y_pct": 41.84
+  },
+  "1478 MARY HILL LANE PORT COQUITLAM": {
+    "assessed_value": 1202900,
+    "oid": "QTAwMDAzVjM1VQ==",
+    "yoy_1y_pct": -7.28
+  },
+  "14799 OXENHAM AVE SURREY": {},
   "14840 HOLLY PARK LANE SURREY": {
     "assessed_value": 374300,
     "oid": "QTAwMDA3NVRaRg==",
     "yoy_1y_pct": -19.28
+  },
+  "1485 WESTERN DR PORT COQUITLAM": {
+    "assessed_value": 1167600,
+    "oid": "QTAwMDAzVjJURA==",
+    "yoy_1y_pct": -7.41
+  },
+  "14877 24TH AVE SURREY": {},
+  "14937 BLACKWOOD LANE WHITE ROCK": {
+    "assessed_value": 1734000,
+    "oid": "QTAwMDA3NUdKMA==",
+    "yoy_1y_pct": -6.17
   },
   "1497 QUEENS AVE WEST VANCOUVER": {
     "assessed_value": 5664000,
     "oid": "QTAwMDAyOUNIQg==",
     "yoy_1y_pct": -2.75
   },
+  "15 23580 DEWDNEY TRUNK RD MAPLE RIDGE": {},
+  "15 7867 120 ST DELTA": {
+    "assessed_value": 843000,
+    "oid": "RDAwMDBESkU2Sg==",
+    "yoy_1y_pct": -14.33
+  },
   "15 HERITAGE PEAK RD PORT MOODY": {
     "assessed_value": 2849000,
     "oid": "RDAwMDBWSDhWMw==",
     "yoy_1y_pct": -7.68
   },
+  "15004 96 AVE SURREY": {
+    "assessed_value": 1004500,
+    "oid": "QTAwMDA3ODkxWA==",
+    "yoy_1y_pct": -13.17
+  },
   "1501 13438 CENTRAL AVE SURREY": {
     "assessed_value": 272000,
     "oid": "RDAwMDFLN1lTTA==",
     "yoy_1y_pct": -20.47
+  },
+  "15024 96 AVE SURREY": {
+    "assessed_value": 1041700,
+    "oid": "QTAwMDA3ODkySg==",
+    "yoy_1y_pct": -12.81
   },
   "1506 1277 HORNBY ST VANCOUVER": {
     "assessed_value": 534000,
@@ -611,6 +1219,11 @@
     "oid": "RDAwMDAxNUVRNA==",
     "yoy_1y_pct": -8.08
   },
+  "1510 KENT AVE PORT COQUITLAM": {
+    "assessed_value": 1053600,
+    "oid": "QTAwMDAzVkJOUA==",
+    "yoy_1y_pct": -8.05
+  },
   "1511 3833 EVERGREEN PL BURNABY": {
     "assessed_value": 594000,
     "oid": "SjAwMDAwNkdTMQ==",
@@ -620,6 +1233,11 @@
     "assessed_value": 2030000,
     "oid": "QTAwMDAzWEpZTA==",
     "yoy_1y_pct": -8.06
+  },
+  "15215 MARINE DR WHITE ROCK": {
+    "assessed_value": 1303300,
+    "oid": "QTAwMDA3NUxTMw==",
+    "yoy_1y_pct": -1.5
   },
   "1523 LAWSON AVE WEST VANCOUVER": {
     "assessed_value": 2253000,
@@ -631,22 +1249,92 @@
     "oid": "QTAwMDA1VlExQQ==",
     "yoy_1y_pct": -3.94
   },
+  "1537 PHOENIX ST WHITE ROCK": {
+    "assessed_value": 1662000,
+    "oid": "QTAwMDA3NUZYSw==",
+    "yoy_1y_pct": -6.47
+  },
+  "15394 SEMIAHMOO AVE WHITE ROCK": {
+    "assessed_value": 1446000,
+    "oid": "QTAwMDA3NUxOUw==",
+    "yoy_1y_pct": -13.83
+  },
   "1543 BRAID RD DELTA": {
     "assessed_value": 1267100,
     "oid": "QTAwMDA1VlE1Ng==",
     "yoy_1y_pct": -4.51
+  },
+  "15454 36 AVE SURREY": {
+    "assessed_value": 1580000,
+    "oid": "RDAwMDAyNU5ORw==",
+    "yoy_1y_pct": -11.19
+  },
+  "15499 91A AVE SURREY": {
+    "assessed_value": 1308100,
+    "oid": "QTAwMDA3OEI0Rw==",
+    "yoy_1y_pct": -9.95
+  },
+  "15598 ROPER AVE WHITE ROCK": {
+    "assessed_value": 1378000,
+    "oid": "QTAwMDA3NUtXSw==",
+    "yoy_1y_pct": -9.93
+  },
+  "156 19694 PONDEROSA PL PITT MEADOWS": {
+    "assessed_value": 220000,
+    "oid": "QTAwMDBGN1BCVQ==",
+    "yoy_1y_pct": -0.45
+  },
+  "15648 82 AVE SURREY": {
+    "assessed_value": 1633000,
+    "oid": "RDAwMDBRQjlERg==",
+    "yoy_1y_pct": -12.72
+  },
+  "15661 ROPER AVE WHITE ROCK": {
+    "assessed_value": 1244100,
+    "oid": "QTAwMDA3NU1aRg==",
+    "yoy_1y_pct": -11.91
+  },
+  "15799 MCBETH RD SURREY": {
+    "assessed_value": 2175000,
+    "oid": "QTAwMDA3NkxZQQ==",
+    "yoy_1y_pct": -10.53
   },
   "15851 SUFFOLK RD SURREY": {
     "assessed_value": 427100,
     "oid": "QTAwMDA3NktYWQ==",
     "yoy_1y_pct": -9.36
   },
+  "15869 YORKSHIRE PL SURREY": {
+    "assessed_value": 543100,
+    "oid": "QTAwMDA3Nkw1QQ==",
+    "yoy_1y_pct": -9.17
+  },
+  "159 13750 67 AVE SURREY": {
+    "assessed_value": 533200,
+    "oid": "QTAwMDA3N0JRRQ==",
+    "yoy_1y_pct": -9.44
+  },
+  "16 11735 89A AVE DELTA": {
+    "assessed_value": 603200,
+    "oid": "QTAwMDA1VksyQw==",
+    "yoy_1y_pct": -3.19
+  },
   "16 1245 HOLTBY ST COQUITLAM": {
     "assessed_value": 857000,
     "oid": "RDAwMDBCUUZHSA==",
     "yoy_1y_pct": -9.69
   },
+  "16 15151 34 AVE SURREY": {
+    "assessed_value": 700000,
+    "oid": "RDAwMDAyTkRKRA==",
+    "yoy_1y_pct": -17.45
+  },
   "16 4900 CENTRAL AVE DELTA": {},
+  "16 8138 204 ST LANGLEY": {
+    "assessed_value": 744000,
+    "oid": "RDAwMDEzRExNNA==",
+    "yoy_1y_pct": -12.78
+  },
   "16 WILKES CREEK DR PORT MOODY": {
     "assessed_value": 1897000,
     "oid": "QTAwMDAzVkhRNA==",
@@ -668,6 +1356,11 @@
     "yoy_1y_pct": -20.19
   },
   "1604 811 HELMCKEN AVE DOWNTOWN": {},
+  "16055 8 AVE SURREY": {
+    "assessed_value": 1514000,
+    "oid": "QTAwMDA3NkpDUg==",
+    "yoy_1y_pct": -6.2
+  },
   "1606 1482 ROBSON ST VANCOUVER": {
     "assessed_value": 1440000,
     "oid": "SjAwMDAwQlNFOA==",
@@ -703,11 +1396,46 @@
     "oid": "RDAwMDE1NEpRRw==",
     "yoy_1y_pct": -3.22
   },
+  "162 19639 MEADOW GARDENS WAY PITT MEADOWS": {
+    "assessed_value": 1174000,
+    "oid": "QTAwMDBGN0pWVA==",
+    "yoy_1y_pct": -6.08
+  },
   "1630 FIR SPRINGS LANE TSAWWASSEN": {},
+  "1630 PITT RIVER RD PORT COQUITLAM": {
+    "assessed_value": 1385000,
+    "oid": "SjAwMDAwQVlWWA==",
+    "yoy_1y_pct": 55.23
+  },
+  "16773 63 AVE SURREY": {
+    "assessed_value": 1058000,
+    "oid": "QTAwMDA3NzlHRw==",
+    "yoy_1y_pct": -9.8
+  },
+  "16918 1 AVE SURREY": {
+    "assessed_value": 946000,
+    "oid": "SjAwMDAwN1RSMQ==",
+    "yoy_1y_pct": -11.26
+  },
   "17 100 WOOD ST NEW WESTMINSTER": {
     "assessed_value": 889000,
     "oid": "RDAwMDBUWTFMWg==",
     "yoy_1y_pct": -7.3
+  },
+  "17 11188 72 AVE DELTA": {
+    "assessed_value": 940000,
+    "oid": "RDAwMDFKSko3Mg==",
+    "yoy_1y_pct": -4.76
+  },
+  "17 19572 FRASER WAY PITT MEADOWS": {
+    "assessed_value": 694000,
+    "oid": "RDAwMDA0SFBTVw==",
+    "yoy_1y_pct": -6.34
+  },
+  "17 20150 81 AVE LANGLEY": {
+    "assessed_value": 828000,
+    "oid": "RDAwMDFTNTBWUQ==",
+    "yoy_1y_pct": -7.59
   },
   "17 5311 ADMIRAL WAY LADNER": {},
   "17 CAMPION COURT PORT MOODY": {
@@ -719,6 +1447,11 @@
     "assessed_value": 586000,
     "oid": "QTAwMDAzVVRSOQ==",
     "yoy_1y_pct": -9.57
+  },
+  "17012 57 AVE SURREY": {
+    "assessed_value": 2198000,
+    "oid": "RDAwMDBVWktSNQ==",
+    "yoy_1y_pct": -5.5
   },
   "1704 308 MORRISSEY RD PORT MOODY": {
     "assessed_value": 809000,
@@ -740,30 +1473,90 @@
     "oid": "QTAwMDAzV1QwMw==",
     "yoy_1y_pct": -13.02
   },
+  "17134 62 AVE SURREY": {
+    "assessed_value": 1130800,
+    "oid": "QTAwMDA3OEZaRQ==",
+    "yoy_1y_pct": -12.13
+  },
+  "1715 PITT RIVER RD PORT COQUITLAM": {
+    "assessed_value": 926900,
+    "oid": "QTAwMDAzVjFSMA==",
+    "yoy_1y_pct": -10.83
+  },
   "1722 E 4TH AVE VANCOUVER": {
     "assessed_value": 1349000,
     "oid": "QTAwMDAwMVpQVQ==",
     "yoy_1y_pct": -7.79
+  },
+  "17234 JERSEY DR SURREY": {
+    "assessed_value": 1093200,
+    "oid": "QTAwMDA3OEZKNw==",
+    "yoy_1y_pct": -12.45
+  },
+  "17293 4 AVE SURREY": {
+    "assessed_value": 2684300,
+    "oid": "QTAwMDA3OEVBMw==",
+    "yoy_1y_pct": -14.69
+  },
+  "1737 ANDERSON WAY PORT COQUITLAM": {
+    "assessed_value": 1128100,
+    "oid": "QTAwMDAzVjFGVg==",
+    "yoy_1y_pct": -11.1
   },
   "1741 BEACH GROVE RD DELTA": {
     "assessed_value": 1245700,
     "oid": "QTAwMDA1VlFZTQ==",
     "yoy_1y_pct": -4.92
   },
+  "17424 64 AVE SURREY": {
+    "assessed_value": 935600,
+    "oid": "QTAwMDA3OEdEUg==",
+    "yoy_1y_pct": -12.37
+  },
+  "176 3665 244 ST LANGLEY": {
+    "assessed_value": 243000,
+    "oid": "QTAwMDBGNUJDTA==",
+    "yoy_1y_pct": 5.65
+  },
+  "17863 71A AVE SURREY": {
+    "assessed_value": 1300000,
+    "oid": "RDAwMDBCNlRLRQ==",
+    "yoy_1y_pct": -10.65
+  },
+  "18 12868 229 ST MAPLE RIDGE": {
+    "assessed_value": 91100,
+    "oid": "QTAwMDBGNVU1VQ==",
+    "yoy_1y_pct": -4.11
+  },
   "18 9079 JONES RD RICHMOND": {
     "assessed_value": 922000,
     "oid": "QTAwMDA1V0pXQw==",
     "yoy_1y_pct": -10.83
+  },
+  "1801 13428 105 AVE SURREY": {
+    "assessed_value": 436000,
+    "oid": "SjAwMDAwNlFYUw==",
+    "yoy_1y_pct": -18.66
   },
   "1805 6233 KATSURA ST RICHMOND": {
     "assessed_value": 962000,
     "oid": "QTAwMDA1V0hBWA==",
     "yoy_1y_pct": -6.33
   },
+  "18065 72 AVE SURREY": {
+    "assessed_value": 3970000,
+    "oid": "QTAwMDA3OFFVSA==",
+    "yoy_1y_pct": -19.39
+  },
   "1813 MCKINNON ST COQUITLAM": {
     "assessed_value": 1220600,
     "oid": "QTAwMDAzWERBMQ==",
     "yoy_1y_pct": -12.41
+  },
+  "18136 CLAYTONWOOD CRES SURREY": {
+    "assessed_value": 1202000,
+    "oid": "QTAwMDA3OFA2NA==",
+    "yoy_1y_pct": -11.42
   },
   "183 PHILLIPS ST NEW WESTMINSTER": {
     "assessed_value": 1104000,
@@ -775,6 +1568,31 @@
     "oid": "QTAwMDA1VkxIMw==",
     "yoy_1y_pct": 4.35
   },
+  "18862 CHARNLEY COURT PITT MEADOWS": {
+    "assessed_value": 1241000,
+    "oid": "QTAwMDBGN01IWA==",
+    "yoy_1y_pct": -4.1
+  },
+  "18863 CHARNLEY COURT PITT MEADOWS": {
+    "assessed_value": 1210000,
+    "oid": "QTAwMDBGN01IVw==",
+    "yoy_1y_pct": -3.82
+  },
+  "18864 119B AVE PITT MEADOWS": {
+    "assessed_value": 1199000,
+    "oid": "QTAwMDBGN0xVUg==",
+    "yoy_1y_pct": -4.84
+  },
+  "18866 122 AVE PITT MEADOWS": {
+    "assessed_value": 1292000,
+    "oid": "QTAwMDBGN01KRg==",
+    "yoy_1y_pct": -3.73
+  },
+  "190 10077 156 ST SURREY": {
+    "assessed_value": 663500,
+    "oid": "QTAwMDA3NVk2MQ==",
+    "yoy_1y_pct": -10.59
+  },
   "1901 1228 MARINASIDE CRES VANCOUVER": {
     "assessed_value": 1305000,
     "oid": "QTAwMDAwNEFNWg==",
@@ -784,6 +1602,16 @@
     "assessed_value": 1486000,
     "oid": "QTAwMDAzVUZSSw==",
     "yoy_1y_pct": -15.9
+  },
+  "19016 FORD RD PITT MEADOWS": {
+    "assessed_value": 1313000,
+    "oid": "QTAwMDBGN0xZNg==",
+    "yoy_1y_pct": -4.72
+  },
+  "1902 WARWICK CRES PORT COQUITLAM": {
+    "assessed_value": 1648000,
+    "oid": "QTAwMDAzVjJCQQ==",
+    "yoy_1y_pct": 13.97
   },
   "1903 2968 GLEN DR COQUITLAM": {
     "assessed_value": 584000,
@@ -800,6 +1628,32 @@
     "oid": "QTAwMDAzVzhCVA==",
     "yoy_1y_pct": -8.43
   },
+  "19041 ADVENT RD PITT MEADOWS": {
+    "assessed_value": 1295000,
+    "oid": "QTAwMDBGN041WQ==",
+    "yoy_1y_pct": -2.12
+  },
+  "1906 10777 UNIVERSITY DR SURREY": {
+    "assessed_value": 296000,
+    "oid": "RDAwMDBDNzRTRA==",
+    "yoy_1y_pct": -13.95
+  },
+  "19064 60TH AVE SURREY": {},
+  "19073 72 AVE SURREY": {
+    "assessed_value": 1176000,
+    "oid": "RDAwMDA0UkM2RQ==",
+    "yoy_1y_pct": -8.98
+  },
+  "19122 62A AVE SURREY": {
+    "assessed_value": 1309000,
+    "oid": "QTAwMDA3OEtXRg==",
+    "yoy_1y_pct": -11.85
+  },
+  "19207 FAIRWAY DR SURREY": {
+    "assessed_value": 548800,
+    "oid": "QTAwMDA3OExURg==",
+    "yoy_1y_pct": -9.11
+  },
   "1924 FULTON AVE WEST VANCOUVER": {
     "assessed_value": 2663000,
     "oid": "QTAwMDAyOTk5OQ==",
@@ -810,15 +1664,56 @@
     "oid": "QTAwMDAzVkpIQQ==",
     "yoy_1y_pct": -5.65
   },
+  "19259 72ND AVE SURREY": {},
   "19272 72A AVE SURREY": {
     "assessed_value": 1327000,
     "oid": "RDAwMDA0S1JXTA==",
     "yoy_1y_pct": -7.78
   },
+  "1930 140 ST SURREY": {
+    "assessed_value": 1359000,
+    "oid": "QTAwMDA3NlFRSw==",
+    "yoy_1y_pct": -7.99
+  },
   "1930 EDINBURGH ST NEW WESTMINSTER": {
     "assessed_value": 1447000,
     "oid": "QTAwMDAzVVNFTA==",
     "yoy_1y_pct": -6.99
+  },
+  "19490 120B AVE PITT MEADOWS": {
+    "assessed_value": 1440000,
+    "oid": "SjAwMDAwRDNNWA==",
+    "yoy_1y_pct": 47.33
+  },
+  "1953 158A ST SURREY": {
+    "assessed_value": 1287700,
+    "oid": "QTAwMDA3NkxTVA==",
+    "yoy_1y_pct": -11.93
+  },
+  "19555 RICHARDSON RD PITT MEADOWS": {
+    "assessed_value": 1700000,
+    "oid": "QTAwMDBGN1AzQw==",
+    "yoy_1y_pct": 10.68
+  },
+  "19747 32A AVE LANGLEY": {
+    "assessed_value": 2123000,
+    "oid": "RDAwMDFLTllFVQ==",
+    "yoy_1y_pct": -6.93
+  },
+  "19750 N WILDWOOD CRES PITT MEADOWS": {
+    "assessed_value": 1190000,
+    "oid": "QTAwMDBGN05OUA==",
+    "yoy_1y_pct": -0.83
+  },
+  "1976 FRASER AVE PORT COQUITLAM": {
+    "assessed_value": 1057600,
+    "oid": "QTAwMDAzVjRSQQ==",
+    "yoy_1y_pct": -8.92
+  },
+  "19779 48 AVE LANGLEY": {
+    "assessed_value": 1237000,
+    "oid": "QTAwMDBGNDRWMw==",
+    "yoy_1y_pct": -6.07
   },
   "1980 CAPE HORN AVE COQUITLAM": {
     "assessed_value": 937000,
@@ -830,6 +1725,16 @@
     "oid": "QTAwMDAwMVlaVQ==",
     "yoy_1y_pct": -8.39
   },
+  "19852 114B AVE PITT MEADOWS": {
+    "assessed_value": 1166000,
+    "oid": "QTAwMDBGN0tOVg==",
+    "yoy_1y_pct": -3.0
+  },
+  "19912 37A AVE LANGLEY": {
+    "assessed_value": 1219000,
+    "oid": "QTAwMDBGNFpISA==",
+    "yoy_1y_pct": -12.74
+  },
   "1B 1500 ALBERNI ST VANCOUVER": {
     "assessed_value": 1037000,
     "oid": "QTAwMDAwM1NZTg==",
@@ -837,6 +1742,7 @@
   },
   "1FH 4515 W RIVER RD DELTA": {},
   "2 1848 E 49TH AVE VANCOUVER": {},
+  "2 23175 124B AVE MAPLE RIDGE": {},
   "2 3654 TANNER ST VANCOUVER": {},
   "2 4874 LANARK ST VANCOUVER": {},
   "2 5900 FERRY RD DELTA": {
@@ -848,6 +1754,11 @@
     "assessed_value": 1262000,
     "oid": "SjAwMDAwRjU5SA==",
     "yoy_1y_pct": null
+  },
+  "20 2678 KING GEORGE BLVD SURREY": {
+    "assessed_value": 718000,
+    "oid": "QTAwMDA3NlkyUQ==",
+    "yoy_1y_pct": -8.65
   },
   "20 9559 130A ST SURREY": {
     "assessed_value": 771000,
@@ -864,6 +1775,21 @@
     "oid": "RDAwMDBBRjJCRQ==",
     "yoy_1y_pct": -5.71
   },
+  "20050 50A AVE LANGLEY": {
+    "assessed_value": 1075000,
+    "oid": "QTAwMDBGNDFEVA==",
+    "yoy_1y_pct": -6.76
+  },
+  "201 11920 80 AVE DELTA": {
+    "assessed_value": 521000,
+    "oid": "QTAwMDA1VkRYTQ==",
+    "yoy_1y_pct": -5.1
+  },
+  "201 11950 HARRIS RD PITT MEADOWS": {
+    "assessed_value": 507000,
+    "oid": "RDAwMDA5RTVXUA==",
+    "yoy_1y_pct": -11.83
+  },
   "201 1235 W 15TH AVE VANCOUVER": {
     "assessed_value": 691700,
     "oid": "QTAwMDAwMTREQw==",
@@ -874,10 +1800,45 @@
     "oid": "RDAwMDBGUTJBMA==",
     "yoy_1y_pct": -7.68
   },
+  "201 16499 64 AVE SURREY": {
+    "assessed_value": 714000,
+    "oid": "RDAwMDA1RlgzMg==",
+    "yoy_1y_pct": -17.46
+  },
+  "201 1661 FRASER AVE PORT COQUITLAM": {
+    "assessed_value": 427000,
+    "oid": "RDAwMDA1M0I1RQ==",
+    "yoy_1y_pct": -13.91
+  },
   "201 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 1164000,
     "oid": "SjAwMDAwRTk4Qg==",
     "yoy_1y_pct": null
+  },
+  "201 2214 KELLY AVE PORT COQUITLAM": {
+    "assessed_value": 488000,
+    "oid": "RDAwMDBOUFhVMw==",
+    "yoy_1y_pct": -11.43
+  },
+  "201 8972 FLEETWOOD WAY SURREY": {
+    "assessed_value": 603700,
+    "oid": "QTAwMDA3OEE0Qw==",
+    "yoy_1y_pct": -8.25
+  },
+  "202 15025 VICTORIA AVE WHITE ROCK": {
+    "assessed_value": 806900,
+    "oid": "QTAwMDA3NUpHOA==",
+    "yoy_1y_pct": -12.88
+  },
+  "202 15284 BUENA VISTA AVE WHITE ROCK": {
+    "assessed_value": 632000,
+    "oid": "QTAwMDA3NUxYMA==",
+    "yoy_1y_pct": -6.23
+  },
+  "202 19236 FORD RD PITT MEADOWS": {
+    "assessed_value": 464500,
+    "oid": "QTAwMDBGN0tYUg==",
+    "yoy_1y_pct": -14.8
   },
   "202 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 1056000,
@@ -889,6 +1850,16 @@
     "oid": "QTAwMDAyOFVQMA==",
     "yoy_1y_pct": -13.13
   },
+  "202 2277 HAWTHORNE AVE PORT COQUITLAM": {
+    "assessed_value": 708000,
+    "oid": "SjAwMDAwREZaWg==",
+    "yoy_1y_pct": -15.01
+  },
+  "202 2389 HAWTHORNE AVE PORT COQUITLAM": {
+    "assessed_value": 587000,
+    "oid": "RDAwMDFVUEdCSA==",
+    "yoy_1y_pct": -15.05
+  },
   "202 5288 GRIMMER ST BURNABY": {
     "assessed_value": 617000,
     "oid": "RDAwMDBVMlRZNA==",
@@ -899,16 +1870,28 @@
     "oid": "QTAwMDA1VlJBNA==",
     "yoy_1y_pct": -6.02
   },
+  "20207 121ST AVE MAPLE RIDGE": {},
   "2026 2028 COLUMBIA ST PORT MOODY": {},
   "2026 E 32ND AVE VANCOUVER": {
     "assessed_value": 2488000,
     "oid": "QTAwMDAwMzcwVg==",
     "yoy_1y_pct": -6.64
   },
+  "203 1668 GRANT AVE PORT COQUITLAM": {
+    "assessed_value": 448000,
+    "oid": "RDAwMDAxOTdHQw==",
+    "yoy_1y_pct": -11.81
+  },
   "203 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 893000,
     "oid": "SjAwMDAwRTlBNA==",
     "yoy_1y_pct": null
+  },
+  "203 2525 DONALD ST PORT COQUITLAM": {},
+  "203 6359 198 ST LANGLEY": {
+    "assessed_value": 463000,
+    "oid": "QTAwMDBGNU5LOQ==",
+    "yoy_1y_pct": -13.13
   },
   "203 6622 SOUTHOAKS CRES BURNABY": {
     "assessed_value": 659000,
@@ -920,6 +1903,11 @@
     "oid": "RDAwMDBBNkZFRw==",
     "yoy_1y_pct": -9.62
   },
+  "204 1369 GEORGE ST WHITE ROCK": {
+    "assessed_value": 496000,
+    "oid": "QTAwMDA3NUtMNg==",
+    "yoy_1y_pct": -10.63
+  },
   "204 143 E 19TH ST NORTH VANCOUVER": {
     "assessed_value": 533100,
     "oid": "QTAwMDAyN1VBOQ==",
@@ -929,6 +1917,21 @@
     "assessed_value": 871000,
     "oid": "RDAwMDBWOEFFNw==",
     "yoy_1y_pct": -6.24
+  },
+  "204 15621 MARINE DR WHITE ROCK": {
+    "assessed_value": 648000,
+    "oid": "QTAwMDA3NU1DUw==",
+    "yoy_1y_pct": -1.22
+  },
+  "204 2277 HAWTHORNE AVE PORT COQUITLAM": {
+    "assessed_value": 406000,
+    "oid": "SjAwMDAwREcxUQ==",
+    "yoy_1y_pct": -16.46
+  },
+  "204 2477 KELLY AVE PORT COQUITLAM": {
+    "assessed_value": 601000,
+    "oid": "RDAwMDA2NUVWWA==",
+    "yoy_1y_pct": -8.24
   },
   "204 260 NEWPORT DR PORT MOODY": {
     "assessed_value": 589000,
@@ -945,6 +1948,11 @@
     "oid": "QTAwMDAzVUpIVA==",
     "yoy_1y_pct": -7.62
   },
+  "205 11950 HARRIS RD PITT MEADOWS": {
+    "assessed_value": 473000,
+    "oid": "RDAwMDA5RTVXWQ==",
+    "yoy_1y_pct": -11.59
+  },
   "205 1200 PACIFIC ST COQUITLAM": {
     "assessed_value": 445700,
     "oid": "QTAwMDAzWFRTVw==",
@@ -954,6 +1962,11 @@
     "assessed_value": 569000,
     "oid": "QTAwMDA1VlE4Rw==",
     "yoy_1y_pct": -7.63
+  },
+  "205 15213 PACIFIC AVE WHITE ROCK": {
+    "assessed_value": 604000,
+    "oid": "QTAwMDA3NUxXMg==",
+    "yoy_1y_pct": -3.97
   },
   "205 175 W 1ST ST NORTH VANCOUVER": {
     "assessed_value": 730000,
@@ -971,11 +1984,37 @@
     "oid": "QTAwMDAzVVJIMw==",
     "yoy_1y_pct": -21.76
   },
+  "20536 46A AVE LANGLEY": {
+    "assessed_value": 1698000,
+    "oid": "QTAwMDBGNDQ4Mw==",
+    "yoy_1y_pct": -6.39
+  },
+  "20543 73A AVE LANGLEY": {
+    "assessed_value": 2207000,
+    "oid": "QTAwMDBGNTJYUA==",
+    "yoy_1y_pct": -13.04
+  },
+  "20546 70 AVE LANGLEY": {
+    "assessed_value": 1583000,
+    "oid": "RDAwMDBZRTBUMQ==",
+    "yoy_1y_pct": -7.86
+  },
   "2055 MATHERS AVE WEST VANCOUVER": {
     "assessed_value": 2119500,
     "oid": "QTAwMDAyOUM4Wg==",
     "yoy_1y_pct": -13.19
   },
+  "206 1501 VIDAL ST WHITE ROCK": {
+    "assessed_value": 1302000,
+    "oid": "RDAwMDE0QkdHWg==",
+    "yoy_1y_pct": -2.18
+  },
+  "206 19236 FORD RD PITT MEADOWS": {
+    "assessed_value": 455000,
+    "oid": "QTAwMDBGN0tYTQ==",
+    "yoy_1y_pct": -17.59
+  },
+  "206 22290 N AVE MAPLE RIDGE": {},
   "206 3626 W 28TH AVE VANCOUVER": {
     "assessed_value": 763200,
     "oid": "QTAwMDAwMEpBNg==",
@@ -996,6 +2035,16 @@
     "oid": "QTAwMDAyOTQ5TQ==",
     "yoy_1y_pct": -8.59
   },
+  "207 12565 190A ST PITT MEADOWS": {
+    "assessed_value": 530000,
+    "oid": "RDAwMDBKODA4Mg==",
+    "yoy_1y_pct": -7.5
+  },
+  "207 2277 HAWTHORNE AVE PORT COQUITLAM": {
+    "assessed_value": 666000,
+    "oid": "SjAwMDAwREcxRg==",
+    "yoy_1y_pct": -14.83
+  },
   "207 3033 TERRAVISTA PL PORT MOODY": {
     "assessed_value": 500600,
     "oid": "QTAwMDAzVkNOTg==",
@@ -1010,6 +2059,11 @@
     "assessed_value": 536000,
     "oid": "RDAwMDBIRjJHMw==",
     "yoy_1y_pct": -1.29
+  },
+  "208 15025 VICTORIA AVE WHITE ROCK": {
+    "assessed_value": 837000,
+    "oid": "QTAwMDA3NUpHMg==",
+    "yoy_1y_pct": -15.88
   },
   "208 1588 E HASTINGS ST VANCOUVER": {
     "assessed_value": 596000,
@@ -1026,10 +2080,21 @@
     "oid": "QTAwMDAzVlAxSg==",
     "yoy_1y_pct": -13.2
   },
+  "208 6460 194 ST SURREY": {
+    "assessed_value": 421000,
+    "oid": "RDAwMDBHMk1CNw==",
+    "yoy_1y_pct": -3.88
+  },
+  "208 7165 133 ST SURREY": {},
   "208 8080 JONES RD RICHMOND": {
     "assessed_value": 497000,
     "oid": "QTAwMDA1V0tXUQ==",
     "yoy_1y_pct": -19.97
+  },
+  "208 8496 120 ST SURREY": {
+    "assessed_value": 480000,
+    "oid": "SjAwMDAwNkJaNw==",
+    "yoy_1y_pct": -0.41
   },
   "208 98 LAVAL ST COQUITLAM": {
     "assessed_value": 515000,
@@ -1041,10 +2106,30 @@
     "oid": "QTAwMDAyOE5aTQ==",
     "yoy_1y_pct": -6.0
   },
+  "20932 CAMWOOD AVE MAPLE RIDGE": {
+    "assessed_value": 1045000,
+    "oid": "QTAwMDBGNVk3Ug==",
+    "yoy_1y_pct": -10.99
+  },
   "2095 MATHERS AVE WEST VANCOUVER": {
     "assessed_value": 1862900,
     "oid": "QTAwMDAyOUM4WQ==",
     "yoy_1y_pct": -12.99
+  },
+  "21 1355 CITADEL DR PORT COQUITLAM": {
+    "assessed_value": 928000,
+    "oid": "QTAwMDAzVjBXSA==",
+    "yoy_1y_pct": -6.64
+  },
+  "210 11605 227 ST MAPLE RIDGE": {
+    "assessed_value": 470000,
+    "oid": "QTAwMDBGNjBHUA==",
+    "yoy_1y_pct": 5.48
+  },
+  "210 15233 PACIFIC AVE WHITE ROCK": {
+    "assessed_value": 595000,
+    "oid": "QTAwMDA3NUxWTA==",
+    "yoy_1y_pct": -4.95
   },
   "210 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 966000,
@@ -1058,6 +2143,7 @@
   },
   "210 3294 MT SEYMOUR PKWY NORTH VANCOUVER": {},
   "210 5055 SPRINGS BLVD TSAWWASSEN": {},
+  "210 7511 120 ST SURREY": {},
   "2101 1188 RICHARDS ST VANCOUVER": {
     "assessed_value": 434700,
     "oid": "QTAwMDAwNDNLWg==",
@@ -1074,6 +2160,16 @@
     "oid": "RDAwMDA0TEpONg==",
     "yoy_1y_pct": -5.6
   },
+  "211 11605 227 ST MAPLE RIDGE": {
+    "assessed_value": 411800,
+    "oid": "QTAwMDBGNjBHUQ==",
+    "yoy_1y_pct": 7.16
+  },
+  "211 14950 THRIFT AVE WHITE ROCK": {
+    "assessed_value": 436600,
+    "oid": "QTAwMDA3NUhLUg==",
+    "yoy_1y_pct": -14.11
+  },
   "211 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 817000,
     "oid": "SjAwMDAwRTk2SA==",
@@ -1083,6 +2179,16 @@
     "assessed_value": 635000,
     "oid": "QTAwMDAwMFJONQ==",
     "yoy_1y_pct": -4.15
+  },
+  "212 19236 FORD RD PITT MEADOWS": {
+    "assessed_value": 468900,
+    "oid": "QTAwMDBGN0tYRg==",
+    "yoy_1y_pct": -14.88
+  },
+  "212 19677 MEADOW GARDENS WAY PITT MEADOWS": {
+    "assessed_value": 541000,
+    "oid": "RDAwMDA0RFBONg==",
+    "yoy_1y_pct": -12.03
   },
   "212 3333 W 4TH AVE VANCOUVER": {
     "assessed_value": 866000,
@@ -1100,6 +2206,17 @@
     "yoy_1y_pct": -7.08
   },
   "213 7240 LINDSAY RD RICHMOND": {},
+  "2147 SHAUGHNESSY ST PORT COQUITLAM": {
+    "assessed_value": 2026000,
+    "oid": "QTAwMDAzVVlWNQ==",
+    "yoy_1y_pct": -13.27
+  },
+  "21491 121ST AVE MAPLE RIDGE": {},
+  "215 2178 PRAIRIE AVE PORT COQUITLAM": {
+    "assessed_value": 460000,
+    "oid": "SjAwMDAwRjlWMA==",
+    "yoy_1y_pct": null
+  },
   "215 4373 HALIFAX ST BURNABY": {
     "assessed_value": 403200,
     "oid": "QTAwMDAzVlU3Mg==",
@@ -1109,6 +2226,11 @@
     "assessed_value": 4017000,
     "oid": "QTAwMDAwME1HUA==",
     "yoy_1y_pct": -4.99
+  },
+  "216 11950 HARRIS RD PITT MEADOWS": {
+    "assessed_value": 390000,
+    "oid": "RDAwMDA5RTVXRQ==",
+    "yoy_1y_pct": -10.76
   },
   "216 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 1408000,
@@ -1120,6 +2242,11 @@
     "oid": "RDAwMDA5RTRNOQ==",
     "yoy_1y_pct": -10.71
   },
+  "216 7445 120 ST DELTA": {
+    "assessed_value": 399000,
+    "oid": "RDAwMDBDODJHOA==",
+    "yoy_1y_pct": -5.45
+  },
   "216 8220 JONES RD RICHMOND": {
     "assessed_value": 456800,
     "oid": "QTAwMDA1V0tFMg==",
@@ -1130,11 +2257,37 @@
     "oid": "RDAwMDA1VkQ0VA==",
     "yoy_1y_pct": -14.06
   },
+  "21635 50A AVE LANGLEY": {
+    "assessed_value": 946200,
+    "oid": "QTAwMDBGNUVHOQ==",
+    "yoy_1y_pct": -18.3
+  },
+  "21648 6 AVE LANGLEY": {
+    "assessed_value": 2069000,
+    "oid": "QTAwMDBGNTlWSw==",
+    "yoy_1y_pct": -8.04
+  },
+  "21776 MOUNTAINVIEW CRES MAPLE RIDGE": {
+    "assessed_value": 989000,
+    "oid": "QTAwMDBGNjFVTA==",
+    "yoy_1y_pct": -9.02
+  },
   "218 1363 56 ST DELTA": {
     "assessed_value": 539000,
     "oid": "QTAwMDA1Vk5CMg==",
     "yoy_1y_pct": -10.02
   },
+  "219 7171 121 ST SURREY": {
+    "assessed_value": 447400,
+    "oid": "QTAwMDA3N0ZHSA==",
+    "yoy_1y_pct": -11.32
+  },
+  "22 12449 191 ST PITT MEADOWS": {
+    "assessed_value": 535300,
+    "oid": "QTAwMDBGN05DNA==",
+    "yoy_1y_pct": -14.21
+  },
+  "22 23580 DEWDNEY TRUNK RD MAPLE RIDGE": {},
   "22 795 NOONS CREEK DR PORT MOODY": {
     "assessed_value": 1080000,
     "oid": "QTAwMDAzVkZQUg==",
@@ -1165,6 +2318,11 @@
     "oid": "RDAwMDA0RkNBSA==",
     "yoy_1y_pct": -8.23
   },
+  "2205 10333 133 ST SURREY": {
+    "assessed_value": 568000,
+    "oid": "SjAwMDAwQlpRUg==",
+    "yoy_1y_pct": -19.55
+  },
   "2208 1045 AUSTIN AVE COQUITLAM": {
     "assessed_value": 526000,
     "oid": "SjAwMDAwNENYSA==",
@@ -1174,6 +2332,26 @@
     "assessed_value": 1680000,
     "oid": "SjAwMDAwRTlCSw==",
     "yoy_1y_pct": null
+  },
+  "222 1840 160 ST SURREY": {
+    "assessed_value": 107000,
+    "oid": "QTAwMDA3NU5UWA==",
+    "yoy_1y_pct": -4.46
+  },
+  "222 2109 ROWLAND ST PORT COQUITLAM": {
+    "assessed_value": 505000,
+    "oid": "QTAwMDAzVVlaVQ==",
+    "yoy_1y_pct": -8.84
+  },
+  "2225 WILLOUGHBY WAY LANGLEY": {
+    "assessed_value": 921000,
+    "oid": "QTAwMDBGNTI2OA==",
+    "yoy_1y_pct": -11.01
+  },
+  "22288 136 AVE MAPLE RIDGE": {
+    "assessed_value": 1450400,
+    "oid": "QTAwMDBGNjY4VQ==",
+    "yoy_1y_pct": -6.57
   },
   "223 1202 LONDON ST NEW WESTMINSTER": {
     "assessed_value": 421700,
@@ -1185,10 +2363,25 @@
     "oid": "SjAwMDAwRjJaNg==",
     "yoy_1y_pct": null
   },
+  "227 19673 MEADOW GARDENS WAY PITT MEADOWS": {
+    "assessed_value": 587000,
+    "oid": "RDAwMDA0RE1LRw==",
+    "yoy_1y_pct": -12.26
+  },
   "227 8800 SPIRES RD RICHMOND": {
     "assessed_value": 1376000,
     "oid": "SjAwMDAwRjJZSg==",
     "yoy_1y_pct": null
+  },
+  "22823 125A AVE MAPLE RIDGE": {
+    "assessed_value": 1003000,
+    "oid": "QTAwMDBGNjg0Uw==",
+    "yoy_1y_pct": -4.84
+  },
+  "23 19753 55A AVE LANGLEY": {
+    "assessed_value": 798000,
+    "oid": "RDAwMDFVSzBSMQ==",
+    "yoy_1y_pct": -10.44
   },
   "2302 1000 BEACH AVE VANCOUVER": {
     "assessed_value": 1189000,
@@ -1210,6 +2403,7 @@
     "oid": "QTAwMDAwM0dYWg==",
     "yoy_1y_pct": -0.44
   },
+  "231 20391 96 AVE SURREY": {},
   "231 55 KLAHANIE DR PORT MOODY": {
     "assessed_value": 674000,
     "oid": "SjAwMDAwNlVRVg==",
@@ -1220,6 +2414,17 @@
     "oid": "RDAwMDBBNkhCOA==",
     "yoy_1y_pct": -0.79
   },
+  "233 10838 CITY PKWY SURREY": {},
+  "23355 123 AVE MAPLE RIDGE": {
+    "assessed_value": 1058000,
+    "oid": "QTAwMDBGNjhaSg==",
+    "yoy_1y_pct": -4.94
+  },
+  "23390 123 AVE MAPLE RIDGE": {
+    "assessed_value": 1059000,
+    "oid": "QTAwMDBGNjhaNw==",
+    "yoy_1y_pct": -4.77
+  },
   "234 67 ST DELTA": {
     "assessed_value": 1535800,
     "oid": "QTAwMDA1VlRaUw==",
@@ -1229,6 +2434,16 @@
     "assessed_value": 1647900,
     "oid": "QTAwMDAwMVdXSg==",
     "yoy_1y_pct": -8.34
+  },
+  "23842 OLD YALE RD LANGLEY": {
+    "assessed_value": 2404000,
+    "oid": "RDAwMDFRR1JHNA==",
+    "yoy_1y_pct": -5.43
+  },
+  "24 19095 MITCHELL RD PITT MEADOWS": {
+    "assessed_value": 925000,
+    "oid": "RDAwMDBXVkFHUw==",
+    "yoy_1y_pct": -6.09
   },
   "24 50 SEAVIEW DR PORT MOODY": {
     "assessed_value": 978000,
@@ -1255,6 +2470,26 @@
     "oid": "QTAwMDAwMk5TRg==",
     "yoy_1y_pct": -6.8
   },
+  "24150 132 AVE MAPLE RIDGE": {
+    "assessed_value": 1709000,
+    "oid": "QTAwMDBGNkEyRg==",
+    "yoy_1y_pct": -8.51
+  },
+  "24633 56 AVE LANGLEY": {
+    "assessed_value": 1520000,
+    "oid": "QTAwMDBGNUZBSA==",
+    "yoy_1y_pct": -3.92
+  },
+  "24780 40 AVE LANGLEY": {
+    "assessed_value": 1616000,
+    "oid": "RDAwMDFQMFg3MQ==",
+    "yoy_1y_pct": -6.97
+  },
+  "24931 121 AVE MAPLE RIDGE": {
+    "assessed_value": 839600,
+    "oid": "QTAwMDBGNjlLTQ==",
+    "yoy_1y_pct": -12.95
+  },
   "25 1561 BOOTH AVE COQUITLAM": {
     "assessed_value": 550000,
     "oid": "QTAwMDAzWEQwWA==",
@@ -1275,7 +2510,17 @@
     "oid": "QTAwMDAyOTRIMQ==",
     "yoy_1y_pct": -3.97
   },
+  "26 2560 PITT RIVER RD PORT COQUITLAM": {
+    "assessed_value": 794000,
+    "oid": "RDAwMDFGMFMzRQ==",
+    "yoy_1y_pct": -12.36
+  },
   "26 4900 CENTRAL AVE DELTA": {},
+  "26 5051 203 ST LANGLEY": {
+    "assessed_value": 728000,
+    "oid": "QTAwMDBGNDFIVA==",
+    "yoy_1y_pct": -15.64
+  },
   "260 E 2ND AVE VANCOUVER": {
     "assessed_value": 665000,
     "oid": "RDAwMDBCRVJVRw==",
@@ -1285,6 +2530,11 @@
     "assessed_value": 910000,
     "oid": "SjAwMDAwREFTWA==",
     "yoy_1y_pct": -10.61
+  },
+  "2603 20065 85 AVE LANGLEY": {
+    "assessed_value": 1430000,
+    "oid": "SjAwMDAwQllNMA==",
+    "yoy_1y_pct": -7.92
   },
   "2607 7090 EDMONDS ST BURNABY": {
     "assessed_value": 676000,
@@ -1302,6 +2552,8 @@
     "oid": "QTAwMDAyOTU5Mg==",
     "yoy_1y_pct": -8.92
   },
+  "26490 28B AVE LANGLEY": {},
+  "26688 29 AVE LANGLEY": {},
   "2669 VANNESS AVE VANCOUVER": {
     "assessed_value": 2752000,
     "oid": "QTAwMDAwMzBEQw==",
@@ -1312,10 +2564,30 @@
     "oid": "QTAwMDAwMlFLNw==",
     "yoy_1y_pct": -5.26
   },
+  "27 19452 FRASER WAY PITT MEADOWS": {
+    "assessed_value": 1197000,
+    "oid": "RDAwMDAxVUFCNA==",
+    "yoy_1y_pct": -6.41
+  },
+  "27 2603 162 ST SURREY": {
+    "assessed_value": 1334000,
+    "oid": "RDAwMDBETkFVQw==",
+    "yoy_1y_pct": -8.19
+  },
   "27 4957 MARINE DR WEST VANCOUVER": {
     "assessed_value": 1668000,
     "oid": "QTAwMDAyOTIzUA==",
     "yoy_1y_pct": -2.0
+  },
+  "27 5945 176A ST SURREY": {
+    "assessed_value": 722000,
+    "oid": "RDAwMDFKTVNMNg==",
+    "yoy_1y_pct": -7.91
+  },
+  "2715 COAST MERIDIAN RD PORT COQUITLAM": {
+    "assessed_value": 900800,
+    "oid": "QTAwMDAzVjc0Qg==",
+    "yoy_1y_pct": -8.71
   },
   "2728 NOEL DR BURNABY": {
     "assessed_value": 1539300,
@@ -1326,6 +2598,11 @@
     "assessed_value": 2288000,
     "oid": "SjAwMDAwRzVEUg==",
     "yoy_1y_pct": null
+  },
+  "27601 104 AVE MAPLE RIDGE": {
+    "assessed_value": 1140000,
+    "oid": "QTAwMDBGNVQ4Sg==",
+    "yoy_1y_pct": -11.15
   },
   "2801 1155 THE HIGH ST COQUITLAM": {
     "assessed_value": 613000,
@@ -1342,10 +2619,25 @@
     "oid": "RDAwMDBBRTBBWg==",
     "yoy_1y_pct": -9.11
   },
+  "2813 13308 CENTRAL AVE SURREY": {
+    "assessed_value": 247000,
+    "oid": "RDAwMDFKVTFTUA==",
+    "yoy_1y_pct": -18.13
+  },
   "2820 FRASER ST VANCOUVER": {
     "assessed_value": 1597000,
     "oid": "QTAwMDAwMUwyUQ==",
     "yoy_1y_pct": -8.11
+  },
+  "2883 WOODLAND DR LANGLEY": {
+    "assessed_value": 1002000,
+    "oid": "QTAwMDBGNTJMVQ==",
+    "yoy_1y_pct": -10.38
+  },
+  "2886 160 ST SURREY": {
+    "assessed_value": 1282000,
+    "oid": "RDAwMDBGMzQ2Vw==",
+    "yoy_1y_pct": -9.08
   },
   "29 5221 OAKMOUNT CRES BURNABY": {
     "assessed_value": 1243000,
@@ -1377,6 +2669,16 @@
     "oid": "QTAwMDAzWFpSMw==",
     "yoy_1y_pct": -11.78
   },
+  "3 22306 50 AVE LANGLEY": {
+    "assessed_value": 1236000,
+    "oid": "SjAwMDAwMUVONA==",
+    "yoy_1y_pct": -9.05
+  },
+  "3 2588 152 ST SURREY": {
+    "assessed_value": 984000,
+    "oid": "QTAwMDA3NlhaSg==",
+    "yoy_1y_pct": -8.04
+  },
   "3 3028 W 38TH AVE VANCOUVER": {
     "assessed_value": 2220000,
     "oid": "SjAwMDAwRjVBNA==",
@@ -1387,10 +2689,20 @@
     "oid": "SjAwMDAwREpQVg==",
     "yoy_1y_pct": -3.55
   },
+  "3 7716 207 ST LANGLEY": {
+    "assessed_value": 794000,
+    "oid": "SjAwMDAwRzE5TQ==",
+    "yoy_1y_pct": null
+  },
   "30 3595 SALAL DR NORTH VANCOUVER": {
     "assessed_value": 1469000,
     "oid": "RDAwMDFDVEg2Ug==",
     "yoy_1y_pct": -2.52
+  },
+  "30 5476 BRYDON CRES LANGLEY": {
+    "assessed_value": 745000,
+    "oid": "RDAwMDFTVzFaUQ==",
+    "yoy_1y_pct": -10.35
   },
   "300 W BALMORAL RD NORTH VANCOUVER": {
     "assessed_value": 2423000,
@@ -1422,6 +2734,16 @@
     "oid": "RDAwMDBTVzk5OQ==",
     "yoy_1y_pct": -13.24
   },
+  "301 1501 VIDAL ST WHITE ROCK": {
+    "assessed_value": 1290000,
+    "oid": "RDAwMDE0QkdINQ==",
+    "yoy_1y_pct": -2.49
+  },
+  "301 19128 FORD RD PITT MEADOWS": {
+    "assessed_value": 463700,
+    "oid": "QTAwMDBGN0xaMQ==",
+    "yoy_1y_pct": -13.79
+  },
   "301 1930 BELLEVUE AVE WEST VANCOUVER": {
     "assessed_value": 3018000,
     "oid": "QTAwMDAyOTdDQQ==",
@@ -1431,6 +2753,11 @@
     "assessed_value": 599000,
     "oid": "QTAwMDAwMzg4Sw==",
     "yoy_1y_pct": -8.69
+  },
+  "3011 184 ST SURREY": {
+    "assessed_value": 2376700,
+    "oid": "QTAwMDA3OERVMg==",
+    "yoy_1y_pct": -5.53
   },
   "302 1 E CORDOVA ST VANCOUVER": {
     "assessed_value": 480100,
@@ -1446,6 +2773,16 @@
     "assessed_value": 509000,
     "oid": "QTAwMDA1Vk5CRQ==",
     "yoy_1y_pct": -10.54
+  },
+  "302 15290 THRIFT AVE WHITE ROCK": {
+    "assessed_value": 380400,
+    "oid": "QTAwMDA3NUtQTA==",
+    "yoy_1y_pct": -13.62
+  },
+  "302 19241 FORD RD PITT MEADOWS": {
+    "assessed_value": 460000,
+    "oid": "QTAwMDBGN0tXMw==",
+    "yoy_1y_pct": -13.86
   },
   "302 211 W 3RD ST NORTH VANCOUVER": {
     "assessed_value": 526800,
@@ -1472,11 +2809,18 @@
     "oid": "QTAwMDAwM1YwMQ==",
     "yoy_1y_pct": -1.53
   },
+  "303 1341 GEORGE ST WHITE ROCK": {
+    "assessed_value": 332400,
+    "oid": "QTAwMDA3NUtMRw==",
+    "yoy_1y_pct": -13.57
+  },
+  "303 15020 N BLUFF RD WHITE ROCK": {},
   "303 1510 W 1ST AVE VANCOUVER": {
     "assessed_value": 460000,
     "oid": "QTAwMDAwMFdYVw==",
     "yoy_1y_pct": -6.31
   },
+  "303 1539 MAPLE ST WHITE ROCK": {},
   "303 1562 W 5TH AVE VANCOUVER": {
     "assessed_value": 592000,
     "oid": "QTAwMDAwMFkxUQ==",
@@ -1517,6 +2861,11 @@
     "oid": "RDAwMDBUWDBVTg==",
     "yoy_1y_pct": -5.84
   },
+  "303 9295 122 ST SURREY": {
+    "assessed_value": 415100,
+    "oid": "QTAwMDA3ODNYQw==",
+    "yoy_1y_pct": -8.1
+  },
   "304 1099 W 71ST AVE VANCOUVER": {
     "assessed_value": 553000,
     "oid": "QTAwMDAwMUdOSA==",
@@ -1532,12 +2881,42 @@
     "oid": "QTAwMDAwM1hIVA==",
     "yoy_1y_pct": -0.85
   },
+  "304 19577 65B AVE SURREY": {
+    "assessed_value": 404000,
+    "oid": "SjAwMDAwRDFSMQ==",
+    "yoy_1y_pct": 1.0
+  },
+  "304 8717 160 ST SURREY": {
+    "assessed_value": 510000,
+    "oid": "RDAwMDA5UTNWSw==",
+    "yoy_1y_pct": -11.3
+  },
   "304 9847 MANCHESTER DR BURNABY": {
     "assessed_value": 365000,
     "oid": "QTAwMDAzVzJBWA==",
     "yoy_1y_pct": -8.06
   },
+  "305 1390 MARTIN ST WHITE ROCK": {
+    "assessed_value": 433300,
+    "oid": "QTAwMDA3NUhQVw==",
+    "yoy_1y_pct": -10.81
+  },
+  "305 1475 FOSTER ST WHITE ROCK": {
+    "assessed_value": 1221000,
+    "oid": "SjAwMDAwRUVWSg==",
+    "yoy_1y_pct": null
+  },
+  "305 15389 ROPER AVE WHITE ROCK": {
+    "assessed_value": 467700,
+    "oid": "RDAwMDBETERGMA==",
+    "yoy_1y_pct": -10.47
+  },
   "305 2055 PENDRELL ST VANCOUVER": {},
+  "305 2983 CAMBRIDGE ST PORT COQUITLAM": {
+    "assessed_value": 477000,
+    "oid": "QTAwMDAzVjUxOA==",
+    "yoy_1y_pct": -10.84
+  },
   "305 466 E EIGHTH AVE NEW WESTMINSTER": {
     "assessed_value": 319500,
     "oid": "QTAwMDAzVUxINQ==",
@@ -1552,6 +2931,21 @@
     "assessed_value": 323100,
     "oid": "QTAwMDAzWEpKVA==",
     "yoy_1y_pct": -15.24
+  },
+  "306 11935 BURNETT ST MAPLE RIDGE": {
+    "assessed_value": 397000,
+    "oid": "RDAwMDBESko2Wg==",
+    "yoy_1y_pct": -1.98
+  },
+  "306 1450 MERKLIN ST WHITE ROCK": {
+    "assessed_value": 542000,
+    "oid": "QTAwMDA3NUtDVg==",
+    "yoy_1y_pct": -8.14
+  },
+  "306 1526 GEORGE ST WHITE ROCK": {
+    "assessed_value": 435000,
+    "oid": "QTAwMDA3NUpVQg==",
+    "yoy_1y_pct": -7.31
   },
   "306 333 ST. DAVIDS AVE NORTH VANCOUVER": {
     "assessed_value": 821000,
@@ -1573,6 +2967,21 @@
     "oid": "QTAwMDA1WExaOQ==",
     "yoy_1y_pct": -8.17
   },
+  "307 11671 FRASER ST MAPLE RIDGE": {
+    "assessed_value": 323300,
+    "oid": "QTAwMDBGNVpaUQ==",
+    "yoy_1y_pct": -11.81
+  },
+  "307 1685 152A ST SURREY": {
+    "assessed_value": 453000,
+    "oid": "QTAwMDA3Nk5HNg==",
+    "yoy_1y_pct": -8.48
+  },
+  "307 19241 FORD RD PITT MEADOWS": {
+    "assessed_value": 460000,
+    "oid": "QTAwMDBGN0tXOA==",
+    "yoy_1y_pct": -13.86
+  },
   "307 2142 CAROLINA ST VANCOUVER": {
     "assessed_value": 361300,
     "oid": "QTAwMDAwMU5WSg==",
@@ -1583,6 +2992,7 @@
     "oid": "RDAwMDA1OFRQWg==",
     "yoy_1y_pct": -17.02
   },
+  "308 1539 MAPLE ST WHITE ROCK": {},
   "308 159 W 2ND AVE VANCOUVER": {
     "assessed_value": 501000,
     "oid": "RDAwMDE0UzVDMg==",
@@ -1592,6 +3002,11 @@
     "assessed_value": 628000,
     "oid": "RDAwMDAwMTcwNw==",
     "yoy_1y_pct": -7.24
+  },
+  "308 2380 SHAUGHNESSY ST PORT COQUITLAM": {
+    "assessed_value": 412200,
+    "oid": "QTAwMDAzVVk2TQ==",
+    "yoy_1y_pct": -9.41
   },
   "3085 E 18TH AVE VANCOUVER": {
     "assessed_value": 2170000,
@@ -1613,6 +3028,17 @@
     "oid": "QTAwMDA1V01XNQ==",
     "yoy_1y_pct": -12.22
   },
+  "31 15550 89 AVE SURREY": {
+    "assessed_value": 659100,
+    "oid": "QTAwMDA3OEJBVw==",
+    "yoy_1y_pct": -7.7
+  },
+  "31 2358 RANGER LANE PORT COQUITLAM": {
+    "assessed_value": 1035000,
+    "oid": "RDAwMDBWMjcxUA==",
+    "yoy_1y_pct": -6.25
+  },
+  "310 12739 72ND AVE SURREY": {},
   "310 3699 SEXSMITH RD RICHMOND": {
     "assessed_value": 550000,
     "oid": "SjAwMDAwMUhDQw==",
@@ -1633,6 +3059,22 @@
     "oid": "RDAwMDFKTjBRQQ==",
     "yoy_1y_pct": -6.98
   },
+  "311 12170 222 ST MAPLE RIDGE": {
+    "assessed_value": 236000,
+    "oid": "QTAwMDBGNjNNSg==",
+    "yoy_1y_pct": -10.78
+  },
+  "311 13775 74 AVE SURREY": {
+    "assessed_value": 365100,
+    "oid": "QTAwMDA3N05HOQ==",
+    "yoy_1y_pct": -12.78
+  },
+  "3112 271 ST LANGLEY": {},
+  "312 14945 100 AVE SURREY": {
+    "assessed_value": 315600,
+    "oid": "QTAwMDA3NVlRQw==",
+    "yoy_1y_pct": -14.98
+  },
   "312 230 MOWAT ST NEW WESTMINSTER": {
     "assessed_value": 447400,
     "oid": "QTAwMDAzVU5FVQ==",
@@ -1648,6 +3090,11 @@
     "assessed_value": 551000,
     "oid": "QTAwMDAzVVNUUA==",
     "yoy_1y_pct": -9.23
+  },
+  "314 18818 68 AVE SURREY": {
+    "assessed_value": 381000,
+    "oid": "RDAwMDBDVkJOMg==",
+    "yoy_1y_pct": -15.33
   },
   "316 1166 54A ST DELTA": {
     "assessed_value": 638000,
@@ -1665,6 +3112,16 @@
     "yoy_1y_pct": -12.31
   },
   "317 1363 56 ST TSAWWASSEN": {},
+  "317 20673 78 AVE LANGLEY": {
+    "assessed_value": 496000,
+    "oid": "RDAwMDFQRlo5RA==",
+    "yoy_1y_pct": -12.06
+  },
+  "317 3480 146A ST SURREY": {
+    "assessed_value": 482000,
+    "oid": "SjAwMDAwQzVRMA==",
+    "yoy_1y_pct": -11.4
+  },
   "3177 TOBA DR COQUITLAM": {
     "assessed_value": 1157000,
     "oid": "QTAwMDAzWFY2Nw==",
@@ -1685,6 +3142,11 @@
     "oid": "SjAwMDAwRTk4Qw==",
     "yoy_1y_pct": null
   },
+  "32 19451 SUTTON AVE PITT MEADOWS": {
+    "assessed_value": 988000,
+    "oid": "RDAwMDFOUEdQSg==",
+    "yoy_1y_pct": -5.73
+  },
   "320 3098 GUILDFORD WAY COQUITLAM": {
     "assessed_value": 628000,
     "oid": "QTAwMDAzWFcxRQ==",
@@ -1700,7 +3162,37 @@
     "oid": "RDAwMDBBSjZYVg==",
     "yoy_1y_pct": -5.63
   },
+  "3219 FOX ST PORT COQUITLAM": {
+    "assessed_value": 985000,
+    "oid": "RDAwMDBYNUY2Rw==",
+    "yoy_1y_pct": -6.99
+  },
+  "322 12258 224 ST MAPLE RIDGE": {
+    "assessed_value": 589000,
+    "oid": "RDAwMDA2RkVGNw==",
+    "yoy_1y_pct": -2.64
+  },
+  "3249 136 ST SURREY": {
+    "assessed_value": 1958000,
+    "oid": "QTAwMDA3NzBURw==",
+    "yoy_1y_pct": -12.12
+  },
+  "325 2178 PRAIRIE AVE PORT COQUITLAM": {
+    "assessed_value": 625000,
+    "oid": "SjAwMDAwRkEwUA==",
+    "yoy_1y_pct": null
+  },
+  "326 13768 108 AVE SURREY": {
+    "assessed_value": 310000,
+    "oid": "RDAwMDFEVzE5Mg==",
+    "yoy_1y_pct": -12.68
+  },
   "327 6505 3 AVE TSAWWASSEN": {},
+  "329 12248 224 ST MAPLE RIDGE": {
+    "assessed_value": 392000,
+    "oid": "RDAwMDA1M1pQQw==",
+    "yoy_1y_pct": -8.84
+  },
   "33 2236 FOLKESTONE WAY WEST VANCOUVER": {
     "assessed_value": 1239600,
     "oid": "QTAwMDAyOTY5Nw==",
@@ -1731,6 +3223,16 @@
     "oid": "QTAwMDAzVkVOQQ==",
     "yoy_1y_pct": -13.66
   },
+  "34 11870 232 ST MAPLE RIDGE": {
+    "assessed_value": 676000,
+    "oid": "QTAwMDBGNjZOTg==",
+    "yoy_1y_pct": -7.9
+  },
+  "3431 FLINT ST PORT COQUITLAM": {
+    "assessed_value": 1818000,
+    "oid": "QTAwMDAzVjVINw==",
+    "yoy_1y_pct": 37.89
+  },
   "35 1190 FALCON DR COQUITLAM": {
     "assessed_value": 714900,
     "oid": "QTAwMDAzWEhRSw==",
@@ -1757,6 +3259,16 @@
     "oid": "QTAwMDAyN05QQg==",
     "yoy_1y_pct": -3.96
   },
+  "36 10500 DELSOM CRES DELTA": {
+    "assessed_value": 1076000,
+    "oid": "RDAwMDBTOFQ3UQ==",
+    "yoy_1y_pct": -9.58
+  },
+  "36 16488 64 AVE SURREY": {
+    "assessed_value": 742000,
+    "oid": "RDAwMDEwUlZCMQ==",
+    "yoy_1y_pct": -8.17
+  },
   "3603 4890 LOUGHEED HWY BURNABY": {
     "assessed_value": 1001000,
     "oid": "SjAwMDAwOVhZMA==",
@@ -1771,6 +3283,11 @@
     "assessed_value": 733000,
     "oid": "RDAwMDFORDNIQg==",
     "yoy_1y_pct": -8.83
+  },
+  "3729 WELLINGTON ST PORT COQUITLAM": {
+    "assessed_value": 1145000,
+    "oid": "QTAwMDAzVkJLOA==",
+    "yoy_1y_pct": -8.08
   },
   "3796 PRICE ST BURNABY": {
     "assessed_value": 1917000,
@@ -1802,6 +3319,26 @@
     "oid": "QTAwMDAwMDNFTg==",
     "yoy_1y_pct": -11.5
   },
+  "39 19180 65 AVE SURREY": {
+    "assessed_value": 769000,
+    "oid": "RDAwMDBIMFNOQg==",
+    "yoy_1y_pct": -8.01
+  },
+  "39 20335 70A AVE LANGLEY": {
+    "assessed_value": 937000,
+    "oid": "SjAwMDAwRjlFMg==",
+    "yoy_1y_pct": null
+  },
+  "39 5858 142 ST SURREY": {
+    "assessed_value": 715000,
+    "oid": "RDAwMDBVTkUzNw==",
+    "yoy_1y_pct": -8.33
+  },
+  "39 6575 192 ST SURREY": {
+    "assessed_value": 764000,
+    "oid": "RDAwMDA1Q1hNNQ==",
+    "yoy_1y_pct": -7.73
+  },
   "3907 BAYRIDGE PL WEST VANCOUVER": {
     "assessed_value": 1888000,
     "oid": "QTAwMDAyOTJQSA==",
@@ -1819,10 +3356,20 @@
   },
   "4 2036 W 60TH AVE VANCOUVER": {},
   "4 4898 57 ST DELTA": {},
+  "4 7168 179 ST SURREY": {
+    "assessed_value": 761000,
+    "oid": "RDAwMDA1VTJUOA==",
+    "yoy_1y_pct": -7.65
+  },
   "400 EIGHTH ST NEW WESTMINSTER": {
     "assessed_value": 898000,
     "oid": "RDAwMDEzMEM2Ng==",
     "yoy_1y_pct": -9.57
+  },
+  "401 2362 WHYTE AVE PORT COQUITLAM": {
+    "assessed_value": 662000,
+    "oid": "RDAwMDBNWTlWTA==",
+    "yoy_1y_pct": -2.93
   },
   "401 2385 EMERY COURT NORTH VANCOUVER": {
     "assessed_value": 900000,
@@ -1833,6 +3380,11 @@
     "assessed_value": 2323000,
     "oid": "RDAwMDAzSDQ3MQ==",
     "yoy_1y_pct": -3.61
+  },
+  "401 8561 203A ST LANGLEY": {
+    "assessed_value": 527000,
+    "oid": "RDAwMDFVVVlaOQ==",
+    "yoy_1y_pct": -9.76
   },
   "401 889 PACIFIC ST VANCOUVER": {
     "assessed_value": 691000,
@@ -1853,6 +3405,16 @@
     "assessed_value": 420300,
     "oid": "RDAwMDFVWUtVUg==",
     "yoy_1y_pct": -8.43
+  },
+  "402 19677 MEADOW GARDENS WAY PITT MEADOWS": {
+    "assessed_value": 612000,
+    "oid": "RDAwMDA0RFBUQg==",
+    "yoy_1y_pct": -12.94
+  },
+  "402 2285 PITT RIVER RD PORT COQUITLAM": {
+    "assessed_value": 590000,
+    "oid": "QTAwMDAzVVo0Qg==",
+    "yoy_1y_pct": -8.67
   },
   "402 55 TENTH ST NEW WESTMINSTER": {
     "assessed_value": 351800,
@@ -1879,6 +3441,7 @@
     "oid": "SjAwMDAwMVZCRg==",
     "yoy_1y_pct": -13.87
   },
+  "404 16485 18 AVE SURREY": {},
   "404 4600 WESTWATER DR RICHMOND": {
     "assessed_value": 974000,
     "oid": "QTAwMDA1WEM4Mg==",
@@ -1914,6 +3477,11 @@
     "oid": "SjAwMDAwRTdTTA==",
     "yoy_1y_pct": null
   },
+  "406 1350 VIDAL ST WHITE ROCK": {
+    "assessed_value": 621500,
+    "oid": "QTAwMDA3NUhNOQ==",
+    "yoy_1y_pct": -14.25
+  },
   "406 1616 LLOYD AVE NORTH VANCOUVER": {
     "assessed_value": 660000,
     "oid": "SjAwMDAwRjk1Rw==",
@@ -1923,6 +3491,11 @@
     "assessed_value": 568000,
     "oid": "QTAwMDA1Vk5DRQ==",
     "yoy_1y_pct": -8.68
+  },
+  "409 2940 KING GEORGE BLVD SURREY": {
+    "assessed_value": 441000,
+    "oid": "RDAwMDBCRE01NQ==",
+    "yoy_1y_pct": -9.26
   },
   "409 W KEITH RD NORTH VANCOUVER": {
     "assessed_value": 1995000,
@@ -1938,6 +3511,11 @@
     "assessed_value": 516000,
     "oid": "SjAwMDAwRDVBNA==",
     "yoy_1y_pct": -11.95
+  },
+  "411 22265 DEWDNEY TRUNK RD MAPLE RIDGE": {
+    "assessed_value": 558000,
+    "oid": "SjAwMDAwMjhCQQ==",
+    "yoy_1y_pct": -10.72
   },
   "411 4909 ELLIOTT ST DELTA": {},
   "411 5733 ALBERTA ST VANCOUVER": {
@@ -1960,6 +3538,11 @@
     "oid": "SjAwMDAwRTk3Rw==",
     "yoy_1y_pct": null
   },
+  "415 7511 120 ST DELTA": {
+    "assessed_value": 398000,
+    "oid": "RDAwMDBHTkI3Qw==",
+    "yoy_1y_pct": -14.78
+  },
   "417 15168 33 AVE SURREY": {
     "assessed_value": 515000,
     "oid": "RDAwMDBZTUMwRQ==",
@@ -1969,6 +3552,11 @@
     "assessed_value": 686100,
     "oid": "QTAwMDAzWDZBTg==",
     "yoy_1y_pct": -6.33
+  },
+  "42 19060 FORD RD PITT MEADOWS": {
+    "assessed_value": 662700,
+    "oid": "QTAwMDBGN00wUw==",
+    "yoy_1y_pct": -5.13
   },
   "42 AXFORD BAY PORT MOODY": {
     "assessed_value": 2711000,
@@ -1984,6 +3572,11 @@
     "assessed_value": 1264800,
     "oid": "QTAwMDAzVUszSg==",
     "yoy_1y_pct": -8.21
+  },
+  "4205 10750 135A ST SURREY": {
+    "assessed_value": 537000,
+    "oid": "SjAwMDAwQ1ZBOA==",
+    "yoy_1y_pct": -13.11
   },
   "421 225 NEWPORT DR PORT MOODY": {
     "assessed_value": 511900,
@@ -2001,12 +3594,47 @@
     "oid": "QTAwMDAzVVBRNg==",
     "yoy_1y_pct": -11.5
   },
+  "425 19677 MEADOW GARDENS WAY PITT MEADOWS": {
+    "assessed_value": 586000,
+    "oid": "RDAwMDA0RFBTUQ==",
+    "yoy_1y_pct": -9.57
+  },
   "426 4909 ELLIOTT ST DELTA": {},
+  "429 13768 108 AVE SURREY": {
+    "assessed_value": 310000,
+    "oid": "RDAwMDFEVzFCSA==",
+    "yoy_1y_pct": -13.17
+  },
+  "429 19677 MEADOW GARDENS WAY PITT MEADOWS": {
+    "assessed_value": 665000,
+    "oid": "RDAwMDA0RFBTWQ==",
+    "yoy_1y_pct": -13.52
+  },
+  "43 10735 84 AVE DELTA": {
+    "assessed_value": 756000,
+    "oid": "RDAwMDBUWDE3VQ==",
+    "yoy_1y_pct": -4.3
+  },
+  "4301 2180 KELLY AVE PORT COQUITLAM": {
+    "assessed_value": 726000,
+    "oid": "RDAwMDFURjc5RQ==",
+    "yoy_1y_pct": -13.26
+  },
+  "4323 200 ST LANGLEY": {
+    "assessed_value": 971000,
+    "oid": "QTAwMDBGNFpTUw==",
+    "yoy_1y_pct": -13.02
+  },
   "4328 W POINT PL VANCOUVER": {},
   "438 W 14TH ST NORTH VANCOUVER": {
     "assessed_value": 1629700,
     "oid": "QTAwMDAyN1AyMA==",
     "yoy_1y_pct": -3.88
+  },
+  "4415 2180 KELLY AVE PORT COQUITLAM": {
+    "assessed_value": 545000,
+    "oid": "RDAwMDFURjdCNw==",
+    "yoy_1y_pct": -12.66
   },
   "4432 CROWN ST VANCOUVER": {
     "assessed_value": 5024000,
@@ -2033,6 +3661,21 @@
     "assessed_value": 514000,
     "oid": "RDAwMDBDVEJZVQ==",
     "yoy_1y_pct": -9.03
+  },
+  "46 11926 POPLAR DR PITT MEADOWS": {
+    "assessed_value": 428000,
+    "oid": "RDAwMDA0WFVIQg==",
+    "yoy_1y_pct": -3.82
+  },
+  "46 13260 236 ST MAPLE RIDGE": {
+    "assessed_value": 690000,
+    "oid": "RDAwMDFDREZITQ==",
+    "yoy_1y_pct": -7.63
+  },
+  "46 20335 70A AVE LANGLEY": {
+    "assessed_value": 904000,
+    "oid": "SjAwMDAwRjlIQw==",
+    "yoy_1y_pct": null
   },
   "4678 W 3RD AVE VANCOUVER": {
     "assessed_value": 5195000,
@@ -2065,6 +3708,11 @@
     "yoy_1y_pct": 41.84
   },
   "4788 48B ST LADNER": {},
+  "48 17917 68 AVE SURREY": {
+    "assessed_value": 1198000,
+    "oid": "QTAwMDA3OFBVTg==",
+    "yoy_1y_pct": -1.96
+  },
   "48 7428 SOUTHWYNDE AVE BURNABY": {
     "assessed_value": 754000,
     "oid": "RDAwMDAxNTJOVQ==",
@@ -2100,6 +3748,16 @@
     "oid": "QTAwMDA1VzA0Mg==",
     "yoy_1y_pct": -8.38
   },
+  "49 21535 88 AVE LANGLEY": {
+    "assessed_value": 712000,
+    "oid": "QTAwMDBGNVNVSA==",
+    "yoy_1y_pct": -8.25
+  },
+  "49 3931 198 ST LANGLEY": {
+    "assessed_value": 272000,
+    "oid": "QTAwMDBGNFpESA==",
+    "yoy_1y_pct": -3.2
+  },
   "49 4700 FRANCIS RD RICHMOND": {
     "assessed_value": 736100,
     "oid": "QTAwMDA1WFBLSw==",
@@ -2130,10 +3788,20 @@
     "oid": "QTAwMDA1WEpaTg==",
     "yoy_1y_pct": 8.03
   },
+  "5 16765 25 AVE SURREY": {
+    "assessed_value": 721000,
+    "oid": "SjAwMDAwRzROSw==",
+    "yoy_1y_pct": null
+  },
   "5 8300 RYAN RD RICHMOND": {
     "assessed_value": 1217000,
     "oid": "QTAwMDA1WDA4MQ==",
     "yoy_1y_pct": -9.52
+  },
+  "5 8335 115 ST DELTA": {
+    "assessed_value": 1020000,
+    "oid": "SjAwMDAwRVpVMA==",
+    "yoy_1y_pct": null
   },
   "5008 REDONDA DR NORTH VANCOUVER": {
     "assessed_value": 2769000,
@@ -2165,20 +3833,41 @@
     "oid": "QTAwMDA1VlpXWg==",
     "yoy_1y_pct": -7.98
   },
+  "502 22577 ROYAL CRES MAPLE RIDGE": {
+    "assessed_value": 488000,
+    "oid": "RDAwMDFQWjU2Qg==",
+    "yoy_1y_pct": -8.1
+  },
+  "503 22315 122 AVE MAPLE RIDGE": {
+    "assessed_value": 359000,
+    "oid": "RDAwMDFGQVlXMQ==",
+    "yoy_1y_pct": -14.32
+  },
   "5038 SHIRLEY AVE NORTH VANCOUVER": {
     "assessed_value": 3238000,
     "oid": "QTAwMDAyODYyQw==",
     "yoy_1y_pct": 72.23
+  },
+  "504 10899 UNIVERSITY DR SURREY": {
+    "assessed_value": 265000,
+    "oid": "QTAwMDA3NjRZVg==",
+    "yoy_1y_pct": -17.7
   },
   "504 13675 107A AVE SURREY": {
     "assessed_value": 353500,
     "oid": "SjAwMDAwREdVTA==",
     "yoy_1y_pct": -23.98
   },
+  "504 14824 N BLUFF RD WHITE ROCK": {},
   "504 968 LYTTON ST NORTH VANCOUVER": {
     "assessed_value": 1077000,
     "oid": "SjAwMDAwRlM3Nw==",
     "yoy_1y_pct": null
+  },
+  "507 14855 THRIFT AVE WHITE ROCK": {
+    "assessed_value": 913000,
+    "oid": "RDAwMDBVRzFKVQ==",
+    "yoy_1y_pct": -4.99
   },
   "507 415 E COLUMBIA ST NEW WESTMINSTER": {
     "assessed_value": 534000,
@@ -2190,6 +3879,11 @@
     "oid": "RDAwMDExMUVTNA==",
     "yoy_1y_pct": -4.28
   },
+  "508 1526 FINLAY ST WHITE ROCK": {
+    "assessed_value": 820000,
+    "oid": "SjAwMDAwMThIMA==",
+    "yoy_1y_pct": -10.09
+  },
   "508 6687 NELSON AVE WEST VANCOUVER": {
     "assessed_value": 1623000,
     "oid": "RDAwMDFWTlRVVQ==",
@@ -2199,6 +3893,11 @@
     "assessed_value": 319600,
     "oid": "QTAwMDAwNDc0Uw==",
     "yoy_1y_pct": -20.3
+  },
+  "51 23560 119 AVE MAPLE RIDGE": {
+    "assessed_value": 556000,
+    "oid": "QTAwMDBGNjZYMg==",
+    "yoy_1y_pct": -8.7
   },
   "511 733 W 3RD ST NORTH VANCOUVER": {
     "assessed_value": 588000,
@@ -2229,6 +3928,11 @@
     "assessed_value": 198352,
     "oid": "QTAwMDA1VjlVUA==",
     "yoy_1y_pct": -6.24
+  },
+  "514 6950 NICHOLSON RD DELTA": {
+    "assessed_value": 459000,
+    "oid": "RDAwMDFURjNNQg==",
+    "yoy_1y_pct": -3.57
   },
   "514 W 60 AVE VANCOUVER": {},
   "5148 BENTLEY LANE DELTA": {
@@ -2288,6 +3992,11 @@
     "oid": "RDAwMDFMNEtOUQ==",
     "yoy_1y_pct": -9.51
   },
+  "53 6712 BAKER RD DELTA": {
+    "assessed_value": 620300,
+    "oid": "QTAwMDA1VkJBOQ==",
+    "yoy_1y_pct": -11.76
+  },
   "5306 PLEASANT WAY DELTA": {
     "assessed_value": 1597000,
     "oid": "QTAwMDA1VlhKVw==",
@@ -2329,7 +4038,17 @@
     "oid": "QTAwMDA1VlNEMA==",
     "yoy_1y_pct": -4.33
   },
+  "54 13499 92 AVE SURREY": {
+    "assessed_value": 754000,
+    "oid": "QTAwMDA3ODZMVA==",
+    "yoy_1y_pct": -8.61
+  },
   "5412 CRES DR DELTA": {},
+  "5468 184 ST SURREY": {
+    "assessed_value": 2155000,
+    "oid": "RDAwMDEzQkhWVw==",
+    "yoy_1y_pct": -9.72
+  },
   "5477 18 AVE DELTA": {
     "assessed_value": 1237500,
     "oid": "QTAwMDA1VlJESA==",
@@ -2375,15 +4094,40 @@
     "oid": "QTAwMDAwMktRSg==",
     "yoy_1y_pct": -9.64
   },
+  "58 17555 57A AVE SURREY": {
+    "assessed_value": 656000,
+    "oid": "RDAwMDFENlVGWA==",
+    "yoy_1y_pct": -7.99
+  },
+  "58 20335 70A AVE LANGLEY": {
+    "assessed_value": 360200,
+    "oid": "SjAwMDAwRlJVWQ==",
+    "yoy_1y_pct": null
+  },
+  "58 7716 207 ST LANGLEY": {
+    "assessed_value": 361600,
+    "oid": "SjAwMDAwRzE2SA==",
+    "yoy_1y_pct": null
+  },
   "5828 LINSCOTT RD RICHMOND": {
     "assessed_value": 2629000,
     "oid": "QTAwMDA1WEo5Qg==",
     "yoy_1y_pct": -8.14
   },
+  "5833 180 ST SURREY": {
+    "assessed_value": 2212000,
+    "oid": "QTAwMDA3OEdZRg==",
+    "yoy_1y_pct": -7.6
+  },
   "5845 WHITCOMB PL DELTA": {
     "assessed_value": 2298000,
     "oid": "QTAwMDA1VlE0SA==",
     "yoy_1y_pct": -1.79
+  },
+  "5870 184A ST SURREY": {
+    "assessed_value": 1030100,
+    "oid": "QTAwMDA3OEsyQw==",
+    "yoy_1y_pct": -12.39
   },
   "59 5311 ADMIRAL WAY DELTA": {
     "assessed_value": 1245000,
@@ -2392,6 +4136,11 @@
   },
   "593 4688 N HAWK LANE TSAWWASSEN": {},
   "5945 12TH AVE DELTA": {},
+  "5958 163B ST SURREY": {
+    "assessed_value": 1299000,
+    "oid": "RDAwMDAyWjgxWQ==",
+    "yoy_1y_pct": -10.78
+  },
   "6 909 CLARKE RD PORT MOODY": {
     "assessed_value": 900000,
     "oid": "RDAwMDBYMjE2Sw==",
@@ -2439,6 +4188,26 @@
     "oid": "QTAwMDA1VlJRNA==",
     "yoy_1y_pct": -6.27
   },
+  "604 13615 FRASER HWY SURREY": {
+    "assessed_value": 536000,
+    "oid": "RDAwMDFUODlaUg==",
+    "yoy_1y_pct": -9.15
+  },
+  "605 13350 CENTRAL AVE SURREY": {
+    "assessed_value": 477000,
+    "oid": "SjAwMDAwNVA1OQ==",
+    "yoy_1y_pct": -10.51
+  },
+  "605 1473 JOHNSTON RD WHITE ROCK": {
+    "assessed_value": 349000,
+    "oid": "RDAwMDA5WFdZNQ==",
+    "yoy_1y_pct": -12.97
+  },
+  "6058 165A ST SURREY": {
+    "assessed_value": 1124000,
+    "oid": "RDAwMDAxUldOMw==",
+    "yoy_1y_pct": -11.57
+  },
   "606 6699 DUNBLANE AVE BURNABY": {
     "assessed_value": 556000,
     "oid": "RDAwMDFVVkQyTg==",
@@ -2455,10 +4224,20 @@
     "yoy_1y_pct": -4.26
   },
   "609 W 28TH AVE VANCOUVER": {},
+  "61 7716 207 ST LANGLEY": {
+    "assessed_value": 345500,
+    "oid": "SjAwMDAwRzE4OQ==",
+    "yoy_1y_pct": null
+  },
   "611 423 6TH ST WEST VANCOUVER": {
     "assessed_value": 1918000,
     "oid": "SjAwMDAwRFU3WA==",
     "yoy_1y_pct": 7.75
+  },
+  "6120 163 ST SURREY": {
+    "assessed_value": 1333000,
+    "oid": "RDAwMDA0UjZMQQ==",
+    "yoy_1y_pct": -10.6
   },
   "6122 152A ST SURREY": {
     "assessed_value": 2432000,
@@ -2469,6 +4248,16 @@
     "assessed_value": 625000,
     "oid": "SjAwMDAwRDlXVg==",
     "yoy_1y_pct": -12.22
+  },
+  "614 3528 146A ST SURREY": {
+    "assessed_value": 545000,
+    "oid": "SjAwMDAwQlVONQ==",
+    "yoy_1y_pct": -11.67
+  },
+  "6143 SUNDANCE DR SURREY": {
+    "assessed_value": 1013800,
+    "oid": "QTAwMDA3OEo1MA==",
+    "yoy_1y_pct": -12.44
   },
   "617 4909 ELLIOTT ST DELTA": {},
   "618 433 SW MARINE DR VANCOUVER": {
@@ -2481,13 +4270,33 @@
     "oid": "RDAwMDFQMUhNUg==",
     "yoy_1y_pct": -4.14
   },
+  "6246 175B ST SURREY": {
+    "assessed_value": 1254000,
+    "oid": "QTAwMDA3OEc2Mw==",
+    "yoy_1y_pct": -10.43
+  },
   "6247 CRES PL DELTA": {},
+  "6257 MORGAN PL SURREY": {
+    "assessed_value": 834600,
+    "oid": "QTAwMDA3OEpBUw==",
+    "yoy_1y_pct": -11.59
+  },
   "6288 CRES PL DELTA": {},
+  "63 2500 152 ST SURREY": {
+    "assessed_value": 763000,
+    "oid": "QTAwMDA3NlhSVw==",
+    "yoy_1y_pct": -10.76
+  },
   "6345 128TH ST SURREY": {},
   "6358 167B ST SURREY": {
     "assessed_value": 1343000,
     "oid": "QTAwMDA3NzlFOQ==",
     "yoy_1y_pct": -10.76
+  },
+  "637 171 ST SURREY": {
+    "assessed_value": 1979000,
+    "oid": "QTAwMDA3OEVBSg==",
+    "yoy_1y_pct": -13.99
   },
   "6388 DOUGLAS ST WEST VANCOUVER": {
     "assessed_value": 1702700,
@@ -2499,6 +4308,7 @@
     "oid": "SjAwMDAwMVY5QQ==",
     "yoy_1y_pct": -14.23
   },
+  "6437 264 ST LANGLEY": {},
   "6456 DUMFRIES ST VANCOUVER": {
     "assessed_value": 2105000,
     "oid": "QTAwMDAwMktUUQ==",
@@ -2525,10 +4335,20 @@
     "oid": "QTAwMDAyOFpSRw==",
     "yoy_1y_pct": -8.32
   },
+  "66 19480 66 AVE SURREY": {
+    "assessed_value": 698000,
+    "oid": "RDAwMDBCUDVLOQ==",
+    "yoy_1y_pct": -7.79
+  },
   "667 ENGLISH BLUFF RD DELTA": {
     "assessed_value": 4138000,
     "oid": "QTAwMDA1Vk1HVw==",
     "yoy_1y_pct": -1.69
+  },
+  "6671 CARNCROSS CRES DELTA": {
+    "assessed_value": 1249400,
+    "oid": "QTAwMDA1VkNaUg==",
+    "yoy_1y_pct": -9.25
   },
   "6728 134A ST SURREY": {
     "assessed_value": 1206900,
@@ -2550,6 +4370,16 @@
     "oid": "QTAwMDAzWDFCSg==",
     "yoy_1y_pct": -12.81
   },
+  "6798 NICHOLSON RD DELTA": {
+    "assessed_value": 1313000,
+    "oid": "QTAwMDA1VkJDOQ==",
+    "yoy_1y_pct": -3.1
+  },
+  "6799 192 ST SURREY": {
+    "assessed_value": 1266000,
+    "oid": "RDAwMDA1MFVOTA==",
+    "yoy_1y_pct": -8.99
+  },
   "68 BONNYMUIR DR WEST VANCOUVER": {
     "assessed_value": 1952000,
     "oid": "QTAwMDAyOUJRMw==",
@@ -2566,6 +4396,16 @@
     "oid": "QTAwMDAyOFpHQw==",
     "yoy_1y_pct": -1.77
   },
+  "7 12267 190 ST PITT MEADOWS": {
+    "assessed_value": 779000,
+    "oid": "QTAwMDBGN01ZMQ==",
+    "yoy_1y_pct": -8.35
+  },
+  "7 16765 25 AVE SURREY": {
+    "assessed_value": 724000,
+    "oid": "SjAwMDAwRzRMSg==",
+    "yoy_1y_pct": null
+  },
   "7 23000 DYKE RD RICHMOND": {
     "assessed_value": 365500,
     "oid": "SjAwMDAwMTJHUg==",
@@ -2581,6 +4421,11 @@
     "oid": "RDAwMDFTWUVaVg==",
     "yoy_1y_pct": -8.29
   },
+  "7 5700 200 ST LANGLEY": {
+    "assessed_value": 283500,
+    "oid": "QTAwMDBGNDMxNw==",
+    "yoy_1y_pct": -21.56
+  },
   "702 295 GUILDFORD WAY PORT MOODY": {
     "assessed_value": 663000,
     "oid": "RDAwMDAzR0U2Qg==",
@@ -2595,6 +4440,11 @@
     "assessed_value": 2738000,
     "oid": "SjAwMDAwRjRQMQ==",
     "yoy_1y_pct": null
+  },
+  "7032 195A ST SURREY": {
+    "assessed_value": 1383000,
+    "oid": "RDAwMDA0R1kwWQ==",
+    "yoy_1y_pct": -7.37
   },
   "704 2375 EMERY COURT NORTH VANCOUVER": {
     "assessed_value": 969000,
@@ -2616,7 +4466,22 @@
     "oid": "RDAwMDBBSjZEQQ==",
     "yoy_1y_pct": -5.75
   },
+  "707 13685 102 AVE SURREY": {
+    "assessed_value": 316100,
+    "oid": "SjAwMDAwMUxDQw==",
+    "yoy_1y_pct": -19.67
+  },
   "707 230 KEARY ST NEW WESTMINSTER": {},
+  "7071 195A ST SURREY": {
+    "assessed_value": 1228000,
+    "oid": "RDAwMDA0V0E2VQ==",
+    "yoy_1y_pct": -9.04
+  },
+  "7088 179A ST SURREY": {
+    "assessed_value": 1321000,
+    "oid": "RDAwMDAzMjczRw==",
+    "yoy_1y_pct": -10.68
+  },
   "710 8988 PATTERSON RD RICHMOND": {
     "assessed_value": 430000,
     "oid": "RDAwMDE0SEFZUQ==",
@@ -2626,6 +4491,26 @@
     "assessed_value": 1385000,
     "oid": "RDAwMDBCNlRNVw==",
     "yoy_1y_pct": -10.41
+  },
+  "72 2345 CRANLEY DR SURREY": {
+    "assessed_value": 667000,
+    "oid": "QTAwMDA3NkxERw==",
+    "yoy_1y_pct": -4.21
+  },
+  "7276 116 ST DELTA": {
+    "assessed_value": 1097300,
+    "oid": "QTAwMDA1VkVUVQ==",
+    "yoy_1y_pct": -9.88
+  },
+  "74 11305 240 ST MAPLE RIDGE": {
+    "assessed_value": 724000,
+    "oid": "RDAwMDBZMDZaMQ==",
+    "yoy_1y_pct": -7.3
+  },
+  "74 11835 PINYON DR PITT MEADOWS": {
+    "assessed_value": 280000,
+    "oid": "QTAwMDBGN1A5RA==",
+    "yoy_1y_pct": -5.08
   },
   "74 E 37TH AVE VANCOUVER": {
     "assessed_value": 1677700,
@@ -2642,10 +4527,25 @@
     "oid": "QTAwMDA1V1JRUQ==",
     "yoy_1y_pct": -6.5
   },
+  "7545 FILEY DR DELTA": {
+    "assessed_value": 1170000,
+    "oid": "QTAwMDA1VkRMNQ==",
+    "yoy_1y_pct": -10.22
+  },
+  "7567 114 ST DELTA": {
+    "assessed_value": 1108400,
+    "oid": "QTAwMDA1VkY2OQ==",
+    "yoy_1y_pct": -9.88
+  },
   "7619 149 ST SURREY": {
     "assessed_value": 1481000,
     "oid": "QTAwMDA3N1JEQw==",
     "yoy_1y_pct": -11.95
+  },
+  "7719 117 ST DELTA": {
+    "assessed_value": 1419000,
+    "oid": "SjAwMDAwRkVaNw==",
+    "yoy_1y_pct": null
   },
   "776 E 63RD AVE VANCOUVER": {
     "assessed_value": 1226100,
@@ -2657,6 +4557,17 @@
     "oid": "QTAwMDAyOUJGUA==",
     "yoy_1y_pct": -4.83
   },
+  "7832 109A AVE DELTA": {},
+  "7853 110A ST DELTA": {
+    "assessed_value": 1163500,
+    "oid": "QTAwMDA1VkRINw==",
+    "yoy_1y_pct": -6.69
+  },
+  "7863 119A ST DELTA": {
+    "assessed_value": 1137400,
+    "oid": "QTAwMDA1VkUxTA==",
+    "yoy_1y_pct": -10.18
+  },
   "7880 BELAIR DR RICHMOND": {
     "assessed_value": 2841000,
     "oid": "QTAwMDA1V1hUVQ==",
@@ -2667,10 +4578,45 @@
     "oid": "RDAwMDFWUTE1Wg==",
     "yoy_1y_pct": -14.99
   },
+  "7890 147A ST SURREY": {
+    "assessed_value": 1435000,
+    "oid": "QTAwMDA3N1I0Tg==",
+    "yoy_1y_pct": -12.07
+  },
+  "7920 141B ST SURREY": {
+    "assessed_value": 1104600,
+    "oid": "QTAwMDA3N1BMTQ==",
+    "yoy_1y_pct": -15.35
+  },
   "7974 12TH AVE BURNABY": {
     "assessed_value": 1711000,
     "oid": "QTAwMDAzV0w5TA==",
     "yoy_1y_pct": -10.04
+  },
+  "8 15715 34 AVE SURREY": {
+    "assessed_value": 1503000,
+    "oid": "QTAwMDA3NlozSg==",
+    "yoy_1y_pct": -16.92
+  },
+  "8 19160 119 AVE PITT MEADOWS": {
+    "assessed_value": 642400,
+    "oid": "QTAwMDBGN0xIRQ==",
+    "yoy_1y_pct": -7.97
+  },
+  "8 7056 192 ST SURREY": {
+    "assessed_value": 818000,
+    "oid": "RDAwMDFEQVBGOA==",
+    "yoy_1y_pct": -7.78
+  },
+  "8 8335 115 ST DELTA": {
+    "assessed_value": 1001000,
+    "oid": "SjAwMDAwRVpYQQ==",
+    "yoy_1y_pct": null
+  },
+  "801 13725 GEORGE JUNCTION SURREY": {
+    "assessed_value": 377500,
+    "oid": "SjAwMDAwQ1ZYUg==",
+    "yoy_1y_pct": -14.59
   },
   "802 2008 FULLERTON AVE NORTH VANCOUVER": {
     "assessed_value": 367600,
@@ -2718,11 +4664,26 @@
     "oid": "QTAwMDA1V1NEVw==",
     "yoy_1y_pct": -7.28
   },
+  "8182 140B ST SURREY": {
+    "assessed_value": 1452000,
+    "oid": "QTAwMDA3N1lVNQ==",
+    "yoy_1y_pct": -7.52
+  },
+  "83 20852 77A AVE LANGLEY": {
+    "assessed_value": 730000,
+    "oid": "RDAwMDBXVlpCNQ==",
+    "yoy_1y_pct": -7.83
+  },
   "83 7895 162 AVE SURREY": {},
   "83 WOODLAND DR DELTA": {
     "assessed_value": 1702000,
     "oid": "QTAwMDA1VktVTQ==",
     "yoy_1y_pct": -5.02
+  },
+  "832 165 ST SURREY": {
+    "assessed_value": 1322500,
+    "oid": "QTAwMDA3Nko0Qg==",
+    "yoy_1y_pct": -4.28
   },
   "834 HENDECOURT RD NORTH VANCOUVER": {
     "assessed_value": 1334500,
@@ -2739,15 +4700,30 @@
     "oid": "SjAwMDAwRDlRQw==",
     "yoy_1y_pct": -6.91
   },
+  "85 17716 60 AVE SURREY": {
+    "assessed_value": 402200,
+    "oid": "QTAwMDA3OEhKMQ==",
+    "yoy_1y_pct": -14.22
+  },
   "85 5550 ADMIRAL WAY DELTA": {
     "assessed_value": 898000,
     "oid": "RDAwMDEzRVhXOA==",
     "yoy_1y_pct": -9.11
   },
+  "852 STEVENS ST WHITE ROCK": {
+    "assessed_value": 1114400,
+    "oid": "QTAwMDA3NUxZMw==",
+    "yoy_1y_pct": -4.52
+  },
   "86 158 171 ST SURREY": {
     "assessed_value": 828000,
     "oid": "RDAwMDFEVlBYQw==",
     "yoy_1y_pct": -3.83
+  },
+  "8617 TERRACE DR DELTA": {
+    "assessed_value": 1756000,
+    "oid": "QTAwMDA1VlQ2RQ==",
+    "yoy_1y_pct": -7.48
   },
   "8656 GILLEY AVE BURNABY": {
     "assessed_value": 2539000,
@@ -2774,22 +4750,43 @@
     "oid": "QTAwMDAyOUJOOQ==",
     "yoy_1y_pct": -3.12
   },
+  "871 KENT ST WHITE ROCK": {
+    "assessed_value": 1088800,
+    "oid": "QTAwMDA3NU00VQ==",
+    "yoy_1y_pct": -8.82
+  },
   "88 55 HAWTHORN DR PORT MOODY": {
     "assessed_value": 958000,
     "oid": "RDAwMDA0RDlESw==",
     "yoy_1y_pct": -11.87
+  },
+  "887 RIVERSIDE DR PORT COQUITLAM": {
+    "assessed_value": 1316000,
+    "oid": "QTAwMDAzVkE4NA==",
+    "yoy_1y_pct": -10.78
   },
   "888 PYRFORD RD WEST VANCOUVER": {
     "assessed_value": 3178000,
     "oid": "QTAwMDAyOUIzRQ==",
     "yoy_1y_pct": -7.16
   },
+  "89 19250 65 AVE SURREY": {
+    "assessed_value": 666000,
+    "oid": "RDAwMDAxWVhIMQ==",
+    "yoy_1y_pct": -8.01
+  },
   "9 430 DUNCAN ST NEW WESTMINSTER": {
     "assessed_value": 895300,
     "oid": "RDAwMDFVTkhQRA==",
     "yoy_1y_pct": -3.42
   },
+  "9 5988 OLD MCLELLAN RD SURREY": {
+    "assessed_value": 714000,
+    "oid": "RDAwMDAyU1RYQw==",
+    "yoy_1y_pct": -7.75
+  },
   "9 6320 DAIRY AVE TSAWWASSEN": {},
+  "9 8039 197 ST LANGLEY": {},
   "9 SYMMES BAY PORT MOODY": {
     "assessed_value": 1515000,
     "oid": "QTAwMDAzVkU0WQ==",
@@ -2820,15 +4817,30 @@
     "oid": "RDAwMDE1NjdNNQ==",
     "yoy_1y_pct": -7.21
   },
+  "9015 155A ST SURREY": {
+    "assessed_value": 1017100,
+    "oid": "QTAwMDA3OEI2Vw==",
+    "yoy_1y_pct": -10.58
+  },
   "902 1045 QUAYSIDE DR NEW WESTMINSTER": {
     "assessed_value": 530000,
     "oid": "QTAwMDAzVUY2Mw==",
     "yoy_1y_pct": -10.47
   },
+  "902 1501 VIDAL ST WHITE ROCK": {
+    "assessed_value": 1412000,
+    "oid": "RDAwMDE0QkdNTQ==",
+    "yoy_1y_pct": -4.27
+  },
   "902 2483 SPRUCE ST VANCOUVER": {
     "assessed_value": 1083000,
     "oid": "RDAwMDAyWFAxWQ==",
     "yoy_1y_pct": -3.3
+  },
+  "9055 112A ST DELTA": {
+    "assessed_value": 1061900,
+    "oid": "QTAwMDA1VlNQQQ==",
+    "yoy_1y_pct": -8.34
   },
   "907 2733 CHANDLERY PL VANCOUVER": {
     "assessed_value": 547000,
@@ -2856,6 +4868,21 @@
     "yoy_1y_pct": -4.3
   },
   "911 220 GUILDFORD DR PORT MOODY": {},
+  "918 164 ST SURREY": {
+    "assessed_value": 1424000,
+    "oid": "QTAwMDA3NkowUA==",
+    "yoy_1y_pct": -4.11
+  },
+  "919 KENT ST WHITE ROCK": {
+    "assessed_value": 1178800,
+    "oid": "RDAwMDBLR05UVg==",
+    "yoy_1y_pct": 1.33
+  },
+  "92 6450 187 ST SURREY": {
+    "assessed_value": 792000,
+    "oid": "RDAwMDBHTlBNTA==",
+    "yoy_1y_pct": -8.01
+  },
   "922 180 E 2ND AVE VANCOUVER": {
     "assessed_value": 620000,
     "oid": "RDAwMDFVSDgxVQ==",
@@ -2871,6 +4898,11 @@
     "oid": "QTAwMDA3ODZDNg==",
     "yoy_1y_pct": -12.79
   },
+  "9320 EBOR RD DELTA": {
+    "assessed_value": 1604000,
+    "oid": "SjAwMDAwQUQwNw==",
+    "yoy_1y_pct": 56.11
+  },
   "934 STEWART AVE COQUITLAM": {
     "assessed_value": 2290000,
     "oid": "QTAwMDAzWDhGVQ==",
@@ -2885,6 +4917,11 @@
     "assessed_value": 3040000,
     "oid": "QTAwMDA1V1c4VQ==",
     "yoy_1y_pct": -10.19
+  },
+  "9405 126 ST SURREY": {
+    "assessed_value": 1628000,
+    "oid": "RDAwMDBIRzVSOA==",
+    "yoy_1y_pct": -10.65
   },
   "942 ROCHESTER AVE COQUITLAM": {
     "assessed_value": 1631700,
@@ -2911,10 +4948,41 @@
     "oid": "QTAwMDAzWDhSOA==",
     "yoy_1y_pct": -7.35
   },
+  "9720 TOWNLINE DIVERSION SURREY": {},
   "9760 GILHURST CRES RICHMOND": {
     "assessed_value": 2302000,
     "oid": "QTAwMDA1V1hLOA==",
     "yoy_1y_pct": -11.9
+  },
+  "A13 3075 SKEENA ST PORT COQUITLAM": {
+    "assessed_value": 915000,
+    "oid": "QTAwMDAzVkE5Vw==",
+    "yoy_1y_pct": -5.38
+  },
+  "A210 20049 82 AVE LANGLEY": {
+    "assessed_value": 609000,
+    "oid": "SjAwMDAwRUYxSA==",
+    "yoy_1y_pct": null
+  },
+  "A215 2099 LOUGHEED HWY PORT COQUITLAM": {
+    "assessed_value": 397000,
+    "oid": "QTAwMDAzVjRYOQ==",
+    "yoy_1y_pct": -6.81
+  },
+  "A310 20087 68 AVE LANGLEY": {
+    "assessed_value": 424000,
+    "oid": "RDAwMDFFRldFNw==",
+    "yoy_1y_pct": -6.61
+  },
+  "C101 16716 20A AVE SURREY": {
+    "assessed_value": 867000,
+    "oid": "SjAwMDAwRzVFNg==",
+    "yoy_1y_pct": null
+  },
+  "C101 16717 20 AVE SURREY": {
+    "assessed_value": 865000,
+    "oid": "SjAwMDAwRzVGUg==",
+    "yoy_1y_pct": null
   },
   "F 4845 LINDEN DR DELTA": {
     "assessed_value": 777600,
@@ -2939,5 +5007,15 @@
     "oid": "RDAwMDBTM1pGVA==",
     "yoy_1y_pct": -2.11
   },
-  "PROP 2 3731 MOSCROP ST BURNABY": {}
+  "PROP 2 3731 MOSCROP ST BURNABY": {},
+  "TH4 13778 100 AVE SURREY": {
+    "assessed_value": 824000,
+    "oid": "SjAwMDAwRDBHOQ==",
+    "yoy_1y_pct": -12.34
+  },
+  "TH5 13778 100 AVE SURREY": {
+    "assessed_value": 716000,
+    "oid": "SjAwMDAwRDA1Vg==",
+    "yoy_1y_pct": -12.04
+  }
 }
