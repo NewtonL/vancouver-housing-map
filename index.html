@@ -168,6 +168,26 @@
         .legend-title { font-weight: 700; margin-bottom: 6px; }
         .legend-row { display: flex; align-items: center; gap: 7px; margin-bottom: 3px; }
         .swatch { width: 12px; height: 12px; border-radius: 3px; }
+        .swatch.diamond {
+            width: 10px;
+            height: 10px;
+            border-radius: 2px;
+            transform: rotate(45deg);
+            background: #10b981;
+            border: 1.5px solid #fef08a;
+            margin: 0 1px;
+        }
+        .listing-pin {
+            width: 13px;
+            height: 13px;
+            background: #10b981;
+            border: 2px solid #fef08a;
+            border-radius: 2px;
+            transform: rotate(45deg);
+            box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.85), 0 2px 8px rgba(16, 185, 129, 0.65);
+            transition: transform 0.12s ease;
+        }
+        .listing-pin:hover { transform: rotate(45deg) scale(1.25); }
         .area-label {
             background: rgba(15, 23, 42, 0.82);
             border: 1px solid rgba(255, 255, 255, 0.2);
@@ -283,6 +303,8 @@
             <div class="legend-row"><span class="swatch" style="background:#84cc16"></span> 0% to +10%</div>
             <div class="legend-row"><span class="swatch" style="background:#16a34a"></span> &gt; +10%</div>
             <div class="legend-row"><span class="swatch" style="background:#475569"></span> No sample</div>
+            <div style="border-top:1px solid rgba(255,255,255,0.14);margin:6px 0 5px;"></div>
+            <div class="legend-row"><span class="swatch diamond"></span> Below-assessed listing</div>
         </div>
     </div>
 </div>
@@ -685,6 +707,14 @@ function loadCSVText(text) {
     if (coords.length) map.fitBounds(L.latLngBounds(coords).pad(0.12));
 }
 
+function normalizeListingType(typeStr) {
+    const t = (typeStr || '').toLowerCase();
+    if (t.includes('condo') || t.includes('apartment')) return 'condo';
+    if (t.includes('townhouse') || t.includes('duplex') || t.includes('row')) return 'townhouse';
+    if (t.includes('house')) return 'house';
+    return 'other';
+}
+
 function renderListings() {
     listingLayer.clearLayers();
     const statusEl = document.getElementById('listings-status');
@@ -692,29 +722,32 @@ function renderListings() {
     const allListings = (data && Array.isArray(data.listings))
         ? data.listings.filter((l) => l.below_assessment)
         : [];
+    const filteredListings = activeType === 'all'
+        ? allListings
+        : allListings.filter((l) => normalizeListingType(l.property_type) === activeType);
     const scannedTxt = data && data.total_scanned ? ` (from ${data.total_scanned} scanned)` : '';
     const updatedTxt = data && data.updated_at ? `Updated ${data.updated_at.slice(0, 10)}` : 'No listings snapshot yet';
 
     if (listingsMode === 'off') {
-        statusEl.textContent = allListings.length
-            ? `${allListings.length} below assessment${scannedTxt} • ${updatedTxt}`
-            : updatedTxt;
+        statusEl.textContent = filteredListings.length
+            ? `${filteredListings.length} below assessment${activeType !== 'all' ? ' (' + activeType + ')' : ''}${scannedTxt} • ${updatedTxt}`
+            : (allListings.length ? `0 ${activeType} below assessment • ${updatedTxt}` : updatedTxt);
         return;
     }
 
-    const shown = allListings;
-    statusEl.textContent = `Showing ${shown.length} below assessment${scannedTxt} • ${updatedTxt}`;
+    const shown = filteredListings;
+    statusEl.textContent = `Showing ${shown.length} below assessment${activeType !== 'all' ? ' (' + activeType + ')' : ''}${scannedTxt} • ${updatedTxt}`;
 
     for (const l of shown) {
         if (l.lat === null || l.lat === undefined || l.lon === null || l.lon === undefined) continue;
         const isBelow = Boolean(l.below_assessment);
-        const color = isBelow ? '#10b981' : (l.assessed_value ? '#38bdf8' : '#94a3b8');
-        const marker = L.circleMarker([l.lat, l.lon], {
-            radius: isBelow ? 8 : 6,
-            fillColor: color,
-            color: isBelow ? '#fef08a' : '#0f172a',
-            weight: isBelow ? 2.2 : 1.5,
-            fillOpacity: 0.95
+        const marker = L.marker([l.lat, l.lon], {
+            icon: L.divIcon({
+                className: '',
+                html: '<div class="listing-pin"></div>',
+                iconSize: [13, 13],
+                iconAnchor: [6.5, 6.5]
+            })
         }).addTo(listingLayer);
 
         const diffTxt = l.diff_pct !== null && l.diff_pct !== undefined
@@ -768,6 +801,7 @@ document.querySelectorAll('#type-seg button').forEach((btn) => {
         btn.classList.add('active');
         activeType = btn.dataset.type;
         render();
+        renderListings();
     });
 });
 
