@@ -1,0 +1,39 @@
+name: Update Live Listings (Zealty + BC Assessment)
+
+on:
+  schedule:
+    - cron: '0 14 * * *'   # Daily at 14:00 UTC (~6-7 AM PT)
+  workflow_dispatch:       # Manual run button in GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-listings:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch live Zealty listings & match BC Assessment
+        run: python scripts/fetch_listings.py --limit-per-region 12 --delay 0.7
+
+      - name: Commit & push updated listings if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/listings.csv data/listings-data.js data/assessment_cache.json
+          if git diff --cached --quiet; then
+            echo "No listing changes to commit."
+          else
+            git commit -m "chore: refresh live listings ($(date -u +%Y-%m-%d))"
+            git push
+          fi
