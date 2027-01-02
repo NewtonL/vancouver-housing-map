@@ -1,13 +1,29 @@
 {
+  "1 1176 W 15TH AVE VANCOUVER": {
+    "assessed_value": 1362000,
+    "oid": "QTAwMDAwMTRFMQ==",
+    "yoy_1y_pct": -12.02
+  },
+  "1 1448 E 30TH AVE VANCOUVER": {
+    "assessed_value": 1502000,
+    "oid": "SjAwMDAwRjlFSA==",
+    "yoy_1y_pct": null
+  },
   "1 1848 E 49TH AVE VANCOUVER": {},
   "1 19148 124 AVE PITT MEADOWS": {
     "assessed_value": 746000,
     "oid": "QTAwMDBGN05GVg==",
     "yoy_1y_pct": -2.36
   },
+  "1 2017 E 23RD AVE VANCOUVER": {
+    "assessed_value": 1414000,
+    "oid": "SjAwMDAwRlhLMw==",
+    "yoy_1y_pct": null
+  },
   "1 2036 W 60TH AVE VANCOUVER": {},
   "1 2038 W 60TH AVE VANCOUVER": {},
   "1 20575 BATTLE AVE MAPLE RIDGE": {},
+  "1 2172 E 35TH AVE VANCOUVER": {},
   "1 2243 BELLEVUE AVE WEST VANCOUVER": {
     "assessed_value": 1600000,
     "oid": "QTAwMDAyOTQyRQ==",
@@ -19,13 +35,67 @@
     "oid": "SjAwMDAwRzVEUw==",
     "yoy_1y_pct": null
   },
+  "1 2733 MACKENZIE ST VANCOUVER": {
+    "assessed_value": 1346000,
+    "oid": "SjAwMDAwRzVFMw==",
+    "yoy_1y_pct": null
+  },
+  "1 2755 W 11TH AVE VANCOUVER": {
+    "assessed_value": 1701000,
+    "oid": "SjAwMDAwRjZDMw==",
+    "yoy_1y_pct": null
+  },
+  "1 2808 TURNER ST VANCOUVER": {},
+  "1 2926 W 12TH AVE VANCOUVER": {
+    "assessed_value": 2499000,
+    "oid": "SjAwMDAwRjVaRw==",
+    "yoy_1y_pct": null
+  },
+  "1 2995 E ADANAC ST VANCOUVER": {},
+  "1 319 E 55TH AVE VANCOUVER": {
+    "assessed_value": 1286000,
+    "oid": "SjAwMDAwRlUzWA==",
+    "yoy_1y_pct": null
+  },
+  "1 3391 PRICE ST VANCOUVER": {},
+  "1 3536 W 14TH AVE VANCOUVER": {
+    "assessed_value": 2256000,
+    "oid": "SjAwMDAwQVFDOA==",
+    "yoy_1y_pct": -11.22
+  },
+  "1 3547 E GEORGIA ST VANCOUVER": {
+    "assessed_value": 1323000,
+    "oid": "SjAwMDAwRVg0Mw==",
+    "yoy_1y_pct": null
+  },
+  "1 3637 E 46TH AVE VANCOUVER": {
+    "assessed_value": 1350000,
+    "oid": "SjAwMDAwRzFXTA==",
+    "yoy_1y_pct": null
+  },
+  "1 420 E 46TH AVE VANCOUVER": {},
   "1 4829 48 AVE LADNER": {},
   "1 4874 LANARK ST VANCOUVER": {},
+  "1 5378 CULLODEN ST VANCOUVER": {},
+  "1 5571 FLEMING ST VANCOUVER": {},
+  "1 5573 FLEMING ST VANCOUVER": {},
+  "1 60 E 17TH AVE VANCOUVER": {},
+  "1 6139 ASHWORTH AVE BURNABY": {
+    "assessed_value": 2013000,
+    "oid": "SjAwMDAwRFVIVA==",
+    "yoy_1y_pct": 10.85
+  },
   "1 620 W 15TH ST NORTH VANCOUVER": {
     "assessed_value": 1717000,
     "oid": "QTAwMDAyN1hXUg==",
     "yoy_1y_pct": -3.32
   },
+  "1 676 E 22ND AVE VANCOUVER": {
+    "assessed_value": 1554000,
+    "oid": "SjAwMDAwRjU5QQ==",
+    "yoy_1y_pct": null
+  },
+  "1 6887 NAPIER ST BURNABY": {},
   "1 7716 207 ST LANGLEY": {
     "assessed_value": 724000,
     "oid": "SjAwMDAwRzFEMA==",
@@ -44,10 +114,20 @@
     "oid": "RDAwMDFMNkNUQw==",
     "yoy_1y_pct": -4.74
   },
+  "100 1561 W 57TH AVE VANCOUVER": {
+    "assessed_value": 982000,
+    "oid": "RDAwMDFFMllEVg==",
+    "yoy_1y_pct": -4.75
+  },
   "1001 13768 100 AVE SURREY": {
     "assessed_value": 400000,
     "oid": "SjAwMDAwRDBGRA==",
     "yoy_1y_pct": -13.79
+  },
+  "1001 3438 VANNESS AVE VANCOUVER": {
+    "assessed_value": 402000,
+    "oid": "QTAwMDAwMzVEMw==",
+    "yoy_1y_pct": -10.07
   },
   "1001 588 BROUGHTON ST VANCOUVER": {
     "assessed_value": 967000,
@@ -59,15 +139,30 @@
     "oid": "RDAwMDFRTEZTUg==",
     "yoy_1y_pct": -8.18
   },
+  "1002 5410 SHORTCUT RD VANCOUVER": {
+    "assessed_value": 1180000,
+    "oid": "RDAwMDFVTFFOOQ==",
+    "yoy_1y_pct": -11.81
+  },
   "1003 1238 BURRARD ST VANCOUVER": {
     "assessed_value": 540000,
     "oid": "QTAwMDAwNDAwSg==",
     "yoy_1y_pct": -5.26
   },
+  "1003 1650 W 7TH AVE VANCOUVER": {
+    "assessed_value": 685000,
+    "oid": "RDAwMDAxWTBNUg==",
+    "yoy_1y_pct": -3.25
+  },
   "10036 130 ST SURREY": {
     "assessed_value": 1469000,
     "oid": "QTAwMDA3NkE0Sg==",
     "yoy_1y_pct": -11.51
+  },
+  "1004 3888 EVERGREEN PL BURNABY": {
+    "assessed_value": 816000,
+    "oid": "SjAwMDAwNkJMSA==",
+    "yoy_1y_pct": -11.78
   },
   "1005 210 SALTER ST NEW WESTMINSTER": {
     "assessed_value": 871000,
@@ -78,6 +173,11 @@
     "assessed_value": 2722000,
     "oid": "QTAwMDA1WDFZQQ==",
     "yoy_1y_pct": -11.1
+  },
+  "1006 125 MILROSS AVE VANCOUVER": {
+    "assessed_value": 1119000,
+    "oid": "RDAwMDA0VFFaQw==",
+    "yoy_1y_pct": -4.68
   },
   "1006 3281 E KENT AVE N VANCOUVER": {},
   "1008 8180 GRANVILLE AVE RICHMOND": {
@@ -111,7 +211,37 @@
     "oid": "SjAwMDAwRjNMMQ==",
     "yoy_1y_pct": null
   },
+  "101 189 ONTARIO PL VANCOUVER": {
+    "assessed_value": 496000,
+    "oid": "QTAwMDAwMjY0Vg==",
+    "yoy_1y_pct": -13.59
+  },
+  "101 2121 W 6TH AVE VANCOUVER": {
+    "assessed_value": 725000,
+    "oid": "QTAwMDAwMEFGMw==",
+    "yoy_1y_pct": -4.3
+  },
+  "101 2412 ALDER ST VANCOUVER": {
+    "assessed_value": 800000,
+    "oid": "QTAwMDAwMTA1TA==",
+    "yoy_1y_pct": -8.15
+  },
+  "101 5699 BAILLIE ST VANCOUVER": {
+    "assessed_value": 1320000,
+    "oid": "RDAwMDEyWjhaMg==",
+    "yoy_1y_pct": -7.43
+  },
+  "101 7131 STRIDE AVE BURNABY": {
+    "assessed_value": 533000,
+    "oid": "RDAwMDBOUFZKUA==",
+    "yoy_1y_pct": -10.12
+  },
   "101 8040 RYAN RD RICHMOND": {},
+  "101 9262 UNIVERSITY CRES BURNABY": {
+    "assessed_value": 405000,
+    "oid": "RDAwMDAyQlJFMQ==",
+    "yoy_1y_pct": -10.2
+  },
   "101 9820 130 ST SURREY": {},
   "101 FOREST PARK WAY PORT MOODY": {
     "assessed_value": 1296000,
@@ -155,6 +285,16 @@
     "oid": "QTAwMDAzWFZXMQ==",
     "yoy_1y_pct": -12.91
   },
+  "102 4315 FRASER ST VANCOUVER": {
+    "assessed_value": 453200,
+    "oid": "QTAwMDAwMjZXWg==",
+    "yoy_1y_pct": -7.89
+  },
+  "102 523 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 796000,
+    "oid": "RDAwMDFFVlI3Nw==",
+    "yoy_1y_pct": -0.38
+  },
   "102 5642 144 ST SURREY": {
     "assessed_value": 953000,
     "oid": "SjAwMDAwRjdGVg==",
@@ -186,11 +326,22 @@
     "oid": "QTAwMDA1VlE4NA==",
     "yoy_1y_pct": -7.86
   },
+  "103 1406 E 18TH AVE VANCOUVER": {
+    "assessed_value": 1184000,
+    "oid": "SjAwMDAwRjM2WA==",
+    "yoy_1y_pct": null
+  },
   "103 1539 MAPLE ST WHITE ROCK": {},
   "103 1950 W 8TH AVE VANCOUVER": {
     "assessed_value": 442400,
     "oid": "QTAwMDAwMEJOMg==",
     "yoy_1y_pct": -13.22
+  },
+  "103 5255 KERSLAND DR VANCOUVER": {},
+  "103 6878 SOUTHPOINT DR BURNABY": {
+    "assessed_value": 822000,
+    "oid": "RDAwMDAyTkhNOA==",
+    "yoy_1y_pct": -10.16
   },
   "10300 SPRINGMONT DR RICHMOND": {
     "assessed_value": 2439000,
@@ -202,6 +353,11 @@
     "oid": "QTAwMDAyOUJLMg==",
     "yoy_1y_pct": -4.6
   },
+  "1038 E 51ST AVE VANCOUVER": {
+    "assessed_value": 1825000,
+    "oid": "QTAwMDAwMkQzUw==",
+    "yoy_1y_pct": -7.5
+  },
   "104 10151 240 ST MAPLE RIDGE": {
     "assessed_value": 576000,
     "oid": "RDAwMDBaMENZRw==",
@@ -212,7 +368,13 @@
     "oid": "QTAwMDAyOTZaRA==",
     "yoy_1y_pct": -15.24
   },
+  "104 2130 W 12TH AVE VANCOUVER": {
+    "assessed_value": 707000,
+    "oid": "QTAwMDAwMERWTQ==",
+    "yoy_1y_pct": -8.54
+  },
   "104 3546 3546 MONSON CRES COQUITLAM": {},
+  "104 6026 TISDALL ST VANCOUVER": {},
   "104 7475 138 ST SURREY": {
     "assessed_value": 422600,
     "oid": "QTAwMDA3N05TQQ==",
@@ -248,10 +410,30 @@
     "oid": "SjAwMDAwRkExUw==",
     "yoy_1y_pct": null
   },
+  "105 2195 W 5TH AVE VANCOUVER": {
+    "assessed_value": 624200,
+    "oid": "QTAwMDAwMDlUUg==",
+    "yoy_1y_pct": -6.49
+  },
   "105 5556 14 AVE DELTA": {
     "assessed_value": 690000,
     "oid": "QTAwMDA1Vk40Vg==",
     "yoy_1y_pct": -4.43
+  },
+  "105 7638 CAMBIE ST VANCOUVER": {
+    "assessed_value": 774000,
+    "oid": "SjAwMDAwMU5HMw==",
+    "yoy_1y_pct": -14.0
+  },
+  "1052 PACIFIC BLVD VANCOUVER": {
+    "assessed_value": 592000,
+    "oid": "QTAwMDAwNEE3UA==",
+    "yoy_1y_pct": -3.27
+  },
+  "106 1777 W 7TH AVE VANCOUVER": {
+    "assessed_value": 568000,
+    "oid": "RDAwMDBKTDJHRA==",
+    "yoy_1y_pct": -6.12
   },
   "106 509 CARNARVON ST NEW WESTMINSTER": {
     "assessed_value": 454000,
@@ -284,6 +466,7 @@
     "yoy_1y_pct": -12.8
   },
   "107/207 422 E 3RD ST NORTH VANCOUVER": {},
+  "1070 1072 BLAINE DR BURNABY": {},
   "1071 SCANTLINGS VANCOUVER": {
     "assessed_value": 1107400,
     "oid": "QTAwMDAwMFg1Uw==",
@@ -304,11 +487,21 @@
     "oid": "SjAwMDAwNk0wVQ==",
     "yoy_1y_pct": -18.32
   },
+  "108 1535 NELSON ST VANCOUVER": {
+    "assessed_value": 557900,
+    "oid": "QTAwMDAwM1ZKWQ==",
+    "yoy_1y_pct": -9.2
+  },
   "108 1539 MAPLE ST WHITE ROCK": {},
   "108 3018 ST GEORGE ST PORT MOODY": {
     "assessed_value": 535000,
     "oid": "RDAwMDFTN1JESA==",
     "yoy_1y_pct": -10.68
+  },
+  "108 6033 GRAY AVE VANCOUVER": {
+    "assessed_value": 888000,
+    "oid": "RDAwMDBXN1BFTg==",
+    "yoy_1y_pct": -10.48
   },
   "108 MAPLE DR PORT MOODY": {
     "assessed_value": 2204000,
@@ -319,6 +512,11 @@
     "assessed_value": 2519000,
     "oid": "QTAwMDAwMUVKOA==",
     "yoy_1y_pct": -4.0
+  },
+  "1080 NICOLA ST VANCOUVER": {
+    "assessed_value": 921000,
+    "oid": "RDAwMDEwQ1IwOQ==",
+    "yoy_1y_pct": -6.78
   },
   "10830 85A AVE DELTA": {
     "assessed_value": 1133100,
@@ -340,15 +538,31 @@
     "oid": "SjAwMDAwRUtXVQ==",
     "yoy_1y_pct": null
   },
+  "109 1518 W 70TH AVE VANCOUVER": {
+    "assessed_value": 624000,
+    "oid": "QTAwMDAwMUpXNg==",
+    "yoy_1y_pct": -2.65
+  },
+  "109 2140 BRIAR AVE VANCOUVER": {
+    "assessed_value": 474000,
+    "oid": "QTAwMDAwMExMRA==",
+    "yoy_1y_pct": -2.15
+  },
   "109 3018 ST GEORGE ST PORT MOODY": {
     "assessed_value": 537000,
     "oid": "RDAwMDFTN1JETA==",
     "yoy_1y_pct": -10.65
   },
+  "109 4383 WILLOW ST VANCOUVER": {},
   "109 4638 ORCA WAY TSAWWASSEN": {
     "assessed_value": 955000,
     "oid": "RDAwMDFQV0UzSA==",
     "yoy_1y_pct": -4.21
+  },
+  "109 5835 HAMPTON PL VANCOUVER": {
+    "assessed_value": 614000,
+    "oid": "QTAwMDAwNEUxRw==",
+    "yoy_1y_pct": -5.1
   },
   "11 2495 DAVIES AVE PORT COQUITLAM": {
     "assessed_value": 896000,
@@ -360,6 +574,11 @@
     "oid": "QTAwMDBGM1kyQg==",
     "yoy_1y_pct": -11.17
   },
+  "11 6929 BALMORAL ST BURNABY": {
+    "assessed_value": 1026000,
+    "oid": "SjAwMDAwQjk5WA==",
+    "yoy_1y_pct": -14.29
+  },
   "110 22611 116 AVE MAPLE RIDGE": {
     "assessed_value": 321900,
     "oid": "QTAwMDBGNjBYMA==",
@@ -370,7 +589,17 @@
     "oid": "RDAwMDFRR00xRw==",
     "yoy_1y_pct": -12.48
   },
+  "110 4155 SARDIS ST BURNABY": {
+    "assessed_value": 872000,
+    "oid": "QTAwMDAzVzZRUA==",
+    "yoy_1y_pct": -3.0
+  },
   "110 6420 BUSWELL ST RICHMOND": {},
+  "1101 6595 WILLINGDON AVE BURNABY": {
+    "assessed_value": 529000,
+    "oid": "QTAwMDAzV1I5VA==",
+    "yoy_1y_pct": -14.4
+  },
   "1101 823 CARNARVON ST NEW WESTMINSTER": {
     "assessed_value": 429000,
     "oid": "SjAwMDAwOUtDUQ==",
@@ -407,6 +636,7 @@
     "oid": "QTAwMDAzVUZNTA==",
     "yoy_1y_pct": -9.93
   },
+  "1105 1251 CARDERO ST VANCOUVER": {},
   "1105 438 SEYMOUR ST VANCOUVER": {
     "assessed_value": 452000,
     "oid": "QTAwMDAwM05FMQ==",
@@ -422,6 +652,11 @@
     "oid": "RDAwMDBKVjhKRg==",
     "yoy_1y_pct": 0.83
   },
+  "1106 588 BROUGHTON ST VANCOUVER": {
+    "assessed_value": 678000,
+    "oid": "QTAwMDAwM0gzWQ==",
+    "yoy_1y_pct": -6.61
+  },
   "11067 LINCOLN DR DELTA": {
     "assessed_value": 1370800,
     "oid": "QTAwMDA1VkNTTg==",
@@ -431,6 +666,16 @@
     "assessed_value": 403000,
     "oid": "QTAwMDA1V0QxSA==",
     "yoy_1y_pct": -6.06
+  },
+  "1107 6333 SILVER AVE BURNABY": {
+    "assessed_value": 707000,
+    "oid": "RDAwMDBVRVdOSg==",
+    "yoy_1y_pct": -9.71
+  },
+  "1108 1833 CROWE ST VANCOUVER": {
+    "assessed_value": 691000,
+    "oid": "RDAwMDBBNzZUOQ==",
+    "yoy_1y_pct": -6.62
   },
   "11088 84 AVE DELTA": {
     "assessed_value": 1569000,
@@ -453,10 +698,20 @@
     "oid": "QTAwMDA1VldKQw==",
     "yoy_1y_pct": -7.97
   },
+  "111 4928 QUEBEC ST VANCOUVER": {
+    "assessed_value": 857000,
+    "oid": "SjAwMDAwRFVIOA==",
+    "yoy_1y_pct": -4.57
+  },
   "111 9311 ALEXANDRA RD RICHMOND": {
     "assessed_value": 598000,
     "oid": "RDAwMDBXWTREUA==",
     "yoy_1y_pct": -11.67
+  },
+  "1112 2186 GILMORE AVE BURNABY": {
+    "assessed_value": 525000,
+    "oid": "SjAwMDAwQjBNOA==",
+    "yoy_1y_pct": -7.08
   },
   "1112 908 QUAYSIDE DR NEW WESTMINSTER": {
     "assessed_value": 458000,
@@ -514,10 +769,25 @@
     "oid": "SjAwMDAwRUwxSw==",
     "yoy_1y_pct": null
   },
+  "113 1655 NELSON ST VANCOUVER": {
+    "assessed_value": 537800,
+    "oid": "QTAwMDAwM1ZHVA==",
+    "yoy_1y_pct": -11.05
+  },
   "113 19528 FRASER HWY SURREY": {
     "assessed_value": 366700,
     "oid": "QTAwMDA3OExZQQ==",
     "yoy_1y_pct": -2.96
+  },
+  "113 5775 IRMIN ST BURNABY": {
+    "assessed_value": 586000,
+    "oid": "RDAwMDBCUVlGUg==",
+    "yoy_1y_pct": -12.93
+  },
+  "1130 GRANVILLE ST VANCOUVER": {
+    "assessed_value": 4314000,
+    "oid": "QTAwMDAwNDFXQg==",
+    "yoy_1y_pct": -12.51
   },
   "11302 91 AVE DELTA": {
     "assessed_value": 1183000,
@@ -533,6 +803,11 @@
     "assessed_value": 1039200,
     "oid": "QTAwMDA1VlRQOA==",
     "yoy_1y_pct": -8.36
+  },
+  "114 3921 CARRIGAN COURT BURNABY": {
+    "assessed_value": 455900,
+    "oid": "QTAwMDAzWDVCMQ==",
+    "yoy_1y_pct": -9.06
   },
   "114 8115 121A ST SURREY": {
     "assessed_value": 351100,
@@ -553,6 +828,11 @@
     "assessed_value": 2574000,
     "oid": "QTAwMDAyOUNLMA==",
     "yoy_1y_pct": -10.5
+  },
+  "1145 W 33RD AVE VANCOUVER": {
+    "assessed_value": 1088000,
+    "oid": "SjAwMDAwRTlEVg==",
+    "yoy_1y_pct": null
   },
   "1147 EARLS COURT PORT COQUITLAM": {
     "assessed_value": 1396000,
@@ -579,6 +859,11 @@
     "assessed_value": 534000,
     "oid": "QTAwMDAzVjUzMA==",
     "yoy_1y_pct": -7.93
+  },
+  "115 7388 MACPHERSON AVE BURNABY": {
+    "assessed_value": 436000,
+    "oid": "RDAwMDAyU1JTNw==",
+    "yoy_1y_pct": -11.2
   },
   "11529 72A AVE DELTA": {
     "assessed_value": 1104500,
@@ -722,6 +1007,11 @@
     "oid": "SjAwMDAwREVNNA==",
     "yoy_1y_pct": -6.09
   },
+  "12 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 1957800,
+    "oid": "QTAwMDAwMUEwNA==",
+    "yoy_1y_pct": 1.24
+  },
   "120 15268 105 AVE SURREY": {
     "assessed_value": 433600,
     "oid": "QTAwMDA3NVZFUw==",
@@ -732,10 +1022,20 @@
     "oid": "QTAwMDAzVkhZNA==",
     "yoy_1y_pct": -7.72
   },
+  "1201 1277 NELSON ST VANCOUVER": {
+    "assessed_value": 562000,
+    "oid": "QTAwMDAwM1ZTSg==",
+    "yoy_1y_pct": -6.02
+  },
   "1201 NOONS CREEK DR PORT MOODY": {
     "assessed_value": 1466000,
     "oid": "QTAwMDAzVktNMQ==",
     "yoy_1y_pct": -6.45
+  },
+  "1202 1180 BROUGHTON ST VANCOUVER": {
+    "assessed_value": 1854000,
+    "oid": "RDAwMDFUTFhZRw==",
+    "yoy_1y_pct": -7.07
   },
   "1202 1318 HOMER ST VANCOUVER": {
     "assessed_value": 1309000,
@@ -752,10 +1052,35 @@
     "oid": "SjAwMDAwRDhZVA==",
     "yoy_1y_pct": 72.82
   },
+  "1203 1009 HARWOOD ST VANCOUVER": {
+    "assessed_value": 720000,
+    "oid": "RDAwMDBTUzJURA==",
+    "yoy_1y_pct": -10.34
+  },
+  "1203 689 ABBOTT ST VANCOUVER": {
+    "assessed_value": 631000,
+    "oid": "RDAwMDBBSjZISw==",
+    "yoy_1y_pct": -5.11
+  },
+  "1203 928 RICHARDS ST VANCOUVER": {
+    "assessed_value": 569000,
+    "oid": "QTAwMDAwNDJLUQ==",
+    "yoy_1y_pct": -4.85
+  },
+  "1204 1180 BROUGHTON ST VANCOUVER": {
+    "assessed_value": 1238000,
+    "oid": "RDAwMDFUTFhZTg==",
+    "yoy_1y_pct": -7.27
+  },
   "1204 125 E 14TH ST NORTH VANCOUVER": {
     "assessed_value": 1139000,
     "oid": "RDAwMDEzUVJVNA==",
     "yoy_1y_pct": -3.06
+  },
+  "1204 2770 SOPHIA ST VANCOUVER": {
+    "assessed_value": 1501000,
+    "oid": "RDAwMDA2QUxQVA==",
+    "yoy_1y_pct": -1.83
   },
   "12043 BONSON RD PITT MEADOWS": {
     "assessed_value": 1407000,
@@ -766,6 +1091,36 @@
     "assessed_value": 1484000,
     "oid": "SjAwMDAwRjVNQQ==",
     "yoy_1y_pct": null
+  },
+  "1205 6700 DUNBLANE AVE BURNABY": {
+    "assessed_value": 666000,
+    "oid": "RDAwMDFQTTVNVg==",
+    "yoy_1y_pct": -9.88
+  },
+  "1205 885 CAMBIE ST VANCOUVER": {
+    "assessed_value": 1371000,
+    "oid": "RDAwMDFTQVBRNw==",
+    "yoy_1y_pct": -2.9
+  },
+  "1206 2311 BETA AVE BURNABY": {
+    "assessed_value": 602000,
+    "oid": "RDAwMDFTNzgwNg==",
+    "yoy_1y_pct": -9.34
+  },
+  "1206 2425 ALPHA AVE BURNABY": {
+    "assessed_value": 772000,
+    "oid": "SjAwMDAwQVRaSA==",
+    "yoy_1y_pct": -6.76
+  },
+  "1207 1788 GILMORE AVE BURNABY": {
+    "assessed_value": 770000,
+    "oid": "RDAwMDFKTEw2Ug==",
+    "yoy_1y_pct": -3.39
+  },
+  "1208 1408 STRATHMORE MEWS VANCOUVER": {
+    "assessed_value": 1294000,
+    "oid": "QTAwMDAwNEM3OQ==",
+    "yoy_1y_pct": -1.9
   },
   "12080 193A ST PITT MEADOWS": {
     "assessed_value": 1218000,
@@ -823,6 +1178,11 @@
     "oid": "SjAwMDAwRUwwTg==",
     "yoy_1y_pct": null
   },
+  "1244 E 8TH AVE VANCOUVER": {
+    "assessed_value": 1876000,
+    "oid": "QTAwMDAwMVFOOA==",
+    "yoy_1y_pct": -6.2
+  },
   "12484 SKILLEN ST MAPLE RIDGE": {
     "assessed_value": 1013000,
     "oid": "QTAwMDBGNVcwVg==",
@@ -868,6 +1228,11 @@
     "oid": "QTAwMDA3NlVDRw==",
     "yoy_1y_pct": -3.4
   },
+  "1266 E 63RD AVE VANCOUVER": {
+    "assessed_value": 1509000,
+    "oid": "QTAwMDAwMkZUVQ==",
+    "yoy_1y_pct": -12.93
+  },
   "1267 E 53RD AVE VANCOUVER": {
     "assessed_value": 2471000,
     "oid": "QTAwMDAwMkRDOA==",
@@ -907,6 +1272,11 @@
     "assessed_value": 1267000,
     "oid": "RDAwMDA2MjRKWg==",
     "yoy_1y_pct": -6.36
+  },
+  "1296 W 6TH AVE VANCOUVER": {
+    "assessed_value": 1203000,
+    "oid": "QTAwMDAwMFhORA==",
+    "yoy_1y_pct": -2.43
   },
   "12B 5551 ADMIRAL WAY DELTA": {
     "assessed_value": 1336000,
@@ -955,16 +1325,37 @@
     "oid": "QTAwMDBGNUVDWA==",
     "yoy_1y_pct": -8.97
   },
+  "1304 6888 STATION HILL DR BURNABY": {
+    "assessed_value": 704000,
+    "oid": "QTAwMDAzV0owNA==",
+    "yoy_1y_pct": -7.61
+  },
+  "1305 4465 JUNEAU ST BURNABY": {
+    "assessed_value": 734000,
+    "oid": "RDAwMDFQSk44NA==",
+    "yoy_1y_pct": -7.79
+  },
+  "1306 2225 HOLDOM AVE BURNABY": {
+    "assessed_value": 731000,
+    "oid": "RDAwMDA1NTg1Qw==",
+    "yoy_1y_pct": -9.53
+  },
   "1306 6651 MINORU BLVD RICHMOND": {
     "assessed_value": 385800,
     "oid": "QTAwMDA1V0UzUQ==",
     "yoy_1y_pct": -12.16
+  },
+  "1307 4815 ELDORADO MEWS VANCOUVER": {
+    "assessed_value": 560000,
+    "oid": "RDAwMDBISE5YQg==",
+    "yoy_1y_pct": -13.71
   },
   "1308 13768 100 AVE SURREY": {
     "assessed_value": 432000,
     "oid": "SjAwMDAwRDA4Rw==",
     "yoy_1y_pct": -12.37
   },
+  "1313 W 57TH AVE VANCOUVER": {},
   "1315 PITT RIVER RD PORT COQUITLAM": {
     "assessed_value": 981000,
     "oid": "QTAwMDAzVjBYRQ==",
@@ -980,10 +1371,16 @@
     "oid": "QTAwMDA3NzJTOQ==",
     "yoy_1y_pct": -5.78
   },
+  "1328 E 64TH AVE VANCOUVER": {},
   "1329 APPIN RD NORTH VANCOUVER": {
     "assessed_value": 2438000,
     "oid": "QTAwMDAyOEZFRQ==",
     "yoy_1y_pct": -1.34
+  },
+  "1330 E 64TH AVE VANCOUVER": {
+    "assessed_value": 2511000,
+    "oid": "QTAwMDAwMkcxUw==",
+    "yoy_1y_pct": 7.35
   },
   "13305 87B AVE SURREY": {
     "assessed_value": 1698000,
@@ -1005,6 +1402,11 @@
     "oid": "QTAwMDA3NU4wVw==",
     "yoy_1y_pct": -6.27
   },
+  "135 BOUNDARY RD VANCOUVER": {
+    "assessed_value": 1976000,
+    "oid": "RDAwMDBBNEdNUA==",
+    "yoy_1y_pct": -8.35
+  },
   "13550 60A AVE SURREY": {
     "assessed_value": 1240000,
     "oid": "QTAwMDA3NzVXTQ==",
@@ -1016,6 +1418,11 @@
     "yoy_1y_pct": -10.07
   },
   "136 3546 3546 MONSON CRES COQUITLAM": {},
+  "1360 W 8TH AVE VANCOUVER": {
+    "assessed_value": 1184000,
+    "oid": "QTAwMDAwMTBXMg==",
+    "yoy_1y_pct": -5.05
+  },
   "13618 232ST ST MAPLE RIDGE": {},
   "13889 79A AVE SURREY": {
     "assessed_value": 1029700,
@@ -1037,10 +1444,25 @@
     "oid": "QTAwMDA1V1NSMw==",
     "yoy_1y_pct": -8.76
   },
+  "1402 4720 LOUGHEED HWY BURNABY": {
+    "assessed_value": 701000,
+    "oid": "SjAwMDAwMkg5NA==",
+    "yoy_1y_pct": -2.37
+  },
   "1402 E 13TH AVE VANCOUVER": {
     "assessed_value": 1665900,
     "oid": "QTAwMDAwMjFKOQ==",
     "yoy_1y_pct": -5.39
+  },
+  "1402 E 18TH AVE VANCOUVER": {
+    "assessed_value": 1414000,
+    "oid": "SjAwMDAwRjM0Uw==",
+    "yoy_1y_pct": null
+  },
+  "1403 909 BURRARD ST VANCOUVER": {
+    "assessed_value": 886000,
+    "oid": "QTAwMDAwM1NESw==",
+    "yoy_1y_pct": -7.71
   },
   "1404 1441 JOHNSTON RD WHITE ROCK": {
     "assessed_value": 1738000,
@@ -1073,6 +1495,11 @@
     "yoy_1y_pct": -8.85
   },
   "1408 230 KEARY ST NEW WESTMINSTER": {},
+  "1408 6638 DUNBLANE AVE BURNABY": {
+    "assessed_value": 734000,
+    "oid": "RDAwMDFETEE3TQ==",
+    "yoy_1y_pct": -9.72
+  },
   "1409 WINDSOR CRES DELTA": {
     "assessed_value": 1472000,
     "oid": "QTAwMDA1Vk5LQw==",
@@ -1130,6 +1557,11 @@
     "oid": "RDAwMDA0VkU3OA==",
     "yoy_1y_pct": -6.68
   },
+  "1461 W 49TH AVE VANCOUVER": {
+    "assessed_value": 3612000,
+    "oid": "QTAwMDAwMUM4Wg==",
+    "yoy_1y_pct": -6.64
+  },
   "14611 60A AVE SURREY": {
     "assessed_value": 1596000,
     "oid": "SjAwMDAwQUo1WQ==",
@@ -1141,6 +1573,11 @@
     "yoy_1y_pct": -10.43
   },
   "14667 W BEACH AVE WHITE ROCK": {},
+  "1475 E 55TH AVE VANCOUVER": {
+    "assessed_value": 1338000,
+    "oid": "SjAwMDAwNURGMg==",
+    "yoy_1y_pct": -8.61
+  },
   "14750 VINE AVE WHITE ROCK": {
     "assessed_value": 2773000,
     "oid": "QTAwMDA3NUc5Sg==",
@@ -1194,20 +1631,61 @@
     "oid": "RDAwMDFLN1lTTA==",
     "yoy_1y_pct": -20.47
   },
+  "1501 1783 MANITOBA ST VANCOUVER": {
+    "assessed_value": 771000,
+    "oid": "RDAwMDBUV0EzQw==",
+    "yoy_1y_pct": -6.32
+  },
+  "1501 89 NELSON ST VANCOUVER": {
+    "assessed_value": 1064000,
+    "oid": "RDAwMDFLQlFHWQ==",
+    "yoy_1y_pct": 2.11
+  },
   "15024 96 AVE SURREY": {
     "assessed_value": 1041700,
     "oid": "QTAwMDA3ODkySg==",
     "yoy_1y_pct": -12.81
+  },
+  "1503 68 SMITHE MEWS VANCOUVER": {},
+  "1504 6595 WILLINGDON AVE BURNABY": {
+    "assessed_value": 441000,
+    "oid": "QTAwMDAzV1JBTA==",
+    "yoy_1y_pct": -14.53
+  },
+  "1505 590 NICOLA ST VANCOUVER": {
+    "assessed_value": 1031000,
+    "oid": "QTAwMDAwM1lROQ==",
+    "yoy_1y_pct": -6.7
+  },
+  "1505 W 62ND AVE VANCOUVER": {
+    "assessed_value": 3410000,
+    "oid": "QTAwMDAwMUJMVg==",
+    "yoy_1y_pct": -6.06
   },
   "1506 1277 HORNBY ST VANCOUVER": {
     "assessed_value": 534000,
     "oid": "SjAwMDAwRkU1TQ==",
     "yoy_1y_pct": null
   },
+  "1506 4988 BENNETT ST BURNABY": {
+    "assessed_value": 932000,
+    "oid": "SjAwMDAwRDhKMw==",
+    "yoy_1y_pct": -2.2
+  },
   "1507 892 CARNARVON ST NEW WESTMINSTER": {
     "assessed_value": 416000,
     "oid": "RDAwMDBBQVpZSw==",
     "yoy_1y_pct": -13.69
+  },
+  "1508 1420 W GEORGIA ST VANCOUVER": {
+    "assessed_value": 581000,
+    "oid": "QTAwMDAwM1BESA==",
+    "yoy_1y_pct": -6.89
+  },
+  "1508 1775 QUEBEC ST VANCOUVER": {
+    "assessed_value": 579000,
+    "oid": "RDAwMDBSSDRZUQ==",
+    "yoy_1y_pct": -7.51
   },
   "1508 6837 STATION HILL DR BURNABY": {
     "assessed_value": 624000,
@@ -1219,6 +1697,11 @@
     "oid": "RDAwMDAxNUVRNA==",
     "yoy_1y_pct": -8.08
   },
+  "1510 989 NELSON ST VANCOUVER": {
+    "assessed_value": 541000,
+    "oid": "QTAwMDAwM0hMVQ==",
+    "yoy_1y_pct": -11.02
+  },
   "1510 KENT AVE PORT COQUITLAM": {
     "assessed_value": 1053600,
     "oid": "QTAwMDAzVkJOUA==",
@@ -1228,6 +1711,11 @@
     "assessed_value": 594000,
     "oid": "SjAwMDAwNkdTMQ==",
     "yoy_1y_pct": -12.13
+  },
+  "1513 1325 ROLSTON ST VANCOUVER": {
+    "assessed_value": 452000,
+    "oid": "RDAwMDBLRkxIWA==",
+    "yoy_1y_pct": -2.59
   },
   "1520 WINSLOW AVE COQUITLAM": {
     "assessed_value": 2030000,
@@ -1268,6 +1756,11 @@
     "assessed_value": 1580000,
     "oid": "RDAwMDAyNU5ORw==",
     "yoy_1y_pct": -11.19
+  },
+  "1546 E 2ND AVE VANCOUVER": {
+    "assessed_value": 1796000,
+    "oid": "QTAwMDAwMVo0Qg==",
+    "yoy_1y_pct": -3.6
   },
   "15499 91A AVE SURREY": {
     "assessed_value": 1308100,
@@ -1356,6 +1849,21 @@
     "yoy_1y_pct": -20.19
   },
   "1604 811 HELMCKEN AVE DOWNTOWN": {},
+  "1604 989 BEATTY ST VANCOUVER": {
+    "assessed_value": 461000,
+    "oid": "QTAwMDAwNDZXUA==",
+    "yoy_1y_pct": -6.11
+  },
+  "1605 4808 HAZEL ST BURNABY": {
+    "assessed_value": 625000,
+    "oid": "RDAwMDA2NEsyRw==",
+    "yoy_1y_pct": -8.22
+  },
+  "1605 602 CITADEL PARADE VANCOUVER": {
+    "assessed_value": 615000,
+    "oid": "RDAwMDA1M0JNNw==",
+    "yoy_1y_pct": -2.54
+  },
   "16055 8 AVE SURREY": {
     "assessed_value": 1514000,
     "oid": "QTAwMDA3NkpDUg==",
@@ -1365,6 +1873,12 @@
     "assessed_value": 1440000,
     "oid": "SjAwMDAwQlNFOA==",
     "yoy_1y_pct": -18.55
+  },
+  "1607 3538 E SAWMILL CRES VANCOUVER": {},
+  "1607 550 PACIFIC ST VANCOUVER": {
+    "assessed_value": 537000,
+    "oid": "RDAwMDAxS1gwMw==",
+    "yoy_1y_pct": -11.68
   },
   "1608 939 HOMER ST VANCOUVER": {
     "assessed_value": 519000,
@@ -1401,11 +1915,26 @@
     "oid": "QTAwMDBGN0pWVA==",
     "yoy_1y_pct": -6.08
   },
+  "1620 FELL AVE BURNABY": {
+    "assessed_value": 2600000,
+    "oid": "QTAwMDAzV1hSQg==",
+    "yoy_1y_pct": -7.6
+  },
   "1630 FIR SPRINGS LANE TSAWWASSEN": {},
   "1630 PITT RIVER RD PORT COQUITLAM": {
     "assessed_value": 1385000,
     "oid": "SjAwMDAwQVlWWA==",
     "yoy_1y_pct": 55.23
+  },
+  "1635 SALSBURY DR VANCOUVER": {
+    "assessed_value": 1606000,
+    "oid": "QTAwMDAwMVVDVA==",
+    "yoy_1y_pct": -7.86
+  },
+  "1654 E PENDER ST VANCOUVER": {
+    "assessed_value": 1471300,
+    "oid": "QTAwMDAwMVdTUw==",
+    "yoy_1y_pct": -8.73
   },
   "16773 63 AVE SURREY": {
     "assessed_value": 1058000,
@@ -1443,6 +1972,11 @@
     "oid": "QTAwMDAzVktLUg==",
     "yoy_1y_pct": -5.79
   },
+  "1701 438 SEYMOUR ST VANCOUVER": {
+    "assessed_value": 458000,
+    "oid": "QTAwMDAwM05GRA==",
+    "yoy_1y_pct": -5.95
+  },
   "1701 739 PRINCESS ST NEW WESTMINSTER": {
     "assessed_value": 586000,
     "oid": "QTAwMDAzVVRSOQ==",
@@ -1463,11 +1997,22 @@
     "oid": "QTAwMDAwNDNFTg==",
     "yoy_1y_pct": -15.15
   },
+  "1705 6595 WILLINGDON AVE BURNABY": {
+    "assessed_value": 536000,
+    "oid": "QTAwMDAzV1JCMw==",
+    "yoy_1y_pct": -14.38
+  },
+  "1706 1228 MARINASIDE CRES VANCOUVER": {
+    "assessed_value": 1466000,
+    "oid": "QTAwMDAwNEFNVA==",
+    "yoy_1y_pct": -3.62
+  },
   "1706 7979 FIRBRIDGE WAY RICHMOND": {
     "assessed_value": 498000,
     "oid": "RDAwMDBLRE43UA==",
     "yoy_1y_pct": -16.02
   },
+  "1707 1251 CARDERO ST VANCOUVER": {},
   "1707 6070 MCMURRAY AVE BURNABY": {
     "assessed_value": 608000,
     "oid": "QTAwMDAzV1QwMw==",
@@ -1533,10 +2078,35 @@
     "oid": "QTAwMDA1V0pXQw==",
     "yoy_1y_pct": -10.83
   },
+  "1801 1323 HOMER ST VANCOUVER": {
+    "assessed_value": 782000,
+    "oid": "QTAwMDAwNDZROQ==",
+    "yoy_1y_pct": -4.75
+  },
   "1801 13428 105 AVE SURREY": {
     "assessed_value": 436000,
     "oid": "SjAwMDAwNlFYUw==",
     "yoy_1y_pct": -18.66
+  },
+  "1801 2411 HEATHER ST VANCOUVER": {
+    "assessed_value": 1748000,
+    "oid": "RDAwMDBGU0pTRg==",
+    "yoy_1y_pct": -10.27
+  },
+  "1802 1077 MARINASIDE CRES VANCOUVER": {
+    "assessed_value": 1677000,
+    "oid": "QTAwMDAwNDlVNg==",
+    "yoy_1y_pct": -6.21
+  },
+  "1803 7077 BERESFORD ST BURNABY": {
+    "assessed_value": 589000,
+    "oid": "QTAwMDAzVzlBOQ==",
+    "yoy_1y_pct": -6.21
+  },
+  "1804 1189 HOWE ST VANCOUVER": {
+    "assessed_value": 508000,
+    "oid": "QTAwMDAwNDFFQQ==",
+    "yoy_1y_pct": -5.05
   },
   "1805 6233 KATSURA ST RICHMOND": {
     "assessed_value": 962000,
@@ -1547,6 +2117,21 @@
     "assessed_value": 3970000,
     "oid": "QTAwMDA3OFFVSA==",
     "yoy_1y_pct": -19.39
+  },
+  "1807 KNOX RD VANCOUVER": {
+    "assessed_value": 9363000,
+    "oid": "QTAwMDAwNERFTA==",
+    "yoy_1y_pct": -6.67
+  },
+  "1808 1189 HOWE ST VANCOUVER": {
+    "assessed_value": 710000,
+    "oid": "QTAwMDAwNDFFNQ==",
+    "yoy_1y_pct": -4.57
+  },
+  "1809 1283 HOWE ST VANCOUVER": {
+    "assessed_value": 492000,
+    "oid": "RDAwMDFKTjA4WA==",
+    "yoy_1y_pct": -7.52
   },
   "1813 MCKINNON ST COQUITLAM": {
     "assessed_value": 1220600,
@@ -1562,6 +2147,11 @@
     "assessed_value": 1104000,
     "oid": "QTAwMDAzVVYzRQ==",
     "yoy_1y_pct": -10.24
+  },
+  "1842 E 64TH AVE VANCOUVER": {
+    "assessed_value": 2452000,
+    "oid": "QTAwMDAwM0dKWQ==",
+    "yoy_1y_pct": -8.4
   },
   "188 TSAWWASSEN BEACH RD DELTA": {
     "assessed_value": 1284400,
@@ -1603,10 +2193,25 @@
     "oid": "QTAwMDAzVUZSSw==",
     "yoy_1y_pct": -15.9
   },
+  "1901 1480 HOWE ST VANCOUVER": {
+    "assessed_value": 739000,
+    "oid": "RDAwMDFORDE1MQ==",
+    "yoy_1y_pct": -7.62
+  },
+  "1901 5470 ORMIDALE ST VANCOUVER": {
+    "assessed_value": 490000,
+    "oid": "RDAwMDFDNUUxSA==",
+    "yoy_1y_pct": -9.59
+  },
   "19016 FORD RD PITT MEADOWS": {
     "assessed_value": 1313000,
     "oid": "QTAwMDBGN0xZNg==",
     "yoy_1y_pct": -4.72
+  },
+  "1902 738 BROUGHTON ST VANCOUVER": {
+    "assessed_value": 1759000,
+    "oid": "QTAwMDAwM1JXSA==",
+    "yoy_1y_pct": -1.57
   },
   "1902 WARWICK CRES PORT COQUITLAM": {
     "assessed_value": 1648000,
@@ -1639,6 +2244,11 @@
     "yoy_1y_pct": -13.95
   },
   "19064 60TH AVE SURREY": {},
+  "1907 E 40TH AVE VANCOUVER": {
+    "assessed_value": 1580000,
+    "oid": "SjAwMDAwMkw5Vg==",
+    "yoy_1y_pct": -7.49
+  },
   "19073 72 AVE SURREY": {
     "assessed_value": 1176000,
     "oid": "RDAwMDA0UkM2RQ==",
@@ -1669,6 +2279,11 @@
     "assessed_value": 1327000,
     "oid": "RDAwMDA0S1JXTA==",
     "yoy_1y_pct": -7.78
+  },
+  "1929 E BROADWAY VANCOUVER": {
+    "assessed_value": 1355900,
+    "oid": "QTAwMDAwMjBYUQ==",
+    "yoy_1y_pct": -13.47
   },
   "1930 140 ST SURREY": {
     "assessed_value": 1359000,
@@ -1741,29 +2356,149 @@
     "yoy_1y_pct": -9.11
   },
   "1FH 4515 W RIVER RD DELTA": {},
+  "2 1448 E 30TH AVE VANCOUVER": {
+    "assessed_value": 1496000,
+    "oid": "SjAwMDAwRjlFRw==",
+    "yoy_1y_pct": null
+  },
+  "2 1845 E 51ST AVE VANCOUVER": {
+    "assessed_value": 1085000,
+    "oid": "SjAwMDAwRjlQNw==",
+    "yoy_1y_pct": null
+  },
   "2 1848 E 49TH AVE VANCOUVER": {},
+  "2 2172 E 35TH AVE VANCOUVER": {},
+  "2 2237 WILLIAM ST VANCOUVER": {},
+  "2 2277 E 19TH AVE VANCOUVER": {},
   "2 23175 124B AVE MAPLE RIDGE": {},
+  "2 2331 E 54TH AVE VANCOUVER": {},
+  "2 2554 DUNDAS ST VANCOUVER": {
+    "assessed_value": 994000,
+    "oid": "SjAwMDAwRzA4Tg==",
+    "yoy_1y_pct": null
+  },
+  "2 2710 KITCHENER ST VANCOUVER": {
+    "assessed_value": 1358000,
+    "oid": "SjAwMDAwRlNIQg==",
+    "yoy_1y_pct": null
+  },
+  "2 2741 GRANT ST VANCOUVER": {
+    "assessed_value": 1549000,
+    "oid": "SjAwMDAwRkJNOQ==",
+    "yoy_1y_pct": null
+  },
+  "2 2755 W 11TH AVE VANCOUVER": {
+    "assessed_value": 1697000,
+    "oid": "SjAwMDAwRjZEMQ==",
+    "yoy_1y_pct": null
+  },
+  "2 2808 TURNER ST VANCOUVER": {},
+  "2 3120 W 11TH AVE VANCOUVER": {
+    "assessed_value": 2098000,
+    "oid": "SjAwMDAwRjhDUQ==",
+    "yoy_1y_pct": null
+  },
+  "2 3391 PRICE ST VANCOUVER": {},
+  "2 3617 W 12TH AVE VANCOUVER": {
+    "assessed_value": 2604000,
+    "oid": "SjAwMDAwRkFUMw==",
+    "yoy_1y_pct": null
+  },
   "2 3654 TANNER ST VANCOUVER": {},
+  "2 4023 W 18TH AVE VANCOUVER": {
+    "assessed_value": 2142000,
+    "oid": "SjAwMDAwRThIRA==",
+    "yoy_1y_pct": null
+  },
+  "2 420 E 46TH AVE VANCOUVER": {},
+  "2 4463 WALDEN ST VANCOUVER": {
+    "assessed_value": 1766000,
+    "oid": "SjAwMDAwQ1hOQQ==",
+    "yoy_1y_pct": -7.59
+  },
+  "2 4638 KNIGHT ST VANCOUVER": {},
   "2 4874 LANARK ST VANCOUVER": {},
+  "2 5150 SPENCER ST VANCOUVER": {},
+  "2 5571 FLEMING ST VANCOUVER": {},
+  "2 5573 FLEMING ST VANCOUVER": {},
   "2 5900 FERRY RD DELTA": {
     "assessed_value": 1426000,
     "oid": "QTAwMDA1VzNCRQ==",
     "yoy_1y_pct": -10.03
+  },
+  "2 6139 ASHWORTH AVE BURNABY": {
+    "assessed_value": 2013000,
+    "oid": "SjAwMDAwRFVISw==",
+    "yoy_1y_pct": 10.85
   },
   "2 676 E 22ND AVE VANCOUVER": {
     "assessed_value": 1262000,
     "oid": "SjAwMDAwRjU5SA==",
     "yoy_1y_pct": null
   },
+  "2 6989 KERR ST VANCOUVER": {},
+  "2 6991 KERR ST VANCOUVER": {},
+  "2 7303 14TH AVE BURNABY": {
+    "assessed_value": 1854000,
+    "oid": "SjAwMDAwRjY5Qw==",
+    "yoy_1y_pct": null
+  },
+  "2 7361 FRASER ST VANCOUVER": {
+    "assessed_value": 1659000,
+    "oid": "SjAwMDAwRUVRUw==",
+    "yoy_1y_pct": null
+  },
+  "2 75 E 23RD AVE VANCOUVER": {},
+  "2 8029 MACPHERSON AVE BURNABY": {
+    "assessed_value": 1736000,
+    "oid": "SjAwMDAwRjc4TA==",
+    "yoy_1y_pct": null
+  },
+  "2 953 E 13TH AVE VANCOUVER": {},
   "20 2678 KING GEORGE BLVD SURREY": {
     "assessed_value": 718000,
     "oid": "QTAwMDA3NlkyUQ==",
     "yoy_1y_pct": -8.65
   },
+  "20 6588 SOUTHOAKS CRES BURNABY": {
+    "assessed_value": 587000,
+    "oid": "QTAwMDAzV0NBQw==",
+    "yoy_1y_pct": -10.65
+  },
   "20 9559 130A ST SURREY": {
     "assessed_value": 771000,
     "oid": "QTAwMDA3ODY1Qw==",
     "yoy_1y_pct": -8.65
+  },
+  "20 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 1964000,
+    "oid": "QTAwMDAwMUEwMw==",
+    "yoy_1y_pct": 1.24
+  },
+  "2001 58 KEEFER PL VANCOUVER": {
+    "assessed_value": 610000,
+    "oid": "RDAwMDAzUVo4Ug==",
+    "yoy_1y_pct": -5.72
+  },
+  "2001 930 CAMBIE ST VANCOUVER": {
+    "assessed_value": 765000,
+    "oid": "QTAwMDAwNDcwVQ==",
+    "yoy_1y_pct": -10.74
+  },
+  "2002 1001 RICHARDS ST VANCOUVER": {
+    "assessed_value": 607000,
+    "oid": "QTAwMDAwNDMzUg==",
+    "yoy_1y_pct": -4.41
+  },
+  "2002 928 BEATTY ST VANCOUVER": {
+    "assessed_value": 816000,
+    "oid": "RDAwMDAxNVFIMw==",
+    "yoy_1y_pct": -5.45
+  },
+  "2003 6168 WILSON AVE BURNABY": {
+    "assessed_value": 1182000,
+    "oid": "RDAwMDBGWTVCWg==",
+    "yoy_1y_pct": -6.93
   },
   "2004 909 BURRARD ST VANCOUVER": {
     "assessed_value": 1429000,
@@ -1779,6 +2514,11 @@
     "assessed_value": 1075000,
     "oid": "QTAwMDBGNDFEVA==",
     "yoy_1y_pct": -6.76
+  },
+  "201 1024 W 7TH AVE VANCOUVER": {
+    "assessed_value": 1390000,
+    "oid": "QTAwMDAwMFo0Qw==",
+    "yoy_1y_pct": -7.95
   },
   "201 11920 80 AVE DELTA": {
     "assessed_value": 521000,
@@ -1815,15 +2555,30 @@
     "oid": "SjAwMDAwRTk4Qg==",
     "yoy_1y_pct": null
   },
+  "201 2001 BALSAM ST VANCOUVER": {
+    "assessed_value": 530700,
+    "oid": "QTAwMDAwMDk2Sg==",
+    "yoy_1y_pct": -5.5
+  },
   "201 2214 KELLY AVE PORT COQUITLAM": {
     "assessed_value": 488000,
     "oid": "RDAwMDBOUFhVMw==",
     "yoy_1y_pct": -11.43
   },
+  "201 4689 HAZEL ST BURNABY": {
+    "assessed_value": 636000,
+    "oid": "QTAwMDAzVzhMVA==",
+    "yoy_1y_pct": -9.14
+  },
   "201 8972 FLEETWOOD WAY SURREY": {
     "assessed_value": 603700,
     "oid": "QTAwMDA3OEE0Qw==",
     "yoy_1y_pct": -8.25
+  },
+  "202 1188 QUEBEC ST VANCOUVER": {
+    "assessed_value": 867000,
+    "oid": "QTAwMDAwNEFUVA==",
+    "yoy_1y_pct": -10.34
   },
   "202 15025 VICTORIA AVE WHITE ROCK": {
     "assessed_value": 806900,
@@ -1834,6 +2589,11 @@
     "assessed_value": 632000,
     "oid": "QTAwMDA3NUxYMA==",
     "yoy_1y_pct": -6.23
+  },
+  "202 1750 W 3RD AVE VANCOUVER": {
+    "assessed_value": 1904000,
+    "oid": "RDAwMDA1QjM0Rg==",
+    "yoy_1y_pct": 0.21
   },
   "202 19236 FORD RD PITT MEADOWS": {
     "assessed_value": 464500,
@@ -1860,6 +2620,11 @@
     "oid": "RDAwMDFVUEdCSA==",
     "yoy_1y_pct": -15.05
   },
+  "202 3763 OAK ST VANCOUVER": {
+    "assessed_value": 536000,
+    "oid": "QTAwMDAwMTVTSA==",
+    "yoy_1y_pct": -10.5
+  },
   "202 5288 GRIMMER ST BURNABY": {
     "assessed_value": 617000,
     "oid": "RDAwMDBVMlRZNA==",
@@ -1870,6 +2635,7 @@
     "oid": "QTAwMDA1VlJBNA==",
     "yoy_1y_pct": -6.02
   },
+  "202 578 W 24 AVE VANCOUVER": {},
   "20207 121ST AVE MAPLE RIDGE": {},
   "2026 2028 COLUMBIA ST PORT MOODY": {},
   "2026 E 32ND AVE VANCOUVER": {
@@ -1888,6 +2654,11 @@
     "yoy_1y_pct": null
   },
   "203 2525 DONALD ST PORT COQUITLAM": {},
+  "203 4882 SLOCAN ST VANCOUVER": {
+    "assessed_value": 690000,
+    "oid": "RDAwMDFKVEJNUw==",
+    "yoy_1y_pct": -8.24
+  },
   "203 6359 198 ST LANGLEY": {
     "assessed_value": 463000,
     "oid": "QTAwMDBGNU5LOQ==",
@@ -1898,6 +2669,17 @@
     "oid": "QTAwMDAzV0NKRg==",
     "yoy_1y_pct": -6.79
   },
+  "203 8989 HUDSON ST VANCOUVER": {
+    "assessed_value": 601000,
+    "oid": "QTAwMDAwMUc3OQ==",
+    "yoy_1y_pct": -1.8
+  },
+  "204 1009 LAURIER AVE VANCOUVER": {
+    "assessed_value": 3131000,
+    "oid": "RDAwMDFMNldYTQ==",
+    "yoy_1y_pct": -7.15
+  },
+  "204 1050 CHILCO ST VANCOUVER": {},
   "204 1288 CHESTERFIELD AVE NORTH VANCOUVER": {
     "assessed_value": 432000,
     "oid": "RDAwMDBBNkZFRw==",
@@ -1922,6 +2704,16 @@
     "assessed_value": 648000,
     "oid": "QTAwMDA3NU1DUw==",
     "yoy_1y_pct": -1.22
+  },
+  "204 1623 E 2ND AVE VANCOUVER": {
+    "assessed_value": 679000,
+    "oid": "QTAwMDAwMVo0Vw==",
+    "yoy_1y_pct": -6.34
+  },
+  "204 1665 ARBUTUS ST VANCOUVER": {
+    "assessed_value": 791000,
+    "oid": "QTAwMDAwMDZNNw==",
+    "yoy_1y_pct": -4.0
   },
   "204 2277 HAWTHORNE AVE PORT COQUITLAM": {
     "assessed_value": 406000,
@@ -1963,10 +2755,20 @@
     "oid": "QTAwMDA1VlE4Rw==",
     "yoy_1y_pct": -7.63
   },
+  "205 1477 FOUNTAIN WAY VANCOUVER": {
+    "assessed_value": 597000,
+    "oid": "QTAwMDAwMFg5Ng==",
+    "yoy_1y_pct": -1.32
+  },
   "205 15213 PACIFIC AVE WHITE ROCK": {
     "assessed_value": 604000,
     "oid": "QTAwMDA3NUxXMg==",
     "yoy_1y_pct": -3.97
+  },
+  "205 1551 W 11TH AVE VANCOUVER": {
+    "assessed_value": 542700,
+    "oid": "QTAwMDAwMTIyVg==",
+    "yoy_1y_pct": 1.8
   },
   "205 175 W 1ST ST NORTH VANCOUVER": {
     "assessed_value": 730000,
@@ -1978,11 +2780,26 @@
     "oid": "QTAwMDAyODBOSA==",
     "yoy_1y_pct": -10.27
   },
+  "205 3888 EVERGREEN PL BURNABY": {
+    "assessed_value": 677000,
+    "oid": "SjAwMDAwNkJQQw==",
+    "yoy_1y_pct": -11.5
+  },
   "205 5599 14B AVE TSAWWASSEN": {},
   "205 723 TWELFTH ST NEW WESTMINSTER": {
     "assessed_value": 417000,
     "oid": "QTAwMDAzVVJIMw==",
     "yoy_1y_pct": -21.76
+  },
+  "205 825 E 7TH AVE VANCOUVER": {
+    "assessed_value": 526300,
+    "oid": "QTAwMDAwMVBZUg==",
+    "yoy_1y_pct": -7.21
+  },
+  "2051 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 4723000,
+    "oid": "QTAwMDAwMTZBVg==",
+    "yoy_1y_pct": -5.27
   },
   "20536 46A AVE LANGLEY": {
     "assessed_value": 1698000,
@@ -2020,10 +2837,31 @@
     "oid": "QTAwMDAwMEpBNg==",
     "yoy_1y_pct": -8.0
   },
+  "206 3811 HASTINGS ST BURNABY": {
+    "assessed_value": 697000,
+    "oid": "RDAwMDAzNjBZNQ==",
+    "yoy_1y_pct": -9.48
+  },
+  "206 3905 SPRINGTREE DR VANCOUVER": {
+    "assessed_value": 816000,
+    "oid": "QTAwMDAwMExIMQ==",
+    "yoy_1y_pct": -9.03
+  },
+  "206 4385 WILLOW ST VANCOUVER": {},
+  "206 5288 BERESFORD ST BURNABY": {
+    "assessed_value": 563000,
+    "oid": "RDAwMDBOQTRaRw==",
+    "yoy_1y_pct": -9.05
+  },
   "206 6505 3 AVE DELTA": {
     "assessed_value": 1503000,
     "oid": "QTAwMDA1VktLTQ==",
     "yoy_1y_pct": -2.53
+  },
+  "206 7169 14TH AVE BURNABY": {
+    "assessed_value": 541000,
+    "oid": "RDAwMDFVWldLQQ==",
+    "yoy_1y_pct": -9.23
   },
   "206 723 TWELFTH ST NEW WESTMINSTER": {
     "assessed_value": 347400,
@@ -2055,10 +2893,25 @@
     "oid": "QTAwMDAwMVBVQQ==",
     "yoy_1y_pct": -5.31
   },
+  "207 718 MAIN ST VANCOUVER": {
+    "assessed_value": 384500,
+    "oid": "RDAwMDBCMjk4MQ==",
+    "yoy_1y_pct": -6.45
+  },
   "207 85 EIGHTH AVE NEW WESTMINSTER": {
     "assessed_value": 536000,
     "oid": "RDAwMDBIRjJHMw==",
     "yoy_1y_pct": -1.29
+  },
+  "2079 W 46TH AVE VANCOUVER": {
+    "assessed_value": 2866000,
+    "oid": "QTAwMDAwMFNSRQ==",
+    "yoy_1y_pct": -8.11
+  },
+  "208 1106 PACIFIC ST VANCOUVER": {
+    "assessed_value": 461900,
+    "oid": "QTAwMDAwM1k0RA==",
+    "yoy_1y_pct": -6.55
   },
   "208 15025 VICTORIA AVE WHITE ROCK": {
     "assessed_value": 837000,
@@ -2070,6 +2923,11 @@
     "oid": "RDAwMDBWQkM3MQ==",
     "yoy_1y_pct": -8.87
   },
+  "208 4625 GRANGE ST BURNABY": {
+    "assessed_value": 538600,
+    "oid": "QTAwMDAzVzczOQ==",
+    "yoy_1y_pct": -5.64
+  },
   "208 489 W 26TH AVE VANCOUVER": {
     "assessed_value": 922000,
     "oid": "RDAwMDFEWU1KNw==",
@@ -2079,6 +2937,11 @@
     "assessed_value": 395300,
     "oid": "QTAwMDAzVlAxSg==",
     "yoy_1y_pct": -13.2
+  },
+  "208 6328 LARKIN DR VANCOUVER": {
+    "assessed_value": 989000,
+    "oid": "QTAwMDAwNEVTTg==",
+    "yoy_1y_pct": -5.18
   },
   "208 6460 194 ST SURREY": {
     "assessed_value": 421000,
@@ -2101,6 +2964,11 @@
     "oid": "QTAwMDAzWTQxVg==",
     "yoy_1y_pct": -3.56
   },
+  "209 311 E 6TH AVE VANCOUVER": {
+    "assessed_value": 551000,
+    "oid": "RDAwMDEyTjcxQg==",
+    "yoy_1y_pct": -12.95
+  },
   "2091 BANBURY RD NORTH VANCOUVER": {
     "assessed_value": 1958000,
     "oid": "QTAwMDAyOE5aTQ==",
@@ -2120,6 +2988,16 @@
     "assessed_value": 928000,
     "oid": "QTAwMDAzVjBXSA==",
     "yoy_1y_pct": -6.64
+  },
+  "21 777 BURRARD ST VANCOUVER": {
+    "assessed_value": 501100,
+    "oid": "QTAwMDAwM1M0TQ==",
+    "yoy_1y_pct": -7.44
+  },
+  "21 795 W 8TH AVE VANCOUVER": {
+    "assessed_value": 956000,
+    "oid": "QTAwMDAwMTBKUg==",
+    "yoy_1y_pct": -5.06
   },
   "210 11605 227 ST MAPLE RIDGE": {
     "assessed_value": 470000,
@@ -2143,6 +3021,11 @@
   },
   "210 3294 MT SEYMOUR PKWY NORTH VANCOUVER": {},
   "210 5055 SPRINGS BLVD TSAWWASSEN": {},
+  "210 750 E 7TH AVE VANCOUVER": {
+    "assessed_value": 444800,
+    "oid": "QTAwMDAwMVBYQQ==",
+    "yoy_1y_pct": -8.83
+  },
   "210 7511 120 ST SURREY": {},
   "2101 1188 RICHARDS ST VANCOUVER": {
     "assessed_value": 434700,
@@ -2150,15 +3033,66 @@
     "yoy_1y_pct": -7.9
   },
   "2101 220 GUILDFORD DR PORT MOODY": {},
+  "2101 565 SMITHE ST VANCOUVER": {
+    "assessed_value": 1014000,
+    "oid": "RDAwMDBCMEZaMA==",
+    "yoy_1y_pct": -6.2
+  },
+  "2101 7358 EDMONDS ST BURNABY": {
+    "assessed_value": 537000,
+    "oid": "RDAwMDFOWU1NRQ==",
+    "yoy_1y_pct": -12.54
+  },
+  "2102 6000 MCKAY AVE BURNABY": {
+    "assessed_value": 778000,
+    "oid": "SjAwMDAwMlNSQw==",
+    "yoy_1y_pct": -10.47
+  },
+  "2102 610 GRANVILLE ST VANCOUVER": {
+    "assessed_value": 541000,
+    "oid": "RDAwMDAyWDRZMQ==",
+    "yoy_1y_pct": -7.84
+  },
+  "2102 930 CAMBIE ST VANCOUVER": {
+    "assessed_value": 771000,
+    "oid": "QTAwMDAwNDcxMA==",
+    "yoy_1y_pct": -10.87
+  },
+  "2103 1308 HORNBY ST VANCOUVER": {
+    "assessed_value": 476000,
+    "oid": "RDAwMDBRMjIyUw==",
+    "yoy_1y_pct": -7.39
+  },
+  "2103 1330 HARWOOD ST VANCOUVER": {},
   "2103 1888 GILMORE AVE BURNABY": {
     "assessed_value": 809000,
     "oid": "RDAwMDFQMDdITg==",
     "yoy_1y_pct": -13.84
   },
+  "2104 2077 ROSSER AVE BURNABY": {
+    "assessed_value": 815000,
+    "oid": "RDAwMDBITFVVSw==",
+    "yoy_1y_pct": -7.91
+  },
   "2105 668 CITADEL PARADE VANCOUVER": {
     "assessed_value": 658000,
     "oid": "RDAwMDA0TEpONg==",
     "yoy_1y_pct": -5.6
+  },
+  "2105 6700 DUNBLANE AVE BURNABY": {
+    "assessed_value": 683000,
+    "oid": "RDAwMDFQTTVYTg==",
+    "yoy_1y_pct": -9.89
+  },
+  "2106 4815 ELDORADO MEWS VANCOUVER": {
+    "assessed_value": 482000,
+    "oid": "RDAwMDBISFJSUw==",
+    "yoy_1y_pct": -14.23
+  },
+  "2108 8031 NUNAVUT LANE VANCOUVER": {
+    "assessed_value": 716000,
+    "oid": "RDAwMDBZMVdTTg==",
+    "yoy_1y_pct": -13.63
   },
   "211 11605 227 ST MAPLE RIDGE": {
     "assessed_value": 411800,
@@ -2211,6 +3145,11 @@
     "oid": "QTAwMDAzVVlWNQ==",
     "yoy_1y_pct": -13.27
   },
+  "2149 SCARBORO AVE VANCOUVER": {
+    "assessed_value": 2063800,
+    "oid": "QTAwMDAwM0c5UQ==",
+    "yoy_1y_pct": -11.6
+  },
   "21491 121ST AVE MAPLE RIDGE": {},
   "215 2178 PRAIRIE AVE PORT COQUITLAM": {
     "assessed_value": 460000,
@@ -2222,10 +3161,20 @@
     "oid": "QTAwMDAzVlU3Mg==",
     "yoy_1y_pct": -16.0
   },
+  "215 5889 IRMIN ST BURNABY": {
+    "assessed_value": 435000,
+    "oid": "RDAwMDBBWFlLRQ==",
+    "yoy_1y_pct": -10.12
+  },
   "2150 W 20TH AVE VANCOUVER": {
     "assessed_value": 4017000,
     "oid": "QTAwMDAwME1HUA==",
     "yoy_1y_pct": -4.99
+  },
+  "2155 GRAVELEY ST VANCOUVER": {
+    "assessed_value": 1588000,
+    "oid": "QTAwMDAwMVlUVg==",
+    "yoy_1y_pct": -7.84
   },
   "216 11950 HARRIS RD PITT MEADOWS": {
     "assessed_value": 390000,
@@ -2272,15 +3221,36 @@
     "oid": "QTAwMDBGNjFVTA==",
     "yoy_1y_pct": -9.02
   },
+  "2178 E KENT AVE S VANCOUVER": {},
   "218 1363 56 ST DELTA": {
     "assessed_value": 539000,
     "oid": "QTAwMDA1Vk5CMg==",
     "yoy_1y_pct": -10.02
   },
+  "219 1550 BARCLAY ST VANCOUVER": {
+    "assessed_value": 614000,
+    "oid": "QTAwMDAwM1VSNg==",
+    "yoy_1y_pct": -5.68
+  },
+  "219 288 W 1ST AVE VANCOUVER": {
+    "assessed_value": 632000,
+    "oid": "RDAwMDBHR0hYRA==",
+    "yoy_1y_pct": -5.67
+  },
+  "219 5788 SIDLEY ST BURNABY": {
+    "assessed_value": 400000,
+    "oid": "RDAwMDBHMkM0Sg==",
+    "yoy_1y_pct": -9.5
+  },
   "219 7171 121 ST SURREY": {
     "assessed_value": 447400,
     "oid": "QTAwMDA3N0ZHSA==",
     "yoy_1y_pct": -11.32
+  },
+  "2193 BONACCORD DR VANCOUVER": {
+    "assessed_value": 1777300,
+    "oid": "QTAwMDAwM0dLTg==",
+    "yoy_1y_pct": -11.82
   },
   "22 12449 191 ST PITT MEADOWS": {
     "assessed_value": 535300,
@@ -2308,30 +3278,65 @@
     "oid": "QTAwMDAzVkRETg==",
     "yoy_1y_pct": -4.8
   },
+  "2202 689 ABBOTT ST VANCOUVER": {
+    "assessed_value": 856000,
+    "oid": "RDAwMDBBSjZRMg==",
+    "yoy_1y_pct": -5.1
+  },
   "2202 938 SMITHE ST VANCOUVER": {
     "assessed_value": 454000,
     "oid": "RDAwMDAxNUZEWg==",
     "yoy_1y_pct": -8.1
+  },
+  "2203 1277 HORNBY ST VANCOUVER": {
+    "assessed_value": 498000,
+    "oid": "SjAwMDAwRkUzMQ==",
+    "yoy_1y_pct": null
+  },
+  "2203 1281 W CORDOVA ST VANCOUVER": {
+    "assessed_value": 1896000,
+    "oid": "RDAwMDAwWFE5WA==",
+    "yoy_1y_pct": -10.23
   },
   "2203 15 E ROYAL AVE NEW WESTMINSTER": {
     "assessed_value": 769000,
     "oid": "RDAwMDA0RkNBSA==",
     "yoy_1y_pct": -8.23
   },
+  "2203 1568 ALBERNI ST VANCOUVER": {
+    "assessed_value": 1216000,
+    "oid": "SjAwMDAwNjY5Vg==",
+    "yoy_1y_pct": -35.59
+  },
   "2205 10333 133 ST SURREY": {
     "assessed_value": 568000,
     "oid": "SjAwMDAwQlpRUg==",
     "yoy_1y_pct": -19.55
+  },
+  "2205 63 KEEFER PL VANCOUVER": {
+    "assessed_value": 733000,
+    "oid": "QTAwMDAwM05WMg==",
+    "yoy_1y_pct": -5.78
   },
   "2208 1045 AUSTIN AVE COQUITLAM": {
     "assessed_value": 526000,
     "oid": "SjAwMDAwNENYSA==",
     "yoy_1y_pct": -8.68
   },
+  "2208 WILLOW ST VANCOUVER": {
+    "assessed_value": 1109000,
+    "oid": "RDAwMDBONjk3TQ==",
+    "yoy_1y_pct": -0.81
+  },
   "221 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 1680000,
     "oid": "SjAwMDAwRTlCSw==",
     "yoy_1y_pct": null
+  },
+  "2215 DUTHIE AVE BURNABY": {
+    "assessed_value": 1655100,
+    "oid": "QTAwMDAzWDBZTg==",
+    "yoy_1y_pct": -6.22
   },
   "222 1840 160 ST SURREY": {
     "assessed_value": 107000,
@@ -2358,6 +3363,11 @@
     "oid": "QTAwMDAzVVJXMQ==",
     "yoy_1y_pct": -12.04
   },
+  "226 2008 PINE ST VANCOUVER": {
+    "assessed_value": 817000,
+    "oid": "RDAwMDBCMk05Wg==",
+    "yoy_1y_pct": -11.96
+  },
   "226 8800 SPIRES RD RICHMOND": {
     "assessed_value": 1376000,
     "oid": "SjAwMDAwRjJaNg==",
@@ -2383,6 +3393,21 @@
     "oid": "RDAwMDFVSzBSMQ==",
     "yoy_1y_pct": -10.44
   },
+  "2301 4900 LENNOX LANE BURNABY": {
+    "assessed_value": 881000,
+    "oid": "RDAwMDE0SFBDNA==",
+    "yoy_1y_pct": -10.19
+  },
+  "2301 788 HAMILTON ST VANCOUVER": {
+    "assessed_value": 558000,
+    "oid": "RDAwMDBBQ1pSMw==",
+    "yoy_1y_pct": -6.53
+  },
+  "2301 909 BURRARD ST VANCOUVER": {
+    "assessed_value": 2614000,
+    "oid": "QTAwMDAwM1NFVA==",
+    "yoy_1y_pct": -10.39
+  },
   "2302 1000 BEACH AVE VANCOUVER": {
     "assessed_value": 1189000,
     "oid": "QTAwMDAwNENQMg==",
@@ -2398,10 +3423,30 @@
     "oid": "RDAwMDFDVDhGOQ==",
     "yoy_1y_pct": -11.16
   },
+  "2305 928 BEATTY ST VANCOUVER": {
+    "assessed_value": 685000,
+    "oid": "RDAwMDAxNVFMQw==",
+    "yoy_1y_pct": -6.04
+  },
+  "2306 1033 MARINASIDE CRES VANCOUVER": {
+    "assessed_value": 1461000,
+    "oid": "QTAwMDAwNEEwQQ==",
+    "yoy_1y_pct": -4.2
+  },
+  "2308 501 PACIFIC ST VANCOUVER": {
+    "assessed_value": 416000,
+    "oid": "QTAwMDAwNDQ4SA==",
+    "yoy_1y_pct": -6.09
+  },
   "2308 QUAYSIDE COURT VANCOUVER": {
     "assessed_value": 913000,
     "oid": "QTAwMDAwM0dYWg==",
     "yoy_1y_pct": -0.44
+  },
+  "2309 5333 GORING ST BURNABY": {
+    "assessed_value": 763000,
+    "oid": "RDAwMDFUNDJIUQ==",
+    "yoy_1y_pct": -12.4
   },
   "231 20391 96 AVE SURREY": {},
   "231 55 KLAHANIE DR PORT MOODY": {
@@ -2445,20 +3490,45 @@
     "oid": "RDAwMDBXVkFHUw==",
     "yoy_1y_pct": -6.09
   },
+  "24 2728 ACADIA RD VANCOUVER": {
+    "assessed_value": 1525000,
+    "oid": "SjAwMDAwQVE5Wg==",
+    "yoy_1y_pct": -3.97
+  },
   "24 50 SEAVIEW DR PORT MOODY": {
     "assessed_value": 978000,
     "oid": "SjAwMDAwNVU1Mg==",
     "yoy_1y_pct": -8.94
+  },
+  "24 94 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 758000,
+    "oid": "SjAwMDAwMVc2Sg==",
+    "yoy_1y_pct": -2.32
   },
   "240 PARKSIDE ST DELTA": {
     "assessed_value": 1844000,
     "oid": "RDAwMDFEOUM0TQ==",
     "yoy_1y_pct": -0.81
   },
+  "2401 4808 HAZEL ST BURNABY": {
+    "assessed_value": 843000,
+    "oid": "RDAwMDA2NEtSVg==",
+    "yoy_1y_pct": -8.27
+  },
+  "2402 8189 CAMBIE ST VANCOUVER": {
+    "assessed_value": 739000,
+    "oid": "RDAwMDFDNVhKUQ==",
+    "yoy_1y_pct": -9.88
+  },
   "2403 1182 WESTWOOD ST COQUITLAM": {
     "assessed_value": 824000,
     "oid": "SjAwMDAwNzNDUQ==",
     "yoy_1y_pct": -6.89
+  },
+  "2405 909 MAINLAND ST VANCOUVER": {
+    "assessed_value": 560000,
+    "oid": "RDAwMDAzNkpDMQ==",
+    "yoy_1y_pct": -6.04
   },
   "2408 HALSTON COURT WEST VANCOUVER": {
     "assessed_value": 13430000,
@@ -2470,15 +3540,30 @@
     "oid": "QTAwMDAwMk5TRg==",
     "yoy_1y_pct": -6.8
   },
+  "2414 VICTORIA DR VANCOUVER": {
+    "assessed_value": 1377000,
+    "oid": "SjAwMDAwQlgzMA==",
+    "yoy_1y_pct": -11.05
+  },
   "24150 132 AVE MAPLE RIDGE": {
     "assessed_value": 1709000,
     "oid": "QTAwMDBGNkEyRg==",
     "yoy_1y_pct": -8.51
   },
+  "245 E 63RD AVE VANCOUVER": {
+    "assessed_value": 1170100,
+    "oid": "QTAwMDAwMkZOMQ==",
+    "yoy_1y_pct": -15.63
+  },
   "24633 56 AVE LANGLEY": {
     "assessed_value": 1520000,
     "oid": "QTAwMDBGNUZBSA==",
     "yoy_1y_pct": -3.92
+  },
+  "2474 E 5TH AVE VANCOUVER": {
+    "assessed_value": 1783600,
+    "oid": "QTAwMDAwMlZBSg==",
+    "yoy_1y_pct": -8.06
   },
   "24780 40 AVE LANGLEY": {
     "assessed_value": 1616000,
@@ -2495,11 +3580,37 @@
     "oid": "QTAwMDAzWEQwWA==",
     "yoy_1y_pct": -10.42
   },
+  "2503 1289 HORNBY ST VANCOUVER": {
+    "assessed_value": 594000,
+    "oid": "SjAwMDAwMUw3Qg==",
+    "yoy_1y_pct": -4.81
+  },
   "2504 823 CARNARVON ST NEW WESTMINSTER": {
     "assessed_value": 712000,
     "oid": "SjAwMDAwOUtBVQ==",
     "yoy_1y_pct": -11.88
   },
+  "2505 4988 BENNETT ST BURNABY": {
+    "assessed_value": 746000,
+    "oid": "SjAwMDAwRDhEOA==",
+    "yoy_1y_pct": -1.58
+  },
+  "2506 2133 DOUGLAS RD BURNABY": {
+    "assessed_value": 552000,
+    "oid": "RDAwMDBEODEwMw==",
+    "yoy_1y_pct": -8.0
+  },
+  "2510 928 BEATTY ST VANCOUVER": {
+    "assessed_value": 644000,
+    "oid": "RDAwMDAxNVFNVA==",
+    "yoy_1y_pct": -5.71
+  },
+  "2538 OLIVER CRES VANCOUVER": {
+    "assessed_value": 4246000,
+    "oid": "QTAwMDAwME4yQw==",
+    "yoy_1y_pct": -4.5
+  },
+  "2550 GARDEN DR VANCOUVER": {},
   "2550 RAVEN COURT COQUITLAM": {
     "assessed_value": 1130000,
     "oid": "QTAwMDAzWEhCTQ==",
@@ -2521,6 +3632,11 @@
     "oid": "QTAwMDBGNDFIVA==",
     "yoy_1y_pct": -15.64
   },
+  "26 6538 ELGIN AVE BURNABY": {
+    "assessed_value": 497000,
+    "oid": "RDAwMDA1VTJYRw==",
+    "yoy_1y_pct": -9.31
+  },
   "260 E 2ND AVE VANCOUVER": {
     "assessed_value": 665000,
     "oid": "RDAwMDBCRVJVRw==",
@@ -2531,28 +3647,74 @@
     "oid": "SjAwMDAwREFTWA==",
     "yoy_1y_pct": -10.61
   },
+  "2603 1011 W CORDOVA ST VANCOUVER": {
+    "assessed_value": 3656000,
+    "oid": "RDAwMDBCUjRMVw==",
+    "yoy_1y_pct": -9.24
+  },
+  "2603 1288 W GEORGIA ST VANCOUVER": {
+    "assessed_value": 589000,
+    "oid": "QTAwMDAwM1E5Uw==",
+    "yoy_1y_pct": -7.68
+  },
   "2603 20065 85 AVE LANGLEY": {
     "assessed_value": 1430000,
     "oid": "SjAwMDAwQllNMA==",
     "yoy_1y_pct": -7.92
+  },
+  "2603 58 KEEFER PL VANCOUVER": {
+    "assessed_value": 809000,
+    "oid": "RDAwMDAzUVpQUg==",
+    "yoy_1y_pct": -4.49
   },
   "2607 7090 EDMONDS ST BURNABY": {
     "assessed_value": 676000,
     "oid": "RDAwMDBGS0pDQg==",
     "yoy_1y_pct": -8.15
   },
+  "2608 3833 EVERGREEN PL BURNABY": {
+    "assessed_value": 494000,
+    "oid": "SjAwMDAwNkdTRA==",
+    "yoy_1y_pct": -12.57
+  },
+  "2611 939 EXPO BLVD VANCOUVER": {
+    "assessed_value": 627000,
+    "oid": "RDAwMDAxNVJQSg==",
+    "yoy_1y_pct": -6.28
+  },
   "2617 CHAIRLIFT RD WEST VANCOUVER": {
     "assessed_value": 2648000,
     "oid": "QTAwMDAyOURRQg==",
     "yoy_1y_pct": -7.41
   },
+  "2619 MCGILL ST VANCOUVER": {
+    "assessed_value": 1349000,
+    "oid": "SjAwMDAwRjhCTA==",
+    "yoy_1y_pct": null
+  },
   "262 SALTER ST NEW WESTMINSTER": {},
+  "2629 E 2ND AVE VANCOUVER": {},
+  "2634 HEMLOCK ST VANCOUVER": {
+    "assessed_value": 1093000,
+    "oid": "QTAwMDAwMTI0Sw==",
+    "yoy_1y_pct": -11.14
+  },
   "2645 ROSEBERY AVE WEST VANCOUVER": {
     "assessed_value": 4623000,
     "oid": "QTAwMDAyOTU5Mg==",
     "yoy_1y_pct": -8.92
   },
   "26490 28B AVE LANGLEY": {},
+  "2655 W 37TH AVE VANCOUVER": {
+    "assessed_value": 5048000,
+    "oid": "QTAwMDAwMFI3Mw==",
+    "yoy_1y_pct": -6.4
+  },
+  "2665 WARD ST VANCOUVER": {
+    "assessed_value": 1308600,
+    "oid": "QTAwMDAwMzc0SA==",
+    "yoy_1y_pct": -11.95
+  },
   "26688 29 AVE LANGLEY": {},
   "2669 VANNESS AVE VANCOUVER": {
     "assessed_value": 2752000,
@@ -2563,6 +3725,11 @@
     "assessed_value": 1442100,
     "oid": "QTAwMDAwMlFLNw==",
     "yoy_1y_pct": -5.26
+  },
+  "2679 CHARLES ST VANCOUVER": {
+    "assessed_value": 1352000,
+    "oid": "QTAwMDAwMlRBMA==",
+    "yoy_1y_pct": -11.81
   },
   "27 19452 FRASER WAY PITT MEADOWS": {
     "assessed_value": 1197000,
@@ -2584,10 +3751,50 @@
     "oid": "RDAwMDFKTVNMNg==",
     "yoy_1y_pct": -7.91
   },
+  "2702 1788 GILMORE AVE BURNABY": {
+    "assessed_value": 798000,
+    "oid": "RDAwMDFKTE0zTQ==",
+    "yoy_1y_pct": -3.27
+  },
+  "2702 5380 OBEN ST VANCOUVER": {
+    "assessed_value": 573000,
+    "oid": "RDAwMDAxWEU2MQ==",
+    "yoy_1y_pct": -7.73
+  },
+  "2703 565 SMITHE ST VANCOUVER": {
+    "assessed_value": 1238000,
+    "oid": "RDAwMDBCMEcyUw==",
+    "yoy_1y_pct": -2.13
+  },
+  "2705 63 KEEFER PL VANCOUVER": {
+    "assessed_value": 800000,
+    "oid": "QTAwMDAwM05XMA==",
+    "yoy_1y_pct": -6.32
+  },
+  "2707 1308 HORNBY ST VANCOUVER": {
+    "assessed_value": 785000,
+    "oid": "RDAwMDBRMjI4Sg==",
+    "yoy_1y_pct": -6.66
+  },
+  "2709 501 PACIFIC ST VANCOUVER": {
+    "assessed_value": 652000,
+    "oid": "QTAwMDAwNDQ5UQ==",
+    "yoy_1y_pct": -5.23
+  },
+  "2710 2108 GILMORE AVE BURNABY": {
+    "assessed_value": 660000,
+    "oid": "SjAwMDAwQzJCQg==",
+    "yoy_1y_pct": -9.09
+  },
   "2715 COAST MERIDIAN RD PORT COQUITLAM": {
     "assessed_value": 900800,
     "oid": "QTAwMDAzVjc0Qg==",
     "yoy_1y_pct": -8.71
+  },
+  "2717 89 NELSON ST VANCOUVER": {
+    "assessed_value": 1653000,
+    "oid": "RDAwMDFLQlJIRA==",
+    "yoy_1y_pct": -0.36
   },
   "2728 NOEL DR BURNABY": {
     "assessed_value": 1539300,
@@ -2599,20 +3806,82 @@
     "oid": "SjAwMDAwRzVEUg==",
     "yoy_1y_pct": null
   },
+  "2737 GRANT ST VANCOUVER": {},
+  "2743 MCGILL ST VANCOUVER": {
+    "assessed_value": 1376000,
+    "oid": "SjAwMDAwREsyMA==",
+    "yoy_1y_pct": -7.15
+  },
   "27601 104 AVE MAPLE RIDGE": {
     "assessed_value": 1140000,
     "oid": "QTAwMDBGNVQ4Sg==",
     "yoy_1y_pct": -11.15
+  },
+  "2790 CAMBRIDGE ST VANCOUVER": {
+    "assessed_value": 1406000,
+    "oid": "SjAwMDAwRjhLMQ==",
+    "yoy_1y_pct": null
+  },
+  "2793 ALAMEIN AVE VANCOUVER": {
+    "assessed_value": 2400000,
+    "oid": "RDAwMDFQVVNWQQ==",
+    "yoy_1y_pct": -8.19
+  },
+  "28 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 2424600,
+    "oid": "QTAwMDAwMUEwMQ==",
+    "yoy_1y_pct": 1.25
+  },
+  "2801 1008 CAMBIE ST VANCOUVER": {
+    "assessed_value": 623000,
+    "oid": "QTAwMDAwNDhCTg==",
+    "yoy_1y_pct": -4.45
   },
   "2801 1155 THE HIGH ST COQUITLAM": {
     "assessed_value": 613000,
     "oid": "RDAwMDBGTDIwSg==",
     "yoy_1y_pct": -8.51
   },
+  "2803 108 W CORDOVA ST VANCOUVER": {
+    "assessed_value": 551000,
+    "oid": "RDAwMDBCRU5IUw==",
+    "yoy_1y_pct": -6.29
+  },
+  "2803 1515 ALBERNI ST VANCOUVER": {},
+  "2803 9888 CAMERON ST BURNABY": {
+    "assessed_value": 506000,
+    "oid": "RDAwMDBBRFoxTA==",
+    "yoy_1y_pct": -9.16
+  },
+  "2803 ADANAC ST VANCOUVER": {
+    "assessed_value": 2403000,
+    "oid": "SjAwMDAwRDhSUw==",
+    "yoy_1y_pct": 62.1
+  },
+  "2804 6537 TELFORD AVE BURNABY": {
+    "assessed_value": 945000,
+    "oid": "SjAwMDAwQUdFTQ==",
+    "yoy_1y_pct": -10.51
+  },
   "2805 2133 DOUGLAS RD BURNABY": {
     "assessed_value": 651000,
     "oid": "RDAwMDBEODEyOA==",
     "yoy_1y_pct": -7.79
+  },
+  "2807 8189 CAMBIE ST VANCOUVER": {
+    "assessed_value": 800000,
+    "oid": "RDAwMDFDNVhRRA==",
+    "yoy_1y_pct": -9.3
+  },
+  "2808 33 SMITHE ST VANCOUVER": {
+    "assessed_value": 703000,
+    "oid": "RDAwMDA2RVc0Vg==",
+    "yoy_1y_pct": -6.27
+  },
+  "2808 4880 BENNETT ST BURNABY": {
+    "assessed_value": 712000,
+    "oid": "RDAwMDBIUjVHUA==",
+    "yoy_1y_pct": -9.87
   },
   "2809 9868 CAMERON ST BURNABY": {
     "assessed_value": 499000,
@@ -2624,10 +3893,35 @@
     "oid": "RDAwMDFKVTFTUA==",
     "yoy_1y_pct": -18.13
   },
+  "2814 89 NELSON ST VANCOUVER": {
+    "assessed_value": 1012000,
+    "oid": "RDAwMDFLQlJLUQ==",
+    "yoy_1y_pct": 0.7
+  },
   "2820 FRASER ST VANCOUVER": {
     "assessed_value": 1597000,
     "oid": "QTAwMDAwMUwyUQ==",
     "yoy_1y_pct": -8.11
+  },
+  "2822 BOUNDARY RD BURNABY": {
+    "assessed_value": 1248000,
+    "oid": "QTAwMDAzV001Ug==",
+    "yoy_1y_pct": -3.85
+  },
+  "2824 W 14TH AVE VANCOUVER": {
+    "assessed_value": 2282200,
+    "oid": "QTAwMDAwMEVaMA==",
+    "yoy_1y_pct": -4.92
+  },
+  "2851 W 38TH AVE VANCOUVER": {
+    "assessed_value": 4050000,
+    "oid": "RDAwMDA1SFpRSg==",
+    "yoy_1y_pct": -8.18
+  },
+  "2860 TURNER ST VANCOUVER": {
+    "assessed_value": 1323700,
+    "oid": "QTAwMDAwMlJSMQ==",
+    "yoy_1y_pct": -12.2
   },
   "2883 WOODLAND DR LANGLEY": {
     "assessed_value": 1002000,
@@ -2639,20 +3933,65 @@
     "oid": "RDAwMDBGMzQ2Vw==",
     "yoy_1y_pct": -9.08
   },
+  "2896 W 38TH AVE VANCOUVER": {
+    "assessed_value": 3217000,
+    "oid": "QTAwMDAwMFJDUA==",
+    "yoy_1y_pct": -10.49
+  },
   "29 5221 OAKMOUNT CRES BURNABY": {
     "assessed_value": 1243000,
     "oid": "QTAwMDAzVzZFWQ==",
     "yoy_1y_pct": -10.51
+  },
+  "2903 1277 HORNBY ST VANCOUVER": {
+    "assessed_value": 813000,
+    "oid": "SjAwMDAwRkU2RA==",
+    "yoy_1y_pct": null
+  },
+  "2903 193 AQUARIUS MEWS VANCOUVER": {
+    "assessed_value": 799000,
+    "oid": "QTAwMDAwNDlRUg==",
+    "yoy_1y_pct": -4.65
+  },
+  "2906 193 AQUARIUS MEWS VANCOUVER": {
+    "assessed_value": 816000,
+    "oid": "QTAwMDAwNDlRVA==",
+    "yoy_1y_pct": -4.56
+  },
+  "2907 W 16TH AVE VANCOUVER": {
+    "assessed_value": 1951200,
+    "oid": "QTAwMDAwMEZQUA==",
+    "yoy_1y_pct": -4.88
   },
   "2909 176 ST SURREY": {
     "assessed_value": 1398891,
     "oid": "QTAwMDA3OERUNw==",
     "yoy_1y_pct": -82.83
   },
+  "2911 1289 HORNBY ST VANCOUVER": {
+    "assessed_value": 1246000,
+    "oid": "SjAwMDAwMUtOTg==",
+    "yoy_1y_pct": -3.41
+  },
+  "2918 89 NELSON ST VANCOUVER": {
+    "assessed_value": 1207000,
+    "oid": "RDAwMDFLQlJQRg==",
+    "yoy_1y_pct": 0.25
+  },
+  "2923 W 32ND AVE VANCOUVER": {
+    "assessed_value": 2867000,
+    "oid": "QTAwMDAwMFAyVw==",
+    "yoy_1y_pct": -15.65
+  },
   "2940 DRESDEN WAY NORTH VANCOUVER": {
     "assessed_value": 2163000,
     "oid": "QTAwMDAyOEtHWg==",
     "yoy_1y_pct": -6.36
+  },
+  "2944 E 4TH AVE VANCOUVER": {
+    "assessed_value": 1581700,
+    "oid": "QTAwMDAwMlY2Vw==",
+    "yoy_1y_pct": -8.02
   },
   "295 BAYVIEW RD LIONS BAY": {
     "assessed_value": 1603400,
@@ -2664,20 +4003,46 @@
     "oid": "QTAwMDAyOTVKRA==",
     "yoy_1y_pct": -6.37
   },
+  "2961 E 3RD AVE VANCOUVER": {
+    "assessed_value": 1533500,
+    "oid": "QTAwMDAwMlVZUQ==",
+    "yoy_1y_pct": -8.04
+  },
+  "2965 E 8TH AVE VANCOUVER": {
+    "assessed_value": 1857100,
+    "oid": "QTAwMDAwMlcxWg==",
+    "yoy_1y_pct": -8.07
+  },
   "2980 CLIFFROSE CRES COQUITLAM": {
     "assessed_value": 1715000,
     "oid": "QTAwMDAzWFpSMw==",
     "yoy_1y_pct": -11.78
+  },
+  "2996 VENABLES ST VANCOUVER": {
+    "assessed_value": 2671000,
+    "oid": "QTAwMDAwMlNKVA==",
+    "yoy_1y_pct": 49.9
+  },
+  "3 1845 E 51ST AVE VANCOUVER": {
+    "assessed_value": 1196000,
+    "oid": "SjAwMDAwRjlQVA==",
+    "yoy_1y_pct": null
   },
   "3 22306 50 AVE LANGLEY": {
     "assessed_value": 1236000,
     "oid": "SjAwMDAwMUVONA==",
     "yoy_1y_pct": -9.05
   },
+  "3 2333 E 54TH AVE VANCOUVER": {},
   "3 2588 152 ST SURREY": {
     "assessed_value": 984000,
     "oid": "QTAwMDA3NlhaSg==",
     "yoy_1y_pct": -8.04
+  },
+  "3 2995 ADANAC ST VANCOUVER": {
+    "assessed_value": 1300000,
+    "oid": "SjAwMDAwRjlMOQ==",
+    "yoy_1y_pct": null
   },
   "3 3028 W 38TH AVE VANCOUVER": {
     "assessed_value": 2220000,
@@ -2688,6 +4053,16 @@
     "assessed_value": 1032000,
     "oid": "SjAwMDAwREpQVg==",
     "yoy_1y_pct": -3.55
+  },
+  "3 676 E 22ND AVE VANCOUVER": {
+    "assessed_value": 1556000,
+    "oid": "SjAwMDAwRjU4Vg==",
+    "yoy_1y_pct": null
+  },
+  "3 7609 COLDICUTT ST BURNABY": {
+    "assessed_value": 1405000,
+    "oid": "SjAwMDAwRlo5TA==",
+    "yoy_1y_pct": null
   },
   "3 7716 207 ST LANGLEY": {
     "assessed_value": 794000,
@@ -2709,10 +4084,25 @@
     "oid": "QTAwMDAyODkyNw==",
     "yoy_1y_pct": -5.46
   },
+  "3001 1283 HOWE ST VANCOUVER": {
+    "assessed_value": 556000,
+    "oid": "RDAwMDFKTjBOUQ==",
+    "yoy_1y_pct": -7.33
+  },
+  "3005 1408 STRATHMORE MEWS VANCOUVER": {
+    "assessed_value": 649000,
+    "oid": "QTAwMDAwNENBOQ==",
+    "yoy_1y_pct": -4.28
+  },
   "3006 567 CLARKE RD COQUITLAM": {
     "assessed_value": 779000,
     "oid": "RDAwMDFVTE5RWg==",
     "yoy_1y_pct": -10.56
+  },
+  "3006 6080 MCKAY AVE BURNABY": {
+    "assessed_value": 554000,
+    "oid": "RDAwMDFTVTczVw==",
+    "yoy_1y_pct": -6.58
   },
   "3006 6463 SILVER AVE BURNABY": {
     "assessed_value": 652000,
@@ -2723,6 +4113,11 @@
     "assessed_value": 1489000,
     "oid": "QTAwMDAzWFdQOA==",
     "yoy_1y_pct": -7.74
+  },
+  "3009 6588 NELSON AVE BURNABY": {
+    "assessed_value": 745000,
+    "oid": "RDAwMDBWQVdBSw==",
+    "yoy_1y_pct": -9.15
   },
   "301 110 E 17TH ST NORTH VANCOUVER": {
     "assessed_value": 676000,
@@ -2754,6 +4149,21 @@
     "oid": "QTAwMDAwMzg4Sw==",
     "yoy_1y_pct": -8.69
   },
+  "301 5723 COLLINGWOOD ST VANCOUVER": {
+    "assessed_value": 722000,
+    "oid": "QTAwMDAwMEtVRQ==",
+    "yoy_1y_pct": -6.96
+  },
+  "301 8486 OAK ST VANCOUVER": {
+    "assessed_value": 1425000,
+    "oid": "SjAwMDAwRjdEUQ==",
+    "yoy_1y_pct": null
+  },
+  "301 8989 HUDSON ST VANCOUVER": {
+    "assessed_value": 634000,
+    "oid": "QTAwMDAwMUc3SA==",
+    "yoy_1y_pct": -2.31
+  },
   "3011 184 ST SURREY": {
     "assessed_value": 2376700,
     "oid": "QTAwMDA3OERVMg==",
@@ -2779,6 +4189,11 @@
     "oid": "QTAwMDA3NUtQTA==",
     "yoy_1y_pct": -13.62
   },
+  "302 1777 BAYSHORE DR VANCOUVER": {
+    "assessed_value": 2788000,
+    "oid": "QTAwMDAwM1pLSg==",
+    "yoy_1y_pct": 0.87
+  },
   "302 19241 FORD RD PITT MEADOWS": {
     "assessed_value": 460000,
     "oid": "QTAwMDBGN0tXMw==",
@@ -2794,6 +4209,16 @@
     "oid": "QTAwMDAzVU5VOA==",
     "yoy_1y_pct": -9.07
   },
+  "302 5728 BERTON AVE VANCOUVER": {
+    "assessed_value": 1011000,
+    "oid": "RDAwMDBON0E1Rw==",
+    "yoy_1y_pct": -8.67
+  },
+  "302 5838 BERTON AVE VANCOUVER": {
+    "assessed_value": 1673000,
+    "oid": "RDAwMDBCNEU2OA==",
+    "yoy_1y_pct": -6.12
+  },
   "302 7651 ABERCROMBIE DR RICHMOND": {
     "assessed_value": 786000,
     "oid": "QTAwMDA1V1I0Uw==",
@@ -2803,6 +4228,11 @@
     "assessed_value": 557500,
     "oid": "QTAwMDA1V0dQOQ==",
     "yoy_1y_pct": -14.55
+  },
+  "3025 W 35TH AVE VANCOUVER": {
+    "assessed_value": 2848300,
+    "oid": "QTAwMDAwMFFQUg==",
+    "yoy_1y_pct": -11.22
   },
   "303 1127 BARCLAY ST VANCOUVER": {
     "assessed_value": 708000,
@@ -2830,6 +4260,11 @@
     "assessed_value": 714000,
     "oid": "RDAwMDA5TVoxVg==",
     "yoy_1y_pct": -3.51
+  },
+  "303 2438 HEATHER ST VANCOUVER": {
+    "assessed_value": 968000,
+    "oid": "QTAwMDAwMTBMMg==",
+    "yoy_1y_pct": -5.74
   },
   "303 2885 SPRUCE ST VANCOUVER": {
     "assessed_value": 507600,
@@ -2866,6 +4301,16 @@
     "oid": "QTAwMDA3ODNYQw==",
     "yoy_1y_pct": -8.1
   },
+  "303 950 CAMBIE ST VANCOUVER": {
+    "assessed_value": 758000,
+    "oid": "QTAwMDAwNDZBNw==",
+    "yoy_1y_pct": -1.69
+  },
+  "303 9658 UNIVERSITY CRES BURNABY": {
+    "assessed_value": 454000,
+    "oid": "SjAwMDAwRk1aVg==",
+    "yoy_1y_pct": null
+  },
   "304 1099 W 71ST AVE VANCOUVER": {
     "assessed_value": 553000,
     "oid": "QTAwMDAwMUdOSA==",
@@ -2886,10 +4331,26 @@
     "oid": "SjAwMDAwRDFSMQ==",
     "yoy_1y_pct": 1.0
   },
+  "304 4963 CAMBIE ST VANCOUVER": {
+    "assessed_value": 677000,
+    "oid": "RDAwMDFLOVlRTA==",
+    "yoy_1y_pct": -5.05
+  },
+  "304 5255 KERSLAND DR VANCOUVER": {},
+  "304 5938 OLIVE AVE BURNABY": {
+    "assessed_value": 572000,
+    "oid": "SjAwMDAwRkhKRQ==",
+    "yoy_1y_pct": null
+  },
   "304 8717 160 ST SURREY": {
     "assessed_value": 510000,
     "oid": "RDAwMDA5UTNWSw==",
     "yoy_1y_pct": -11.3
+  },
+  "304 928 HOMER ST VANCOUVER": {
+    "assessed_value": 533000,
+    "oid": "RDAwMDAzNktDRA==",
+    "yoy_1y_pct": -5.5
   },
   "304 9847 MANCHESTER DR BURNABY": {
     "assessed_value": 365000,
@@ -2922,10 +4383,25 @@
     "oid": "QTAwMDAzVUxINQ==",
     "yoy_1y_pct": -14.04
   },
+  "305 650 MOBERLY RD VANCOUVER": {
+    "assessed_value": 1014900,
+    "oid": "QTAwMDAwMFhGSA==",
+    "yoy_1y_pct": -11.82
+  },
   "305 830 E 7TH AVE VANCOUVER": {
     "assessed_value": 327300,
     "oid": "QTAwMDAwMVEwTQ==",
     "yoy_1y_pct": -9.71
+  },
+  "3053 HORLEY ST VANCOUVER": {
+    "assessed_value": 1209100,
+    "oid": "QTAwMDAwMzcwSg==",
+    "yoy_1y_pct": -11.94
+  },
+  "3054 CLARK DR VANCOUVER": {
+    "assessed_value": 2038000,
+    "oid": "QTAwMDAwMVROMg==",
+    "yoy_1y_pct": 28.66
   },
   "306 1045 HOWIE AVE COQUITLAM": {
     "assessed_value": 323100,
@@ -2947,10 +4423,31 @@
     "oid": "QTAwMDA3NUpVQg==",
     "yoy_1y_pct": -7.31
   },
+  "306 2729 KINGSWAY VANCOUVER": {},
+  "306 2983 W 4TH AVE VANCOUVER": {
+    "assessed_value": 651000,
+    "oid": "QTAwMDAwMDhNRQ==",
+    "yoy_1y_pct": -5.65
+  },
   "306 333 ST. DAVIDS AVE NORTH VANCOUVER": {
     "assessed_value": 821000,
     "oid": "SjAwMDAwREFKWQ==",
     "yoy_1y_pct": 4.06
+  },
+  "306 405 SKEENA ST VANCOUVER": {
+    "assessed_value": 597000,
+    "oid": "RDAwMDA5RkhNNg==",
+    "yoy_1y_pct": -5.39
+  },
+  "306 4570 HASTINGS ST BURNABY": {
+    "assessed_value": 727000,
+    "oid": "RDAwMDBGVFlHQg==",
+    "yoy_1y_pct": -4.34
+  },
+  "306 5000 IMPERIAL ST BURNABY": {
+    "assessed_value": 476000,
+    "oid": "RDAwMDBBRDlKUQ==",
+    "yoy_1y_pct": -11.19
   },
   "306 5025 SANDERS ST BURNABY": {
     "assessed_value": 546700,
@@ -2962,20 +4459,46 @@
     "oid": "RDAwMDBKUFFUOQ==",
     "yoy_1y_pct": -1.89
   },
+  "306 53 W HASTINGS ST VANCOUVER": {
+    "assessed_value": 466000,
+    "oid": "RDAwMDA5TUs1Rg==",
+    "yoy_1y_pct": -5.09
+  },
+  "306 6833 VILLAGE GRN BURNABY": {},
+  "306 8189 CAMBIE ST VANCOUVER": {
+    "assessed_value": 393000,
+    "oid": "RDAwMDFDNVJWRA==",
+    "yoy_1y_pct": -13.82
+  },
   "306 8880 NO. 1 RD RICHMOND": {
     "assessed_value": 482400,
     "oid": "QTAwMDA1WExaOQ==",
     "yoy_1y_pct": -8.17
+  },
+  "306 89 NELSON ST VANCOUVER": {
+    "assessed_value": 861000,
+    "oid": "RDAwMDFLQlBHSA==",
+    "yoy_1y_pct": 2.5
   },
   "307 11671 FRASER ST MAPLE RIDGE": {
     "assessed_value": 323300,
     "oid": "QTAwMDBGNVpaUQ==",
     "yoy_1y_pct": -11.81
   },
+  "307 1351 CONTINENTAL ST VANCOUVER": {
+    "assessed_value": 900000,
+    "oid": "RDAwMDBORDA3QQ==",
+    "yoy_1y_pct": -5.26
+  },
   "307 1685 152A ST SURREY": {
     "assessed_value": 453000,
     "oid": "QTAwMDA3Nk5HNg==",
     "yoy_1y_pct": -8.48
+  },
+  "307 1723 ALBERNI ST VANCOUVER": {
+    "assessed_value": 759000,
+    "oid": "QTAwMDAwM1NKWQ==",
+    "yoy_1y_pct": -2.69
   },
   "307 19241 FORD RD PITT MEADOWS": {
     "assessed_value": 460000,
@@ -2987,10 +4510,20 @@
     "oid": "QTAwMDAwMU5WSg==",
     "yoy_1y_pct": -7.43
   },
+  "307 2680 ARBUTUS ST VANCOUVER": {
+    "assessed_value": 842000,
+    "oid": "QTAwMDAwMEQ3VQ==",
+    "yoy_1y_pct": 0.12
+  },
   "307 285 ROSS DR NEW WESTMINSTER": {
     "assessed_value": 541000,
     "oid": "RDAwMDA1OFRQWg==",
     "yoy_1y_pct": -17.02
+  },
+  "307 9857 MANCHESTER DR BURNABY": {
+    "assessed_value": 406500,
+    "oid": "QTAwMDAzVzJESw==",
+    "yoy_1y_pct": -6.85
   },
   "308 1539 MAPLE ST WHITE ROCK": {},
   "308 159 W 2ND AVE VANCOUVER": {
@@ -3008,15 +4541,40 @@
     "oid": "QTAwMDAzVVk2TQ==",
     "yoy_1y_pct": -9.41
   },
+  "308 4988 BENNETT ST BURNABY": {
+    "assessed_value": 817000,
+    "oid": "SjAwMDAwRDhKMg==",
+    "yoy_1y_pct": -2.27
+  },
+  "3081 W 3RD AVE VANCOUVER": {
+    "assessed_value": 2789000,
+    "oid": "QTAwMDAwMDdMNw==",
+    "yoy_1y_pct": -0.2
+  },
   "3085 E 18TH AVE VANCOUVER": {
     "assessed_value": 2170000,
     "oid": "QTAwMDAwMllGUw==",
     "yoy_1y_pct": -8.01
   },
+  "309 1189 HOWE ST VANCOUVER": {
+    "assessed_value": 569000,
+    "oid": "QTAwMDAwNDFBUw==",
+    "yoy_1y_pct": -4.05
+  },
   "309 189 KEEFER ST VANCOUVER": {
     "assessed_value": 423000,
     "oid": "RDAwMDBUVkE1UQ==",
     "yoy_1y_pct": -2.76
+  },
+  "309 1981 MACDONALD ST VANCOUVER": {
+    "assessed_value": 897000,
+    "oid": "SjAwMDAwRTlCTg==",
+    "yoy_1y_pct": null
+  },
+  "309 3438 SAWMILL CRES VANCOUVER": {
+    "assessed_value": 937000,
+    "oid": "SjAwMDAwMlRBMw==",
+    "yoy_1y_pct": -6.3
   },
   "309 590 WHITING WAY COQUITLAM": {
     "assessed_value": 366200,
@@ -3028,6 +4586,11 @@
     "oid": "QTAwMDA1V01XNQ==",
     "yoy_1y_pct": -12.22
   },
+  "309 9688 UNIVERSITY CRES BURNABY": {
+    "assessed_value": 456000,
+    "oid": "SjAwMDAwRk1WOA==",
+    "yoy_1y_pct": null
+  },
   "31 15550 89 AVE SURREY": {
     "assessed_value": 659100,
     "oid": "QTAwMDA3OEJBVw==",
@@ -3037,6 +4600,16 @@
     "assessed_value": 1035000,
     "oid": "RDAwMDBWMjcxUA==",
     "yoy_1y_pct": -6.25
+  },
+  "310 1155 SEYMOUR ST VANCOUVER": {
+    "assessed_value": 869000,
+    "oid": "RDAwMDAxMFBMSg==",
+    "yoy_1y_pct": -4.4
+  },
+  "310 123 W 1ST AVE VANCOUVER": {
+    "assessed_value": 804000,
+    "oid": "RDAwMDBDVDQ2Qg==",
+    "yoy_1y_pct": -4.85
   },
   "310 12739 72ND AVE SURREY": {},
   "310 3699 SEXSMITH RD RICHMOND": {
@@ -3054,6 +4627,11 @@
     "oid": "SjAwMDAwREFaMQ==",
     "yoy_1y_pct": -10.73
   },
+  "3105 3888 EVERGREEN PL BURNABY": {
+    "assessed_value": 714000,
+    "oid": "SjAwMDAwNkJYSw==",
+    "yoy_1y_pct": -11.3
+  },
   "3108 1283 HOWE ST VANCOUVER": {
     "assessed_value": 799000,
     "oid": "RDAwMDFKTjBRQQ==",
@@ -3069,7 +4647,27 @@
     "oid": "QTAwMDA3N05HOQ==",
     "yoy_1y_pct": -12.78
   },
+  "311 4570 HASTINGS ST BURNABY": {
+    "assessed_value": 1017000,
+    "oid": "RDAwMDBGVFlHTg==",
+    "yoy_1y_pct": -4.86
+  },
+  "311 555 ABBOTT ST VANCOUVER": {
+    "assessed_value": 840000,
+    "oid": "QTAwMDAwM0w5VA==",
+    "yoy_1y_pct": 2.44
+  },
+  "3110 4880 LOUGHEED HWY BURNABY": {
+    "assessed_value": 560000,
+    "oid": "SjAwMDAwOVhLOQ==",
+    "yoy_1y_pct": -6.67
+  },
   "3112 271 ST LANGLEY": {},
+  "312 1082 SEYMOUR ST VANCOUVER": {
+    "assessed_value": 446000,
+    "oid": "RDAwMDAyQktESA==",
+    "yoy_1y_pct": -6.11
+  },
   "312 14945 100 AVE SURREY": {
     "assessed_value": 315600,
     "oid": "QTAwMDA3NVlRQw==",
@@ -3080,10 +4678,20 @@
     "oid": "QTAwMDAzVU5FVQ==",
     "yoy_1y_pct": -12.82
   },
+  "313 2025 W 2ND AVE VANCOUVER": {
+    "assessed_value": 584000,
+    "oid": "QTAwMDAwMDdCTg==",
+    "yoy_1y_pct": -3.26
+  },
   "313 3107 WINDSOR GATE COQUITLAM": {
     "assessed_value": 611000,
     "oid": "RDAwMDBUUVkxQQ==",
     "yoy_1y_pct": -11.83
+  },
+  "313 630 E BROADWAY VANCOUVER": {
+    "assessed_value": 463000,
+    "oid": "RDAwMDFFWkM4NQ==",
+    "yoy_1y_pct": -9.39
   },
   "313 674 LEG IN BOOT SQUARE VANCOUVER": {},
   "314 18 SMOKEY SMITH PL NEW WESTMINSTER": {
@@ -3096,10 +4704,30 @@
     "oid": "RDAwMDBDVkJOMg==",
     "yoy_1y_pct": -15.33
   },
+  "315 1510 NELSON ST VANCOUVER": {
+    "assessed_value": 626700,
+    "oid": "QTAwMDAwM1ZNMQ==",
+    "yoy_1y_pct": -2.93
+  },
+  "315 1869 SPYGLASS PL VANCOUVER": {
+    "assessed_value": 1179000,
+    "oid": "QTAwMDAwMFZYMA==",
+    "yoy_1y_pct": -5.45
+  },
+  "315 2768 CRANBERRY DR VANCOUVER": {
+    "assessed_value": 646000,
+    "oid": "QTAwMDAwMERZMg==",
+    "yoy_1y_pct": 0.47
+  },
   "316 1166 54A ST DELTA": {
     "assessed_value": 638000,
     "oid": "RDAwMDBYWU1CVw==",
     "yoy_1y_pct": -12.96
+  },
+  "316 2025 W 2ND AVE VANCOUVER": {
+    "assessed_value": 581000,
+    "oid": "QTAwMDAwMDdCUg==",
+    "yoy_1y_pct": -3.94
   },
   "316 723 GROVER AVE COQUITLAM": {
     "assessed_value": 705000,
@@ -3122,10 +4750,25 @@
     "oid": "SjAwMDAwQzVRMA==",
     "yoy_1y_pct": -11.4
   },
+  "3170 PRINCE EDWARD ST VANCOUVER": {
+    "assessed_value": 941000,
+    "oid": "RDAwMDBHR1NZWg==",
+    "yoy_1y_pct": -3.68
+  },
+  "3174 W 10TH AVE VANCOUVER": {
+    "assessed_value": 2124400,
+    "oid": "QTAwMDAwMERGTQ==",
+    "yoy_1y_pct": -9.77
+  },
   "3177 TOBA DR COQUITLAM": {
     "assessed_value": 1157000,
     "oid": "QTAwMDAzWFY2Nw==",
     "yoy_1y_pct": -10.45
+  },
+  "3178 W 23RD AVE VANCOUVER": {
+    "assessed_value": 5030000,
+    "oid": "QTAwMDAwMEhMUQ==",
+    "yoy_1y_pct": -7.04
   },
   "318 13968 LAUREL DR SURREY": {
     "assessed_value": 491000,
@@ -3136,6 +4779,16 @@
     "assessed_value": 635000,
     "oid": "RDAwMDAyODBKQw==",
     "yoy_1y_pct": -9.8
+  },
+  "3180 GRAVELEY ST VANCOUVER": {
+    "assessed_value": 1769000,
+    "oid": "RDAwMDFWU01RVw==",
+    "yoy_1y_pct": -3.12
+  },
+  "319 1133 HOMER ST VANCOUVER": {
+    "assessed_value": 598000,
+    "oid": "RDAwMDA2NFREMQ==",
+    "yoy_1y_pct": -11.8
   },
   "319 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 1410000,
@@ -3152,6 +4805,16 @@
     "oid": "QTAwMDAzWFcxRQ==",
     "yoy_1y_pct": -6.55
   },
+  "3201 1482 ROBSON ST VANCOUVER": {
+    "assessed_value": 7836000,
+    "oid": "SjAwMDAwQlNFRQ==",
+    "yoy_1y_pct": -13.0
+  },
+  "3202 488 SW MARINE DR VANCOUVER": {
+    "assessed_value": 652000,
+    "oid": "RDAwMDBXMk5TQg==",
+    "yoy_1y_pct": -9.07
+  },
   "3203 4458 BERESFORD ST BURNABY": {
     "assessed_value": 782000,
     "oid": "RDAwMDFVWDZYMQ==",
@@ -3161,6 +4824,11 @@
     "assessed_value": 1072000,
     "oid": "RDAwMDBBSjZYVg==",
     "yoy_1y_pct": -5.63
+  },
+  "3212 W 6TH AVE VANCOUVER": {
+    "assessed_value": 1977200,
+    "oid": "QTAwMDAwMEE1UA==",
+    "yoy_1y_pct": -12.32
   },
   "3219 FOX ST PORT COQUITLAM": {
     "assessed_value": 985000,
@@ -3187,7 +4855,17 @@
     "oid": "RDAwMDFEVzE5Mg==",
     "yoy_1y_pct": -12.68
   },
+  "3269 W 10TH AVE VANCOUVER": {
+    "assessed_value": 1736000,
+    "oid": "QTAwMDAwMERFWQ==",
+    "yoy_1y_pct": -10.1
+  },
   "327 6505 3 AVE TSAWWASSEN": {},
+  "3288 W 32ND AVE VANCOUVER": {
+    "assessed_value": 2436000,
+    "oid": "RDAwMDBHOVNCVg==",
+    "yoy_1y_pct": -12.66
+  },
   "329 12248 224 ST MAPLE RIDGE": {
     "assessed_value": 392000,
     "oid": "RDAwMDA1M1pQQw==",
@@ -3202,6 +4880,11 @@
     "assessed_value": 1303000,
     "oid": "RDAwMDBCR1Y4Mw==",
     "yoy_1y_pct": -5.92
+  },
+  "3304 1200 W GEORGIA ST VANCOUVER": {
+    "assessed_value": 599000,
+    "oid": "QTAwMDAwM1FIWA==",
+    "yoy_1y_pct": -7.28
   },
   "3315 PLATEAU BLVD COQUITLAM": {
     "assessed_value": 1465000,
@@ -3228,10 +4911,36 @@
     "oid": "QTAwMDBGNjZOTg==",
     "yoy_1y_pct": -7.9
   },
+  "3409 4720 LOUGHEED HWY BURNABY": {
+    "assessed_value": 550000,
+    "oid": "SjAwMDAwMkhLRg==",
+    "yoy_1y_pct": -3.17
+  },
+  "3420 KNIGHT ST VANCOUVER": {
+    "assessed_value": 1345000,
+    "oid": "SjAwMDAwRjM0Wg==",
+    "yoy_1y_pct": null
+  },
+  "3422 3424 W 2ND AVE VANCOUVER": {},
+  "3430 KNIGHT ST VANCOUVER": {
+    "assessed_value": 1165000,
+    "oid": "SjAwMDAwRjM1MA==",
+    "yoy_1y_pct": null
+  },
   "3431 FLINT ST PORT COQUITLAM": {
     "assessed_value": 1818000,
     "oid": "QTAwMDAzVjVINw==",
     "yoy_1y_pct": 37.89
+  },
+  "3441 W 35TH AVE VANCOUVER": {
+    "assessed_value": 3108700,
+    "oid": "QTAwMDAwMEs2Mw==",
+    "yoy_1y_pct": -8.75
+  },
+  "3469 W 8TH AVE VANCOUVER": {
+    "assessed_value": 1974300,
+    "oid": "QTAwMDAwMEI3TA==",
+    "yoy_1y_pct": -12.23
   },
   "35 1190 FALCON DR COQUITLAM": {
     "assessed_value": 714900,
@@ -3249,10 +4958,30 @@
     "oid": "SjAwMDAwRTdESg==",
     "yoy_1y_pct": null
   },
+  "3503 4688 KINGSWAY BURNABY": {
+    "assessed_value": 928000,
+    "oid": "RDAwMDBXOENWSw==",
+    "yoy_1y_pct": -10.25
+  },
+  "3504 3888 EVERGREEN PL BURNABY": {
+    "assessed_value": 826000,
+    "oid": "SjAwMDAwNkJRNg==",
+    "yoy_1y_pct": -11.75
+  },
   "3519 MATHERS AVE WEST VANCOUVER": {
     "assessed_value": 3333200,
     "oid": "QTAwMDAyOTYyOA==",
     "yoy_1y_pct": -11.8
+  },
+  "3536 W 21ST AVE VANCOUVER": {
+    "assessed_value": 4334000,
+    "oid": "QTAwMDAwMEg3Qw==",
+    "yoy_1y_pct": -9.78
+  },
+  "3538 CYPRESS ST VANCOUVER": {
+    "assessed_value": 7616000,
+    "oid": "QTAwMDAwMTYyNg==",
+    "yoy_1y_pct": -11.27
   },
   "358 W 16TH ST NORTH VANCOUVER": {
     "assessed_value": 1643300,
@@ -3279,15 +5008,65 @@
     "oid": "QTAwMDAzWTVIVA==",
     "yoy_1y_pct": -7.84
   },
+  "3627 W 7TH AVE VANCOUVER": {
+    "assessed_value": 1982100,
+    "oid": "QTAwMDAwMEFONA==",
+    "yoy_1y_pct": -12.3
+  },
+  "3675 W 37TH AVE VANCOUVER": {
+    "assessed_value": 2901300,
+    "oid": "QTAwMDAwMEtEMQ==",
+    "yoy_1y_pct": -12.99
+  },
+  "3703 1151 W GEORGIA ST VANCOUVER": {
+    "assessed_value": 803000,
+    "oid": "RDAwMDExMEFNRQ==",
+    "yoy_1y_pct": -12.62
+  },
   "3703 2388 MADISON AVE BURNABY": {
     "assessed_value": 733000,
     "oid": "RDAwMDFORDNIQg==",
     "yoy_1y_pct": -8.83
   },
+  "3707 1111 ALBERNI ST VANCOUVER": {
+    "assessed_value": 1771000,
+    "oid": "RDAwMDA5RUxHQg==",
+    "yoy_1y_pct": -4.78
+  },
+  "3707 4508 HAZEL ST BURNABY": {
+    "assessed_value": 838000,
+    "oid": "RDAwMDBUTUtFNA==",
+    "yoy_1y_pct": -6.26
+  },
+  "3719 SELKIRK ST VANCOUVER": {
+    "assessed_value": 17115000,
+    "oid": "QTAwMDAwMTVMQg==",
+    "yoy_1y_pct": -4.29
+  },
   "3729 WELLINGTON ST PORT COQUITLAM": {
     "assessed_value": 1145000,
     "oid": "QTAwMDAzVkJLOA==",
     "yoy_1y_pct": -8.08
+  },
+  "3739 RUMBLE ST BURNABY": {
+    "assessed_value": 1439000,
+    "oid": "QTAwMDAzV0RMTA==",
+    "yoy_1y_pct": -7.93
+  },
+  "3741 W 37TH AVE VANCOUVER": {
+    "assessed_value": 4569000,
+    "oid": "QTAwMDAwMEtDUw==",
+    "yoy_1y_pct": -10.46
+  },
+  "3758 W 35TH AVE VANCOUVER": {
+    "assessed_value": 3044000,
+    "oid": "QTAwMDAwMEs0Uw==",
+    "yoy_1y_pct": -13.18
+  },
+  "3778 NITHSDALE ST BURNABY": {
+    "assessed_value": 1895000,
+    "oid": "QTAwMDAzVzFNQw==",
+    "yoy_1y_pct": -8.63
   },
   "3796 PRICE ST BURNABY": {
     "assessed_value": 1917000,
@@ -3304,15 +5083,55 @@
     "oid": "RDAwMDFKTE1GVA==",
     "yoy_1y_pct": -3.4
   },
+  "3805 4890 LOUGHEED HWY BURNABY": {
+    "assessed_value": 586000,
+    "oid": "SjAwMDAwOVhZMg==",
+    "yoy_1y_pct": -6.69
+  },
+  "3806 2388 MADISON AVE BURNABY": {
+    "assessed_value": 699000,
+    "oid": "RDAwMDFORDNKRQ==",
+    "yoy_1y_pct": -8.63
+  },
+  "3808 W 19TH AVE VANCOUVER": {
+    "assessed_value": 3775000,
+    "oid": "QTAwMDAwMEdVQQ==",
+    "yoy_1y_pct": -8.73
+  },
+  "3811 GARDEN GROVE DR BURNABY": {
+    "assessed_value": 926400,
+    "oid": "QTAwMDAzV1Q5RA==",
+    "yoy_1y_pct": -9.93
+  },
+  "3822 WELWYN ST VANCOUVER": {
+    "assessed_value": 1339000,
+    "oid": "RDAwMDAyVVA1Tg==",
+    "yoy_1y_pct": -11.15
+  },
+  "3826 GLENDALE ST VANCOUVER": {
+    "assessed_value": 1843700,
+    "oid": "QTAwMDAwMlhKNA==",
+    "yoy_1y_pct": -9.7
+  },
   "3831 MARINE DR BURNABY": {
     "assessed_value": 1395200,
     "oid": "QTAwMDAzV0ZKUQ==",
     "yoy_1y_pct": -9.2
   },
+  "3835 W 12TH AVE VANCOUVER": {
+    "assessed_value": 3570000,
+    "oid": "QTAwMDAwMDJOMw==",
+    "yoy_1y_pct": -9.98
+  },
   "3850 LILLOOET ST VANCOUVER": {
     "assessed_value": 1421600,
     "oid": "QTAwMDAwMlg2VA==",
     "yoy_1y_pct": -9.6
+  },
+  "3860 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 2903600,
+    "oid": "QTAwMDAwMEhUVA==",
+    "yoy_1y_pct": -6.47
   },
   "3888 W 15TH AVE VANCOUVER": {
     "assessed_value": 2400000,
@@ -3339,15 +5158,40 @@
     "oid": "RDAwMDA1Q1hNNQ==",
     "yoy_1y_pct": -7.73
   },
+  "3907 1033 NELSON ST VANCOUVER": {
+    "assessed_value": 944000,
+    "oid": "SjAwMDAwQzM1VA==",
+    "yoy_1y_pct": -27.66
+  },
   "3907 BAYRIDGE PL WEST VANCOUVER": {
     "assessed_value": 1888000,
     "oid": "QTAwMDAyOTJQSA==",
     "yoy_1y_pct": -6.44
   },
+  "3924 W 33RD AVE VANCOUVER": {
+    "assessed_value": 1900000,
+    "oid": "SjAwMDAwRzE1Mg==",
+    "yoy_1y_pct": null
+  },
+  "3937 OSLER ST VANCOUVER": {
+    "assessed_value": 8898000,
+    "oid": "QTAwMDAwMTVNTg==",
+    "yoy_1y_pct": -11.64
+  },
+  "3945 PARKER ST BURNABY": {
+    "assessed_value": 1989000,
+    "oid": "QTAwMDAzVlJKVQ==",
+    "yoy_1y_pct": -5.42
+  },
   "3980 BAYRIDGE AVE WEST VANCOUVER": {
     "assessed_value": 2105500,
     "oid": "QTAwMDAyOTJNOA==",
     "yoy_1y_pct": -6.82
+  },
+  "3993 W 10TH AVE VANCOUVER": {
+    "assessed_value": 2812000,
+    "oid": "QTAwMDAwMDFaOQ==",
+    "yoy_1y_pct": -7.0
   },
   "4 188 WOOD ST NEW WESTMINSTER": {
     "assessed_value": 922000,
@@ -3361,10 +5205,35 @@
     "oid": "RDAwMDA1VTJUOA==",
     "yoy_1y_pct": -7.65
   },
+  "40 7520 18TH ST BURNABY": {
+    "assessed_value": 670000,
+    "oid": "QTAwMDAzWDBDWQ==",
+    "yoy_1y_pct": -3.74
+  },
   "400 EIGHTH ST NEW WESTMINSTER": {
     "assessed_value": 898000,
     "oid": "RDAwMDEzMEM2Ng==",
     "yoy_1y_pct": -9.57
+  },
+  "4002 4900 LENNOX LANE BURNABY": {
+    "assessed_value": 559000,
+    "oid": "RDAwMDE0SFBVRg==",
+    "yoy_1y_pct": -10.42
+  },
+  "4006 2108 GILMORE AVE BURNABY": {
+    "assessed_value": 706000,
+    "oid": "SjAwMDAwQzJBUg==",
+    "yoy_1y_pct": -9.6
+  },
+  "4007 2008 ROSSER AVE BURNABY": {
+    "assessed_value": 1562000,
+    "oid": "RDAwMDBYNllCMw==",
+    "yoy_1y_pct": -3.7
+  },
+  "4009 UNION ST BURNABY": {
+    "assessed_value": 1763000,
+    "oid": "QTAwMDAzVlFMQQ==",
+    "yoy_1y_pct": -6.34
   },
   "401 2362 WHYTE AVE PORT COQUITLAM": {
     "assessed_value": 662000,
@@ -3376,10 +5245,25 @@
     "oid": "SjAwMDAwRDdMRg==",
     "yoy_1y_pct": -4.05
   },
+  "401 5051 IMPERIAL ST BURNABY": {
+    "assessed_value": 550000,
+    "oid": "RDAwMDFKVDlMSw==",
+    "yoy_1y_pct": -13.93
+  },
   "401 508 WATERS EDGE CRES WEST VANCOUVER": {
     "assessed_value": 2323000,
     "oid": "RDAwMDAzSDQ3MQ==",
     "yoy_1y_pct": -3.61
+  },
+  "401 7638 CAMBIE ST VANCOUVER": {
+    "assessed_value": 804000,
+    "oid": "SjAwMDAwMU5HNQ==",
+    "yoy_1y_pct": -13.36
+  },
+  "401 7655 EDMONDS ST BURNABY": {
+    "assessed_value": 476000,
+    "oid": "RDAwMDBCUURXWg==",
+    "yoy_1y_pct": -9.16
   },
   "401 8561 203A ST LANGLEY": {
     "assessed_value": 527000,
@@ -3390,6 +5274,11 @@
     "assessed_value": 691000,
     "oid": "RDAwMDFUNzJCMQ==",
     "yoy_1y_pct": 1.47
+  },
+  "401 988 RICHARDS ST VANCOUVER": {
+    "assessed_value": 1722000,
+    "oid": "RDAwMDAyQkpaUQ==",
+    "yoy_1y_pct": 2.5
   },
   "402 11 E ROYAL AVE NEW WESTMINSTER": {
     "assessed_value": 672000,
@@ -3406,6 +5295,11 @@
     "oid": "RDAwMDFVWUtVUg==",
     "yoy_1y_pct": -8.43
   },
+  "402 1788 ONTARIO ST VANCOUVER": {
+    "assessed_value": 829000,
+    "oid": "RDAwMDBZNFg1Sg==",
+    "yoy_1y_pct": -5.58
+  },
   "402 19677 MEADOW GARDENS WAY PITT MEADOWS": {
     "assessed_value": 612000,
     "oid": "RDAwMDA0RFBUQg==",
@@ -3415,6 +5309,11 @@
     "assessed_value": 590000,
     "oid": "QTAwMDAzVVo0Qg==",
     "yoy_1y_pct": -8.67
+  },
+  "402 489 W 26TH AVE VANCOUVER": {
+    "assessed_value": 1247000,
+    "oid": "RDAwMDFEWU1MMA==",
+    "yoy_1y_pct": -10.16
   },
   "402 55 TENTH ST NEW WESTMINSTER": {
     "assessed_value": 351800,
@@ -3441,11 +5340,41 @@
     "oid": "SjAwMDAwMVZCRg==",
     "yoy_1y_pct": -13.87
   },
+  "403 9339 UNIVERSITY CRES BURNABY": {
+    "assessed_value": 528000,
+    "oid": "QTAwMDAzWDRQUQ==",
+    "yoy_1y_pct": -14.56
+  },
+  "404 1216 HOMER ST VANCOUVER": {
+    "assessed_value": 462000,
+    "oid": "QTAwMDAwNDUzNQ==",
+    "yoy_1y_pct": -5.33
+  },
+  "404 1501 HOWE ST VANCOUVER": {
+    "assessed_value": 902000,
+    "oid": "QTAwMDAwNENTSg==",
+    "yoy_1y_pct": -12.68
+  },
   "404 16485 18 AVE SURREY": {},
+  "404 1723 FRANCES ST VANCOUVER": {
+    "assessed_value": 657000,
+    "oid": "QTAwMDAwMVgxTQ==",
+    "yoy_1y_pct": -5.74
+  },
   "404 4600 WESTWATER DR RICHMOND": {
     "assessed_value": 974000,
     "oid": "QTAwMDA1WEM4Mg==",
     "yoy_1y_pct": -7.5
+  },
+  "404 5051 IMPERIAL ST BURNABY": {
+    "assessed_value": 918000,
+    "oid": "RDAwMDFKVDlMWg==",
+    "yoy_1y_pct": -14.76
+  },
+  "404 6398 SILVER AVE BURNABY": {
+    "assessed_value": 573000,
+    "oid": "SjAwMDAwMVZHMg==",
+    "yoy_1y_pct": -13.44
   },
   "4043 ROSE CRES WEST VANCOUVER": {
     "assessed_value": 2079000,
@@ -3467,6 +5396,11 @@
     "oid": "SjAwMDAwRTk3OQ==",
     "yoy_1y_pct": null
   },
+  "405 3264 VANNESS AVE VANCOUVER": {
+    "assessed_value": 546000,
+    "oid": "SjAwMDAwQ1RUQQ==",
+    "yoy_1y_pct": -8.54
+  },
   "405 55 KLAHANIE DR PORT MOODY": {
     "assessed_value": 526000,
     "oid": "SjAwMDAwNlVRWA==",
@@ -3487,6 +5421,31 @@
     "oid": "SjAwMDAwRjk1Rw==",
     "yoy_1y_pct": null
   },
+  "406 3255 SMITH AVE BURNABY": {
+    "assessed_value": 557000,
+    "oid": "RDAwMDBHNlVGNg==",
+    "yoy_1y_pct": -8.39
+  },
+  "406 707 E 43RD AVE VANCOUVER": {
+    "assessed_value": 528000,
+    "oid": "RDAwMDBXMkdMNg==",
+    "yoy_1y_pct": -7.85
+  },
+  "4064 BURKE ST BURNABY": {
+    "assessed_value": 1561100,
+    "oid": "QTAwMDAzVzVYUw==",
+    "yoy_1y_pct": -12.35
+  },
+  "407 4550 FRASER ST VANCOUVER": {
+    "assessed_value": 879000,
+    "oid": "RDAwMDBFTFUxRQ==",
+    "yoy_1y_pct": 3.53
+  },
+  "407 7599 15TH ST BURNABY": {
+    "assessed_value": 634000,
+    "oid": "SjAwMDAwNkJKNw==",
+    "yoy_1y_pct": -8.65
+  },
   "409 1363 56 ST DELTA": {
     "assessed_value": 568000,
     "oid": "QTAwMDA1Vk5DRQ==",
@@ -3501,6 +5460,11 @@
     "assessed_value": 1995000,
     "oid": "RDAwMDFOVlA5RA==",
     "yoy_1y_pct": -4.64
+  },
+  "41 N HYTHE AVE BURNABY": {
+    "assessed_value": 1867000,
+    "oid": "QTAwMDAzV1U4NQ==",
+    "yoy_1y_pct": -9.98
   },
   "410 1045 AUSTIN AVE COQUITLAM": {
     "assessed_value": 1078000,
@@ -3523,6 +5487,11 @@
     "oid": "RDAwMDFTOFE4Qg==",
     "yoy_1y_pct": -7.9
   },
+  "411 9688 UNIVERSITY CRES BURNABY": {
+    "assessed_value": 452000,
+    "oid": "SjAwMDAwRk1aVA==",
+    "yoy_1y_pct": null
+  },
   "4110 HIGHLAND BLVD NORTH VANCOUVER": {
     "assessed_value": 3161000,
     "oid": "QTAwMDAyODQwMA==",
@@ -3533,6 +5502,7 @@
     "oid": "QTAwMDA1Vk5DQg==",
     "yoy_1y_pct": -11.54
   },
+  "412 2635 PRINCE EDWARDS ST VANCOUVER": {},
   "414 1981 MACDONALD ST VANCOUVER": {
     "assessed_value": 2224000,
     "oid": "SjAwMDAwRTk3Rw==",
@@ -3547,6 +5517,11 @@
     "assessed_value": 515000,
     "oid": "RDAwMDBZTUMwRQ==",
     "yoy_1y_pct": -12.12
+  },
+  "417 9009 CORNERSTONE MEWS BURNABY": {
+    "assessed_value": 316000,
+    "oid": "RDAwMDBBS01KUw==",
+    "yoy_1y_pct": -16.62
   },
   "4179 BRIDGEWATER CRES BURNABY": {
     "assessed_value": 686100,
@@ -3615,10 +5590,20 @@
     "oid": "RDAwMDBUWDE3VQ==",
     "yoy_1y_pct": -4.3
   },
+  "43 3728 THURSTON ST BURNABY": {
+    "assessed_value": 789000,
+    "oid": "RDAwMDBURTQ4Tg==",
+    "yoy_1y_pct": -8.26
+  },
   "4301 2180 KELLY AVE PORT COQUITLAM": {
     "assessed_value": 726000,
     "oid": "RDAwMDFURjc5RQ==",
     "yoy_1y_pct": -13.26
+  },
+  "4305 777 RICHARDS ST VANCOUVER": {
+    "assessed_value": 1367000,
+    "oid": "RDAwMDBaMEtQRg==",
+    "yoy_1y_pct": -9.05
   },
   "4323 200 ST LANGLEY": {
     "assessed_value": 971000,
@@ -3626,6 +5611,11 @@
     "yoy_1y_pct": -13.02
   },
   "4328 W POINT PL VANCOUVER": {},
+  "4370 OSLER ST VANCOUVER": {
+    "assessed_value": 2846400,
+    "oid": "QTAwMDAwMTVORQ==",
+    "yoy_1y_pct": -11.87
+  },
   "438 W 14TH ST NORTH VANCOUVER": {
     "assessed_value": 1629700,
     "oid": "QTAwMDAyN1AyMA==",
@@ -3651,6 +5641,16 @@
     "assessed_value": 597000,
     "oid": "RDAwMDFESjFMUg==",
     "yoy_1y_pct": -9.82
+  },
+  "4515 W 15TH AVE VANCOUVER": {
+    "assessed_value": 2241500,
+    "oid": "QTAwMDAwMDM5Nw==",
+    "yoy_1y_pct": -11.57
+  },
+  "4540 W 3RD AVE VANCOUVER": {
+    "assessed_value": 4471700,
+    "oid": "QTAwMDAwMDBOUw==",
+    "yoy_1y_pct": -9.04
   },
   "455 TSAWWASSEN BEACH RD DELTA": {
     "assessed_value": 4152000,
@@ -3682,6 +5682,11 @@
     "oid": "QTAwMDAwMDBNVg==",
     "yoy_1y_pct": -8.91
   },
+  "4679 PUGET DR VANCOUVER": {
+    "assessed_value": 3218800,
+    "oid": "QTAwMDAwMEw5QQ==",
+    "yoy_1y_pct": -17.82
+  },
   "469 MILSOM WYND DELTA": {
     "assessed_value": 1327700,
     "oid": "QTAwMDA1Vk1CUg==",
@@ -3701,6 +5706,11 @@
     "assessed_value": 584000,
     "oid": "RDAwMDBGTUdRMg==",
     "yoy_1y_pct": -2.83
+  },
+  "477 W 20TH AVE VANCOUVER": {
+    "assessed_value": 1615000,
+    "oid": "SjAwMDAwRFdCVg==",
+    "yoy_1y_pct": null
   },
   "4778 48B ST DELTA": {
     "assessed_value": 1112000,
@@ -3738,6 +5748,11 @@
     "oid": "QTAwMDA1WEdZMw==",
     "yoy_1y_pct": -5.48
   },
+  "4840 CANADA WAY BURNABY": {
+    "assessed_value": 2396000,
+    "oid": "RDAwMDBFUEFLRA==",
+    "yoy_1y_pct": -7.67
+  },
   "4884 42A AVE DELTA": {
     "assessed_value": 1091000,
     "oid": "SjAwMDAwRlJXWg==",
@@ -3763,6 +5778,11 @@
     "oid": "QTAwMDA1WFBLSw==",
     "yoy_1y_pct": -9.59
   },
+  "4904 RUPERT ST VANCOUVER": {
+    "assessed_value": 1529700,
+    "oid": "QTAwMDAwMzJHMA==",
+    "yoy_1y_pct": -0.23
+  },
   "493 BROUGHTON ST VANCOUVER": {
     "assessed_value": 1504000,
     "oid": "QTAwMDAwM1lSTQ==",
@@ -3778,15 +5798,35 @@
     "oid": "QTAwMDA1VlBGQw==",
     "yoy_1y_pct": -7.12
   },
+  "4951 RUPERT ST VANCOUVER": {
+    "assessed_value": 1632700,
+    "oid": "QTAwMDAwMzJHSg==",
+    "yoy_1y_pct": -0.24
+  },
   "4955 WILLOW SPRINGS AVE DELTA": {
     "assessed_value": 1548000,
     "oid": "RDAwMDEzRlc5UQ==",
     "yoy_1y_pct": 0.45
   },
+  "4982 QUEBEC ST VANCOUVER": {
+    "assessed_value": 2054600,
+    "oid": "QTAwMDAwMjVXMA==",
+    "yoy_1y_pct": -11.82
+  },
+  "4987 CONNAUGHT DR VANCOUVER": {
+    "assessed_value": 4925000,
+    "oid": "QTAwMDAwMTVEMQ==",
+    "yoy_1y_pct": -10.49
+  },
   "4991 CABOT DR RICHMOND": {
     "assessed_value": 2919000,
     "oid": "QTAwMDA1WEpaTg==",
     "yoy_1y_pct": 8.03
+  },
+  "5 128 W WOODSTOCK AVE VANCOUVER": {
+    "assessed_value": 1854000,
+    "oid": "SjAwMDAwQ1MzVw==",
+    "yoy_1y_pct": -9.87
   },
   "5 16765 25 AVE SURREY": {
     "assessed_value": 721000,
@@ -3807,6 +5847,11 @@
     "assessed_value": 2769000,
     "oid": "QTAwMDAyODVRQg==",
     "yoy_1y_pct": -3.08
+  },
+  "501 1150 BUTE ST VANCOUVER": {
+    "assessed_value": 582000,
+    "oid": "QTAwMDAwM1MxUg==",
+    "yoy_1y_pct": -6.13
   },
   "501 124 W 3RD ST NORTH VANCOUVER": {
     "assessed_value": 648000,
@@ -3833,15 +5878,51 @@
     "oid": "QTAwMDA1VlpXWg==",
     "yoy_1y_pct": -7.98
   },
+  "502 1860 ROBSON ST VANCOUVER": {
+    "assessed_value": 1002000,
+    "oid": "QTAwMDAwM1RLVw==",
+    "yoy_1y_pct": -3.75
+  },
   "502 22577 ROYAL CRES MAPLE RIDGE": {
     "assessed_value": 488000,
     "oid": "RDAwMDFQWjU2Qg==",
     "yoy_1y_pct": -8.1
   },
+  "502 3281 E KENT AVE N AVE VANCOUVER": {},
+  "502 9283 GOVERNMENT ST BURNABY": {
+    "assessed_value": 688000,
+    "oid": "RDAwMDA0TTAxSw==",
+    "yoy_1y_pct": -6.9
+  },
+  "503 1995 BEACH AVE VANCOUVER": {
+    "assessed_value": 1444000,
+    "oid": "QTAwMDAwM1dXVg==",
+    "yoy_1y_pct": -5.99
+  },
   "503 22315 122 AVE MAPLE RIDGE": {
     "assessed_value": 359000,
     "oid": "RDAwMDFGQVlXMQ==",
     "yoy_1y_pct": -14.32
+  },
+  "503 3168 RIVERWALK AVE VANCOUVER": {
+    "assessed_value": 706000,
+    "oid": "RDAwMDBXM1hLSg==",
+    "yoy_1y_pct": -3.29
+  },
+  "503 6000 MCKAY AVE BURNABY": {
+    "assessed_value": 489000,
+    "oid": "SjAwMDAwMlNEMg==",
+    "yoy_1y_pct": -9.11
+  },
+  "503 6888 STATION HILL DR BURNABY": {
+    "assessed_value": 685000,
+    "oid": "QTAwMDAzV0hZUA==",
+    "yoy_1y_pct": -7.56
+  },
+  "5038 ARBUTUS ST VANCOUVER": {
+    "assessed_value": 4219000,
+    "oid": "QTAwMDAwMFEwNg==",
+    "yoy_1y_pct": -3.32
   },
   "5038 SHIRLEY AVE NORTH VANCOUVER": {
     "assessed_value": 3238000,
@@ -3859,35 +5940,105 @@
     "yoy_1y_pct": -23.98
   },
   "504 14824 N BLUFF RD WHITE ROCK": {},
+  "504 3183 ESMOND AVE BURNABY": {
+    "assessed_value": 755000,
+    "oid": "QTAwMDAzV01LMQ==",
+    "yoy_1y_pct": -7.25
+  },
+  "504 523 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 987000,
+    "oid": "RDAwMDFFVlJDNw==",
+    "yoy_1y_pct": -0.5
+  },
   "504 968 LYTTON ST NORTH VANCOUVER": {
     "assessed_value": 1077000,
     "oid": "SjAwMDAwRlM3Nw==",
     "yoy_1y_pct": null
+  },
+  "505 1483 HOMER ST VANCOUVER": {
+    "assessed_value": 1756000,
+    "oid": "QTAwMDAwNENaUg==",
+    "yoy_1y_pct": 2.87
+  },
+  "505 1633 ONTARIO ST VANCOUVER": {
+    "assessed_value": 685000,
+    "oid": "RDAwMDBDVDFNRA==",
+    "yoy_1y_pct": -1.44
+  },
+  "506 2101 MCMULLEN AVE VANCOUVER": {
+    "assessed_value": 886000,
+    "oid": "QTAwMDAwMExFNg==",
+    "yoy_1y_pct": -4.94
+  },
+  "506 36 WATER ST VANCOUVER": {
+    "assessed_value": 962000,
+    "oid": "RDAwMDA5Tk1KUA==",
+    "yoy_1y_pct": 0.94
+  },
+  "506 7077 BERESFORD ST BURNABY": {
+    "assessed_value": 498000,
+    "oid": "QTAwMDAzVzk3Vg==",
+    "yoy_1y_pct": -6.39
   },
   "507 14855 THRIFT AVE WHITE ROCK": {
     "assessed_value": 913000,
     "oid": "RDAwMDBVRzFKVQ==",
     "yoy_1y_pct": -4.99
   },
+  "507 1680 W 4TH AVE VANCOUVER": {
+    "assessed_value": 693000,
+    "oid": "RDAwMDBCMk1IQw==",
+    "yoy_1y_pct": -11.38
+  },
   "507 415 E COLUMBIA ST NEW WESTMINSTER": {
     "assessed_value": 534000,
     "oid": "RDAwMDA1MEpRVg==",
     "yoy_1y_pct": -8.72
+  },
+  "507 4427 CAMBIE ST VANCOUVER": {
+    "assessed_value": 751000,
+    "oid": "RDAwMDE0OUEwWQ==",
+    "yoy_1y_pct": -0.79
   },
   "507 6677 CAMBIE ST VANCOUVER": {
     "assessed_value": 648000,
     "oid": "RDAwMDExMUVTNA==",
     "yoy_1y_pct": -4.28
   },
+  "507 9521 CARDSTON COURT BURNABY": {
+    "assessed_value": 474000,
+    "oid": "QTAwMDAzVzM0NA==",
+    "yoy_1y_pct": -9.54
+  },
+  "508 1255 SEYMOUR ST VANCOUVER": {
+    "assessed_value": 444000,
+    "oid": "RDAwMDA1QVBUMQ==",
+    "yoy_1y_pct": -6.53
+  },
+  "508 1495 RICHARDS ST VANCOUVER": {
+    "assessed_value": 717000,
+    "oid": "QTAwMDAwNDgxOA==",
+    "yoy_1y_pct": -3.11
+  },
   "508 1526 FINLAY ST WHITE ROCK": {
     "assessed_value": 820000,
     "oid": "SjAwMDAwMThIMA==",
     "yoy_1y_pct": -10.09
   },
+  "508 6398 SILVER AVE BURNABY": {
+    "assessed_value": 897000,
+    "oid": "SjAwMDAwMVZHMw==",
+    "yoy_1y_pct": -14.24
+  },
   "508 6687 NELSON AVE WEST VANCOUVER": {
     "assessed_value": 1623000,
     "oid": "RDAwMDFWTlRVVQ==",
     "yoy_1y_pct": -6.51
+  },
+  "508 8508 RIVERGRASS DR VANCOUVER": {
+    "assessed_value": 802000,
+    "oid": "RDAwMDFQMVREVQ==",
+    "yoy_1y_pct": -6.74
   },
   "508 950 DRAKE ST VANCOUVER": {
     "assessed_value": 319600,
@@ -3898,6 +6049,11 @@
     "assessed_value": 556000,
     "oid": "QTAwMDBGNjZYMg==",
     "yoy_1y_pct": -8.7
+  },
+  "5106 6461 TELFORD AVE BURNABY": {
+    "assessed_value": 509000,
+    "oid": "RDAwMDBRRkc2MQ==",
+    "yoy_1y_pct": -10.39
   },
   "511 733 W 3RD ST NORTH VANCOUVER": {
     "assessed_value": 588000,
@@ -3914,6 +6070,16 @@
     "oid": "RDAwMDFLOEVQRw==",
     "yoy_1y_pct": -17.76
   },
+  "512 1383 MARINASIDE CRES VANCOUVER": {
+    "assessed_value": 1141000,
+    "oid": "QTAwMDAwNEMwOA==",
+    "yoy_1y_pct": 3.07
+  },
+  "512 2471 ST. GEORGE ST VANCOUVER": {
+    "assessed_value": 580000,
+    "oid": "SjAwMDAwRFc1Ng==",
+    "yoy_1y_pct": null
+  },
   "512 298 E 11TH AVE VANCOUVER": {
     "assessed_value": 908000,
     "oid": "RDAwMDA5RUVTMQ==",
@@ -3928,6 +6094,16 @@
     "assessed_value": 198352,
     "oid": "QTAwMDA1VjlVUA==",
     "yoy_1y_pct": -6.24
+  },
+  "513 6028 WILLINGDON AVE BURNABY": {
+    "assessed_value": 512000,
+    "oid": "QTAwMDAzV1FXWg==",
+    "yoy_1y_pct": -15.37
+  },
+  "5133 UNION ST BURNABY": {
+    "assessed_value": 1760000,
+    "oid": "QTAwMDAzVlFWNQ==",
+    "yoy_1y_pct": -9.8
   },
   "514 6950 NICHOLSON RD DELTA": {
     "assessed_value": 459000,
@@ -3967,6 +6143,11 @@
     "oid": "SjAwMDAwQlI1Sw==",
     "yoy_1y_pct": -8.6
   },
+  "5262 CLARENDON ST VANCOUVER": {
+    "assessed_value": 1464000,
+    "oid": "QTAwMDAwMzE3VQ==",
+    "yoy_1y_pct": -9.85
+  },
   "5278 BELAIR DR DELTA": {
     "assessed_value": 1302700,
     "oid": "QTAwMDA1Vk5OWg==",
@@ -3997,6 +6178,11 @@
     "oid": "QTAwMDA1VkJBOQ==",
     "yoy_1y_pct": -11.76
   },
+  "5303 1151 W GEORGIA ST VANCOUVER": {
+    "assessed_value": 2381000,
+    "oid": "RDAwMDExMEI1WA==",
+    "yoy_1y_pct": -13.23
+  },
   "5306 PLEASANT WAY DELTA": {
     "assessed_value": 1597000,
     "oid": "QTAwMDA1VlhKVw==",
@@ -4011,6 +6197,11 @@
     "assessed_value": 113991,
     "oid": "QTAwMDA1VzBMMw==",
     "yoy_1y_pct": -8.43
+  },
+  "535 W 62ND AVE VANCOUVER": {
+    "assessed_value": 2154000,
+    "oid": "QTAwMDAwMUoxTA==",
+    "yoy_1y_pct": -16.64
   },
   "5351 COLBECK RD RICHMOND": {
     "assessed_value": 3618000,
@@ -4043,6 +6234,11 @@
     "oid": "QTAwMDA3ODZMVA==",
     "yoy_1y_pct": -8.61
   },
+  "54 777 BURRARD ST VANCOUVER": {
+    "assessed_value": 584000,
+    "oid": "QTAwMDAwM1M1TA==",
+    "yoy_1y_pct": -8.75
+  },
   "5412 CRES DR DELTA": {},
   "5468 184 ST SURREY": {
     "assessed_value": 2155000,
@@ -4054,20 +6250,50 @@
     "oid": "QTAwMDA1VlJESA==",
     "yoy_1y_pct": -7.28
   },
+  "5491 ELIZABETH ST VANCOUVER": {
+    "assessed_value": 2711200,
+    "oid": "QTAwMDAwMTdZOA==",
+    "yoy_1y_pct": -2.48
+  },
+  "5505 4510 HALIFAX WAY BURNABY": {
+    "assessed_value": 690000,
+    "oid": "RDAwMDFMNUdCQg==",
+    "yoy_1y_pct": -7.26
+  },
+  "5510 OAK ST VANCOUVER": {
+    "assessed_value": 1512000,
+    "oid": "RDAwMDEwR1IzMg==",
+    "yoy_1y_pct": -5.44
+  },
   "553 PRIOR ST VANCOUVER": {
     "assessed_value": 290000,
     "oid": "QTAwMDAwMU1QVA==",
     "yoy_1y_pct": -26.21
+  },
+  "5552 OAK ST VANCOUVER": {
+    "assessed_value": 1526000,
+    "oid": "RDAwMDEwR1IzSA==",
+    "yoy_1y_pct": -5.51
   },
   "5558 LAUREL ST BURNABY": {
     "assessed_value": 1612000,
     "oid": "QTAwMDAzVzBFWA==",
     "yoy_1y_pct": -12.01
   },
+  "5593 WILLOW ST VANCOUVER": {
+    "assessed_value": 1347000,
+    "oid": "RDAwMDAzTUtRSA==",
+    "yoy_1y_pct": -3.99
+  },
   "5639 WHITE PINE LANE NORTH VANCOUVER": {
     "assessed_value": 1694000,
     "oid": "QTAwMDAyODdBUQ==",
     "yoy_1y_pct": -3.75
+  },
+  "564 64TH AVE VANCOUVER": {
+    "assessed_value": 2149500,
+    "oid": "QTAwMDAwMUpKMw==",
+    "yoy_1y_pct": -15.63
   },
   "564 BALLANTREE RD WEST VANCOUVER": {
     "assessed_value": 2351000,
@@ -4089,10 +6315,30 @@
     "oid": "QTAwMDA1Vlc0OA==",
     "yoy_1y_pct": -7.02
   },
+  "5688 WESSEX ST VANCOUVER": {
+    "assessed_value": 711000,
+    "oid": "QTAwMDAwM0EwSw==",
+    "yoy_1y_pct": -2.87
+  },
+  "5715 CULLODEN ST VANCOUVER": {
+    "assessed_value": 1234600,
+    "oid": "QTAwMDAwMks1WQ==",
+    "yoy_1y_pct": -10.74
+  },
+  "5751 CAPITOL DR BURNABY": {
+    "assessed_value": 1427400,
+    "oid": "QTAwMDAzVk5NSg==",
+    "yoy_1y_pct": -10.83
+  },
   "5755 DUMFRIES ST VANCOUVER": {
     "assessed_value": 1453700,
     "oid": "QTAwMDAwMktRSg==",
     "yoy_1y_pct": -9.64
+  },
+  "5788 CROWN ST VANCOUVER": {
+    "assessed_value": 2822000,
+    "oid": "QTAwMDAwMFQwNg==",
+    "yoy_1y_pct": -0.46
   },
   "58 17555 57A AVE SURREY": {
     "assessed_value": 656000,
@@ -4141,10 +6387,25 @@
     "oid": "RDAwMDAyWjgxWQ==",
     "yoy_1y_pct": -10.78
   },
+  "6 2728 ACADIA RD VANCOUVER": {
+    "assessed_value": 1442000,
+    "oid": "SjAwMDAwQVFCVg==",
+    "yoy_1y_pct": -5.26
+  },
   "6 909 CLARKE RD PORT MOODY": {
     "assessed_value": 900000,
     "oid": "RDAwMDBYMjE2Sw==",
     "yoy_1y_pct": -9.0
+  },
+  "6 W KING EDWARD AVE VANCOUVER": {
+    "assessed_value": 1954500,
+    "oid": "QTAwMDAwMUEwNw==",
+    "yoy_1y_pct": 1.24
+  },
+  "6006 4510 HALIFAX WAY BURNABY": {
+    "assessed_value": 858000,
+    "oid": "RDAwMDFMNUdIVg==",
+    "yoy_1y_pct": -6.94
   },
   "601 1833 CROWE ST VANCOUVER": {
     "assessed_value": 1130000,
@@ -4156,6 +6417,11 @@
     "oid": "RDAwMDBTSzdYMA==",
     "yoy_1y_pct": -11.71
   },
+  "601 909 MAINLAND ST VANCOUVER": {
+    "assessed_value": 565000,
+    "oid": "RDAwMDAzNkY1VA==",
+    "yoy_1y_pct": -5.52
+  },
   "6012 124 ST SURREY": {
     "assessed_value": 1484000,
     "oid": "QTAwMDA3NzQ1Sg==",
@@ -4165,6 +6431,11 @@
     "assessed_value": 1895000,
     "oid": "RDAwMDAwWkQzWA==",
     "yoy_1y_pct": -9.37
+  },
+  "602 1228 HOMER ST VANCOUVER": {
+    "assessed_value": 702000,
+    "oid": "RDAwMDA0V00yQg==",
+    "yoy_1y_pct": -4.75
   },
   "602 1425 ESQUIMALT AVE WEST VANCOUVER": {},
   "602 1471 HUNTER ST NORTH VANCOUVER": {
@@ -4178,10 +6449,25 @@
     "yoy_1y_pct": null
   },
   "602 8538 RIVER DISTRICT CROSSING VANCOUVER": {},
+  "603 180 E 2ND AVE VANCOUVER": {
+    "assessed_value": 790000,
+    "oid": "RDAwMDFVSDdKNw==",
+    "yoy_1y_pct": -6.4
+  },
   "603 5615 HAMPTON PL VANCOUVER": {
     "assessed_value": 977000,
     "oid": "QTAwMDAwNEVBNg==",
     "yoy_1y_pct": -1.71
+  },
+  "603 7777 CAMBIE ST VANCOUVER": {
+    "assessed_value": 946000,
+    "oid": "RDAwMDFRUjc1Wg==",
+    "yoy_1y_pct": -11.51
+  },
+  "6030 CARSON ST BURNABY": {
+    "assessed_value": 1413500,
+    "oid": "QTAwMDAzV0ZDQQ==",
+    "yoy_1y_pct": -13.74
   },
   "6039 46A AVE DELTA": {
     "assessed_value": 1226000,
@@ -4193,20 +6479,55 @@
     "oid": "RDAwMDFUODlaUg==",
     "yoy_1y_pct": -9.15
   },
+  "604 231 E PENDER ST VANCOUVER": {
+    "assessed_value": 401000,
+    "oid": "RDAwMDExQjUwWg==",
+    "yoy_1y_pct": -7.39
+  },
+  "604 4880 LOUGHEED HWY BURNABY": {
+    "assessed_value": 814000,
+    "oid": "SjAwMDAwOVhMTg==",
+    "yoy_1y_pct": -7.71
+  },
+  "605 1189 MELVILLE ST VANCOUVER": {
+    "assessed_value": 651000,
+    "oid": "RDAwMDAzWFo1Mg==",
+    "yoy_1y_pct": -3.84
+  },
   "605 13350 CENTRAL AVE SURREY": {
     "assessed_value": 477000,
     "oid": "SjAwMDAwNVA1OQ==",
     "yoy_1y_pct": -10.51
+  },
+  "605 138 W 1ST AVE VANCOUVER": {
+    "assessed_value": 555000,
+    "oid": "RDAwMDBKRFJQWQ==",
+    "yoy_1y_pct": -7.19
   },
   "605 1473 JOHNSTON RD WHITE ROCK": {
     "assessed_value": 349000,
     "oid": "RDAwMDA5WFdZNQ==",
     "yoy_1y_pct": -12.97
   },
+  "605 1575 W 10TH AVE VANCOUVER": {
+    "assessed_value": 693000,
+    "oid": "QTAwMDAwMTFDWQ==",
+    "yoy_1y_pct": -12.06
+  },
+  "605 5848 OLIVE AVE BURNABY": {
+    "assessed_value": 734000,
+    "oid": "QTAwMDAzV1BRTA==",
+    "yoy_1y_pct": -4.68
+  },
   "6058 165A ST SURREY": {
     "assessed_value": 1124000,
     "oid": "RDAwMDAxUldOMw==",
     "yoy_1y_pct": -11.57
+  },
+  "606 2425 ALPHA AVE BURNABY": {
+    "assessed_value": 758000,
+    "oid": "SjAwMDAwQVRaRw==",
+    "yoy_1y_pct": -6.77
   },
   "606 6699 DUNBLANE AVE BURNABY": {
     "assessed_value": 556000,
@@ -4218,10 +6539,30 @@
     "oid": "QTAwMDAwMFBEUA==",
     "yoy_1y_pct": -14.27
   },
+  "607 618 ABBOTT ST VANCOUVER": {
+    "assessed_value": 528000,
+    "oid": "RDAwMDAzUVpXRw==",
+    "yoy_1y_pct": -5.55
+  },
   "607 95 MOODY ST PORT MOODY": {
     "assessed_value": 720000,
     "oid": "RDAwMDBKUUFRTA==",
     "yoy_1y_pct": -4.26
+  },
+  "607 GROVE AVE BURNABY": {
+    "assessed_value": 1694000,
+    "oid": "QTAwMDAzV1lNQg==",
+    "yoy_1y_pct": -10.4
+  },
+  "6077 LANARK ST VANCOUVER": {
+    "assessed_value": 1649500,
+    "oid": "QTAwMDAwMktNRg==",
+    "yoy_1y_pct": -9.51
+  },
+  "609 4711 HAZEL ST BURNABY": {
+    "assessed_value": 814000,
+    "oid": "RDAwMDFWUDZSOQ==",
+    "yoy_1y_pct": -4.35
   },
   "609 W 28TH AVE VANCOUVER": {},
   "61 7716 207 ST LANGLEY": {
@@ -4233,6 +6574,11 @@
     "assessed_value": 1918000,
     "oid": "SjAwMDAwRFU3WA==",
     "yoy_1y_pct": 7.75
+  },
+  "611 6085 IRMIN ST BURNABY": {
+    "assessed_value": 726000,
+    "oid": "SjAwMDAwQTJUSA==",
+    "yoy_1y_pct": -5.22
   },
   "6120 163 ST SURREY": {
     "assessed_value": 1333000,
@@ -4259,6 +6605,11 @@
     "oid": "QTAwMDA3OEo1MA==",
     "yoy_1y_pct": -12.44
   },
+  "615 4028 KNIGHT ST VANCOUVER": {
+    "assessed_value": 439000,
+    "oid": "RDAwMDA1SjlNVw==",
+    "yoy_1y_pct": -8.54
+  },
   "617 4909 ELLIOTT ST DELTA": {},
   "618 433 SW MARINE DR VANCOUVER": {
     "assessed_value": 460000,
@@ -4281,11 +6632,21 @@
     "oid": "QTAwMDA3OEpBUw==",
     "yoy_1y_pct": -11.59
   },
+  "6288 ASH ST VANCOUVER": {
+    "assessed_value": 2920000,
+    "oid": "QTAwMDAwMURIUQ==",
+    "yoy_1y_pct": -11.08
+  },
   "6288 CRES PL DELTA": {},
   "63 2500 152 ST SURREY": {
     "assessed_value": 763000,
     "oid": "QTAwMDA3NlhSVw==",
     "yoy_1y_pct": -10.76
+  },
+  "6325 NAPIER ST BURNABY": {
+    "assessed_value": 1887200,
+    "oid": "QTAwMDAzVlM0Sg==",
+    "yoy_1y_pct": -6.34
   },
   "6345 128TH ST SURREY": {},
   "6358 167B ST SURREY": {
@@ -4298,17 +6659,33 @@
     "oid": "QTAwMDA3OEVBSg==",
     "yoy_1y_pct": -13.99
   },
+  "6378 OAK ST VANCOUVER": {
+    "assessed_value": 1585000,
+    "oid": "SjAwMDAwQ1M1OA==",
+    "yoy_1y_pct": -2.04
+  },
   "6388 DOUGLAS ST WEST VANCOUVER": {
     "assessed_value": 1702700,
     "oid": "QTAwMDAyOFpSSA==",
     "yoy_1y_pct": -8.36
   },
+  "6388 LABURNUM ST VANCOUVER": {
+    "assessed_value": 2330000,
+    "oid": "QTAwMDAwMFFBNQ==",
+    "yoy_1y_pct": -6.05
+  },
+  "6389 MAPLE ST VANCOUVER": {},
   "6428 SILVER AVE BURNABY": {
     "assessed_value": 1302000,
     "oid": "SjAwMDAwMVY5QQ==",
     "yoy_1y_pct": -14.23
   },
   "6437 264 ST LANGLEY": {},
+  "6451 BEATRICE ST VANCOUVER": {
+    "assessed_value": 1198000,
+    "oid": "RDAwMDA2QzBGVw==",
+    "yoy_1y_pct": -8.83
+  },
   "6456 DUMFRIES ST VANCOUVER": {
     "assessed_value": 2105000,
     "oid": "QTAwMDAwMktUUQ==",
@@ -4318,6 +6695,16 @@
     "assessed_value": 1410000,
     "oid": "QTAwMDAzVktHUQ==",
     "yoy_1y_pct": -5.05
+  },
+  "6497 SOPHIA ST VANCOUVER": {
+    "assessed_value": 1467000,
+    "oid": "QTAwMDAwMjZKRw==",
+    "yoy_1y_pct": -7.15
+  },
+  "6499 ELGIN ST VANCOUVER": {
+    "assessed_value": 1850000,
+    "oid": "RDAwMDBDVUoxUw==",
+    "yoy_1y_pct": -4.59
   },
   "6505 WELLINGTON PL WEST VANCOUVER": {
     "assessed_value": 1646000,
@@ -4329,16 +6716,36 @@
     "oid": "QTAwMDAzV1gzSw==",
     "yoy_1y_pct": -14.32
   },
+  "6521 WALTHAM AVE BURNABY": {
+    "assessed_value": 2123000,
+    "oid": "QTAwMDAzV1hMUg==",
+    "yoy_1y_pct": -12.16
+  },
   "6522 HOLLY PARK DR LADNER": {},
   "6544 ROYAL AVE WEST VANCOUVER": {
     "assessed_value": 1692600,
     "oid": "QTAwMDAyOFpSRw==",
     "yoy_1y_pct": -8.32
   },
+  "6546 DUNNEDIN ST BURNABY": {
+    "assessed_value": 1648100,
+    "oid": "QTAwMDAzVlJHNA==",
+    "yoy_1y_pct": -10.42
+  },
+  "6590 NANAIMO ST VANCOUVER": {
+    "assessed_value": 1821000,
+    "oid": "QTAwMDAwMzhTRQ==",
+    "yoy_1y_pct": -8.58
+  },
   "66 19480 66 AVE SURREY": {
     "assessed_value": 698000,
     "oid": "RDAwMDBCUDVLOQ==",
     "yoy_1y_pct": -7.79
+  },
+  "6655 CHARLES ST BURNABY": {
+    "assessed_value": 1921200,
+    "oid": "QTAwMDAzVlNTSg==",
+    "yoy_1y_pct": -10.38
   },
   "667 ENGLISH BLUFF RD DELTA": {
     "assessed_value": 4138000,
@@ -4355,6 +6762,11 @@
     "oid": "QTAwMDA3N0RGTA==",
     "yoy_1y_pct": -8.66
   },
+  "6739 CAMBIE ST VANCOUVER": {
+    "assessed_value": 1293000,
+    "oid": "RDAwMDFUNDhFSg==",
+    "yoy_1y_pct": -3.0
+  },
   "674 BLUERIDGE AVE NORTH VANCOUVER": {
     "assessed_value": 1793700,
     "oid": "QTAwMDAyODVFWA==",
@@ -4369,6 +6781,16 @@
     "assessed_value": 1735000,
     "oid": "QTAwMDAzWDFCSg==",
     "yoy_1y_pct": -12.81
+  },
+  "6755 LINDEN AVE BURNABY": {
+    "assessed_value": 1523000,
+    "oid": "QTAwMDAzWDE2Rw==",
+    "yoy_1y_pct": -15.48
+  },
+  "6789 CAMBIE ST VANCOUVER": {
+    "assessed_value": 2613300,
+    "oid": "QTAwMDAwMURSVA==",
+    "yoy_1y_pct": -14.13
   },
   "6798 NICHOLSON RD DELTA": {
     "assessed_value": 1313000,
@@ -4385,6 +6807,11 @@
     "oid": "QTAwMDAyOUJRMw==",
     "yoy_1y_pct": -8.14
   },
+  "6808 GLADSTONE ST VANCOUVER": {
+    "assessed_value": 2102000,
+    "oid": "QTAwMDAwMzhQUw==",
+    "yoy_1y_pct": -5.61
+  },
   "6855 CYPRESS ST VANCOUVER": {},
   "6900 36 AVE DELTA": {
     "assessed_value": 510147,
@@ -4395,6 +6822,11 @@
     "assessed_value": 1778000,
     "oid": "QTAwMDAyOFpHQw==",
     "yoy_1y_pct": -1.77
+  },
+  "6963 FREMLIN ST VANCOUVER": {
+    "assessed_value": 4903000,
+    "oid": "QTAwMDAwMUQ5Qw==",
+    "yoy_1y_pct": -7.12
   },
   "7 12267 190 ST PITT MEADOWS": {
     "assessed_value": 779000,
@@ -4426,6 +6858,16 @@
     "oid": "QTAwMDBGNDMxNw==",
     "yoy_1y_pct": -21.56
   },
+  "701 9595 ERICKSON DR BURNABY": {
+    "assessed_value": 427000,
+    "oid": "QTAwMDAzVzBYOQ==",
+    "yoy_1y_pct": -10.67
+  },
+  "702 1561 W 57TH AVE VANCOUVER": {
+    "assessed_value": 1064000,
+    "oid": "RDAwMDFFMllLOQ==",
+    "yoy_1y_pct": -5.25
+  },
   "702 295 GUILDFORD WAY PORT MOODY": {
     "assessed_value": 663000,
     "oid": "RDAwMDAzR0U2Qg==",
@@ -4435,6 +6877,16 @@
     "assessed_value": 451000,
     "oid": "QTAwMDAzVVFZMw==",
     "yoy_1y_pct": 2.73
+  },
+  "702 620 CARDERO ST VANCOUVER": {
+    "assessed_value": 2038000,
+    "oid": "RDAwMDFQVjJWWQ==",
+    "yoy_1y_pct": -4.18
+  },
+  "703 438 SEYMOUR ST VANCOUVER": {
+    "assessed_value": 562000,
+    "oid": "QTAwMDAwM05DVA==",
+    "yoy_1y_pct": -5.23
   },
   "703 785 HARBOUR WAY NORTH VANCOUVER": {
     "assessed_value": 2738000,
@@ -4466,6 +6918,11 @@
     "oid": "RDAwMDBBSjZEQQ==",
     "yoy_1y_pct": -5.75
   },
+  "7067 CYPRESS ST VANCOUVER": {
+    "assessed_value": 1897000,
+    "oid": "SjAwMDAwN0VURQ==",
+    "yoy_1y_pct": 0.0
+  },
   "707 13685 102 AVE SURREY": {
     "assessed_value": 316100,
     "oid": "SjAwMDAwMUxDQw==",
@@ -4492,6 +6949,31 @@
     "oid": "RDAwMDBCNlRNVw==",
     "yoy_1y_pct": -10.41
   },
+  "711 1887 CROWE ST VANCOUVER": {
+    "assessed_value": 611000,
+    "oid": "RDAwMDBFNzZQQg==",
+    "yoy_1y_pct": -6.72
+  },
+  "7132 PAULUS COURT BURNABY": {
+    "assessed_value": 1820200,
+    "oid": "QTAwMDAzVldKQw==",
+    "yoy_1y_pct": -6.33
+  },
+  "714 221 UNION ST VANCOUVER": {
+    "assessed_value": 711000,
+    "oid": "RDAwMDBEMU0xOA==",
+    "yoy_1y_pct": -5.58
+  },
+  "716 3557 SAWMILL CRES VANCOUVER": {
+    "assessed_value": 541000,
+    "oid": "RDAwMDFDSlpOMA==",
+    "yoy_1y_pct": -8.92
+  },
+  "717 5470 ORMIDALE ST VANCOUVER": {
+    "assessed_value": 485000,
+    "oid": "RDAwMDFDNTlQUA==",
+    "yoy_1y_pct": -8.14
+  },
   "72 2345 CRANLEY DR SURREY": {
     "assessed_value": 667000,
     "oid": "QTAwMDA3NkxERw==",
@@ -4501,6 +6983,36 @@
     "assessed_value": 1097300,
     "oid": "QTAwMDA1VkVUVQ==",
     "yoy_1y_pct": -9.88
+  },
+  "7303 HUDSON ST VANCOUVER": {
+    "assessed_value": 2174000,
+    "oid": "SjAwMDAwNE5CUw==",
+    "yoy_1y_pct": -17.43
+  },
+  "7305 HUDSON ST VANCOUVER": {
+    "assessed_value": 1594000,
+    "oid": "SjAwMDAwNE5CRA==",
+    "yoy_1y_pct": -18.05
+  },
+  "7307 2ND ST BURNABY": {
+    "assessed_value": 2135000,
+    "oid": "RDAwMDAzR0dTSA==",
+    "yoy_1y_pct": -9.5
+  },
+  "7317 BARNET RD BURNABY": {
+    "assessed_value": 2061000,
+    "oid": "QTAwMDAzVk5LSw==",
+    "yoy_1y_pct": -12.6
+  },
+  "7323 10TH AVE BURNABY": {
+    "assessed_value": 1329800,
+    "oid": "QTAwMDAzV0xVRw==",
+    "yoy_1y_pct": -14.2
+  },
+  "7349 KNIGHT ST VANCOUVER": {
+    "assessed_value": 1471400,
+    "oid": "QTAwMDAwMkMyMw==",
+    "yoy_1y_pct": -11.91
   },
   "74 11305 240 ST MAPLE RIDGE": {
     "assessed_value": 724000,
@@ -4512,15 +7024,27 @@
     "oid": "QTAwMDBGN1A5RA==",
     "yoy_1y_pct": -5.08
   },
+  "74 2733 E KENT AVE N VANCOUVER": {},
   "74 E 37TH AVE VANCOUVER": {
     "assessed_value": 1677700,
     "oid": "QTAwMDAwMjk4Rg==",
     "yoy_1y_pct": -5.36
   },
+  "747 E 23RD AVE VANCOUVER": {
+    "assessed_value": 2179000,
+    "oid": "QTAwMDAwMjRaRQ==",
+    "yoy_1y_pct": -2.9
+  },
+  "7477 7479 HOLLY ST BURNABY": {},
   "75 LAURIE CRES WEST VANCOUVER": {
     "assessed_value": 1986800,
     "oid": "QTAwMDAyOUJRUQ==",
     "yoy_1y_pct": -7.8
+  },
+  "7524 4TH ST BURNABY": {
+    "assessed_value": 1093800,
+    "oid": "QTAwMDAzWDNCSA==",
+    "yoy_1y_pct": -9.07
   },
   "7540 NO. 2 RD RICHMOND": {
     "assessed_value": 1740000,
@@ -4537,10 +7061,25 @@
     "oid": "QTAwMDA1VkY2OQ==",
     "yoy_1y_pct": -9.88
   },
+  "7615 YUKON ST VANCOUVER": {
+    "assessed_value": 1559000,
+    "oid": "RDAwMDFRTDhTRA==",
+    "yoy_1y_pct": -2.01
+  },
   "7619 149 ST SURREY": {
     "assessed_value": 1481000,
     "oid": "QTAwMDA3N1JEQw==",
     "yoy_1y_pct": -11.95
+  },
+  "7623 GRANVILLE ST VANCOUVER": {
+    "assessed_value": 2868000,
+    "oid": "QTAwMDAwMUJMTA==",
+    "yoy_1y_pct": -3.37
+  },
+  "7660 FORMBY ST BURNABY": {
+    "assessed_value": 1433500,
+    "oid": "QTAwMDAzV0JFVg==",
+    "yoy_1y_pct": -15.03
   },
   "7719 117 ST DELTA": {
     "assessed_value": 1419000,
@@ -4558,10 +7097,20 @@
     "yoy_1y_pct": -4.83
   },
   "7832 109A AVE DELTA": {},
+  "7847 WELSLEY DR BURNABY": {
+    "assessed_value": 1390000,
+    "oid": "QTAwMDAzVzlWNw==",
+    "yoy_1y_pct": -8.97
+  },
   "7853 110A ST DELTA": {
     "assessed_value": 1163500,
     "oid": "QTAwMDA1VkRINw==",
     "yoy_1y_pct": -6.69
+  },
+  "7857 WELSLEY DR BURNABY": {
+    "assessed_value": 1692000,
+    "oid": "QTAwMDAzVzlWRA==",
+    "yoy_1y_pct": -9.23
   },
   "7863 119A ST DELTA": {
     "assessed_value": 1137400,
@@ -4588,6 +7137,11 @@
     "oid": "QTAwMDA3N1BMTQ==",
     "yoy_1y_pct": -15.35
   },
+  "7942 LAKEFIELD DR BURNABY": {
+    "assessed_value": 1404000,
+    "oid": "QTAwMDAzVzlFSw==",
+    "yoy_1y_pct": -9.18
+  },
   "7974 12TH AVE BURNABY": {
     "assessed_value": 1711000,
     "oid": "QTAwMDAzV0w5TA==",
@@ -4602,6 +7156,11 @@
     "assessed_value": 642400,
     "oid": "QTAwMDBGN0xIRQ==",
     "yoy_1y_pct": -7.97
+  },
+  "8 3220 ROSEMONT DR VANCOUVER": {
+    "assessed_value": 1033000,
+    "oid": "QTAwMDAwM0c1UA==",
+    "yoy_1y_pct": -10.33
   },
   "8 7056 192 ST SURREY": {
     "assessed_value": 818000,
@@ -4618,10 +7177,30 @@
     "oid": "SjAwMDAwQ1ZYUg==",
     "yoy_1y_pct": -14.59
   },
+  "801 833 HOMER ST VANCOUVER": {
+    "assessed_value": 641000,
+    "oid": "RDAwMDBDSFRKUA==",
+    "yoy_1y_pct": 0.16
+  },
+  "8012 11TH AVE BURNABY": {
+    "assessed_value": 1836000,
+    "oid": "SjAwMDAwQ1lUSw==",
+    "yoy_1y_pct": -6.75
+  },
   "802 2008 FULLERTON AVE NORTH VANCOUVER": {
     "assessed_value": 367600,
     "oid": "QTAwMDAyOFVZNw==",
     "yoy_1y_pct": -12.79
+  },
+  "803 120 MILROSS AVE VANCOUVER": {
+    "assessed_value": 729000,
+    "oid": "QTAwMDAwNEI1SA==",
+    "yoy_1y_pct": 0.83
+  },
+  "803 1205 W HASTINGS ST VANCOUVER": {
+    "assessed_value": 1835000,
+    "oid": "RDAwMDA0U0g5MA==",
+    "yoy_1y_pct": -3.17
   },
   "803 220 GUILDFORD DR PORT MOODY": {},
   "803 258 NELSON'S COURT NEW WESTMINSTER": {
@@ -4634,6 +7213,11 @@
     "oid": "RDAwMDFDVDg2Mw==",
     "yoy_1y_pct": -13.5
   },
+  "803 485 W 42ND AVE VANCOUVER": {
+    "assessed_value": 1514000,
+    "oid": "SjAwMDAwRTgwUA==",
+    "yoy_1y_pct": null
+  },
   "804 183 KEEFER PL VANCOUVER": {
     "assessed_value": 882000,
     "oid": "QTAwMDAwM0w2VQ==",
@@ -4644,20 +7228,56 @@
     "oid": "SjAwMDAwMVlRTg==",
     "yoy_1y_pct": -8.25
   },
+  "804 3581 E KENT AVE N VANCOUVER": {},
+  "804 4880 LOUGHEED HWY BURNABY": {
+    "assessed_value": 820000,
+    "oid": "SjAwMDAwOVhTQw==",
+    "yoy_1y_pct": -7.45
+  },
+  "806 1367 ALBERNI ST VANCOUVER": {
+    "assessed_value": 650000,
+    "oid": "QTAwMDAwM1BUQw==",
+    "yoy_1y_pct": -6.61
+  },
+  "806 63 KEEFER PL VANCOUVER": {
+    "assessed_value": 456000,
+    "oid": "QTAwMDAwM05TMA==",
+    "yoy_1y_pct": -5.79
+  },
   "807 1238 MELVILLE ST VANCOUVER": {
     "assessed_value": 511000,
     "oid": "QTAwMDAwM05aQw==",
     "yoy_1y_pct": -4.49
+  },
+  "807 38 W 1ST AVE VANCOUVER": {
+    "assessed_value": 664000,
+    "oid": "RDAwMDBYMFQyMg==",
+    "yoy_1y_pct": -6.48
   },
   "807 950 CAMBIE ST VANCOUVER": {
     "assessed_value": 775000,
     "oid": "QTAwMDAwNDZCQw==",
     "yoy_1y_pct": -1.9
   },
+  "808 4194 MAYWOOD ST BURNABY": {
+    "assessed_value": 437000,
+    "oid": "QTAwMDAzV0FSWg==",
+    "yoy_1y_pct": -9.52
+  },
+  "809 1133 HORNBY ST VANCOUVER": {
+    "assessed_value": 582000,
+    "oid": "RDAwMDE1Nk40Vg==",
+    "yoy_1y_pct": -6.58
+  },
   "810 GREENWOOD RD WEST VANCOUVER": {
     "assessed_value": 6673000,
     "oid": "QTAwMDAyOUJGTg==",
     "yoy_1y_pct": -4.69
+  },
+  "811 161 W GEORGIA ST VANCOUVER": {
+    "assessed_value": 609000,
+    "oid": "RDAwMDBGU1VDOA==",
+    "yoy_1y_pct": -7.45
   },
   "8151 GILBERT RD RICHMOND": {
     "assessed_value": 2012000,
@@ -4668,6 +7288,22 @@
     "assessed_value": 1452000,
     "oid": "QTAwMDA3N1lVNQ==",
     "yoy_1y_pct": -7.52
+  },
+  "819 W 70TH AVE VANCOUVER": {
+    "assessed_value": 890300,
+    "oid": "QTAwMDAwMUswRw==",
+    "yoy_1y_pct": -3.44
+  },
+  "823 W 28TH AVE VANCOUVER": {},
+  "825 CAMBIE ST VANCOUVER": {
+    "assessed_value": 937000,
+    "oid": "RDAwMDA1WkVTSw==",
+    "yoy_1y_pct": -4.39
+  },
+  "8295 ANGUS DR VANCOUVER": {
+    "assessed_value": 2791700,
+    "oid": "QTAwMDAwMFRZMw==",
+    "yoy_1y_pct": -10.76
   },
   "83 20852 77A AVE LANGLEY": {
     "assessed_value": 730000,
@@ -4695,6 +7331,11 @@
     "oid": "QTAwMDAwMUdXUQ==",
     "yoy_1y_pct": -3.23
   },
+  "840 E 16TH AVE VANCOUVER": {
+    "assessed_value": 3032000,
+    "oid": "QTAwMDAwMjNFOQ==",
+    "yoy_1y_pct": 10.29
+  },
   "842 ST. DENIS AVE NORTH VANCOUVER": {
     "assessed_value": 1752000,
     "oid": "SjAwMDAwRDlRQw==",
@@ -4710,6 +7351,11 @@
     "oid": "RDAwMDEzRVhXOA==",
     "yoy_1y_pct": -9.11
   },
+  "851 E 19TH AVE VANCOUVER": {
+    "assessed_value": 1657000,
+    "oid": "SjAwMDAwRjNLNw==",
+    "yoy_1y_pct": null
+  },
   "852 STEVENS ST WHITE ROCK": {
     "assessed_value": 1114400,
     "oid": "QTAwMDA3NUxZMw==",
@@ -4719,6 +7365,11 @@
     "assessed_value": 828000,
     "oid": "RDAwMDFEVlBYQw==",
     "yoy_1y_pct": -3.83
+  },
+  "860 EVERETT CRES BURNABY": {
+    "assessed_value": 1619500,
+    "oid": "QTAwMDAzVlIzOQ==",
+    "yoy_1y_pct": -10.41
   },
   "8617 TERRACE DR DELTA": {
     "assessed_value": 1756000,
@@ -4775,6 +7426,11 @@
     "oid": "RDAwMDAxWVhIMQ==",
     "yoy_1y_pct": -8.01
   },
+  "9 1350 W 14TH AVE VANCOUVER": {
+    "assessed_value": 2030000,
+    "oid": "QTAwMDAwMTNSNQ==",
+    "yoy_1y_pct": -24.79
+  },
   "9 430 DUNCAN ST NEW WESTMINSTER": {
     "assessed_value": 895300,
     "oid": "RDAwMDFVTkhQRA==",
@@ -4827,6 +7483,11 @@
     "oid": "QTAwMDAzVUY2Mw==",
     "yoy_1y_pct": -10.47
   },
+  "902 1408 ROBSON ST VANCOUVER": {
+    "assessed_value": 761000,
+    "oid": "SjAwMDAwQlNOUw==",
+    "yoy_1y_pct": -16.92
+  },
   "902 1501 VIDAL ST WHITE ROCK": {
     "assessed_value": 1412000,
     "oid": "RDAwMDE0QkdNTQ==",
@@ -4837,15 +7498,52 @@
     "oid": "RDAwMDAyWFAxWQ==",
     "yoy_1y_pct": -3.3
   },
+  "902 4988 BENNETT ST BURNABY": {
+    "assessed_value": 844000,
+    "oid": "SjAwMDAwRDhCNg==",
+    "yoy_1y_pct": -2.31
+  },
+  "903 688 ABBOTT ST VANCOUVER": {
+    "assessed_value": 524000,
+    "oid": "RDAwMDAzUjA0Vw==",
+    "yoy_1y_pct": -5.59
+  },
+  "904 1251 CARDERO ST VANCOUVER": {},
+  "905 1238 SEYMOUR ST VANCOUVER": {
+    "assessed_value": 720000,
+    "oid": "QTAwMDAwNDJDSw==",
+    "yoy_1y_pct": -4.51
+  },
   "9055 112A ST DELTA": {
     "assessed_value": 1061900,
     "oid": "QTAwMDA1VlNQQQ==",
     "yoy_1y_pct": -8.34
   },
+  "906 1003 PACIFIC ST VANCOUVER": {
+    "assessed_value": 631000,
+    "oid": "QTAwMDAwM1k5Nw==",
+    "yoy_1y_pct": -3.96
+  },
+  "906 181 W 1ST AVE VANCOUVER": {
+    "assessed_value": 1350000,
+    "oid": "RDAwMDBDU1VYRA==",
+    "yoy_1y_pct": -4.8
+  },
+  "906 2020 BELLWOOD AVE BURNABY": {
+    "assessed_value": 483900,
+    "oid": "QTAwMDAzV1Y3WA==",
+    "yoy_1y_pct": -8.87
+  },
+  "906 3430 E KENT AVE S VANCOUVER": {},
   "907 2733 CHANDLERY PL VANCOUVER": {
     "assessed_value": 547000,
     "oid": "QTAwMDAwMkg0RA==",
     "yoy_1y_pct": -9.44
+  },
+  "907 837 W HASTINGS ST VANCOUVER": {
+    "assessed_value": 286000,
+    "oid": "QTAwMDAwM01NWg==",
+    "yoy_1y_pct": 0.0
   },
   "907 WAVERTREE RD NORTH VANCOUVER": {
     "assessed_value": 3649000,
@@ -4862,12 +7560,20 @@
     "oid": "RDAwMDA2RVVEOA==",
     "yoy_1y_pct": -5.95
   },
+  "908 4988 BENNETT ST BURNABY": {
+    "assessed_value": 920000,
+    "oid": "SjAwMDAwRDhEVQ==",
+    "yoy_1y_pct": -2.23
+  },
   "910 1028 BARCLAY ST VANCOUVER": {
     "assessed_value": 1046000,
     "oid": "RDAwMDBEVFIwNA==",
     "yoy_1y_pct": -4.3
   },
   "911 220 GUILDFORD DR PORT MOODY": {},
+  "9110 CENTAURUS CIRCLE BURNABY": {},
+  "9140 CENTAURUS CIRCLE BURNABY": {},
+  "9158 CENTAURUS CIRCLE BURNABY": {},
   "918 164 ST SURREY": {
     "assessed_value": 1424000,
     "oid": "QTAwMDA3NkowUA==",
@@ -4888,6 +7594,8 @@
     "oid": "RDAwMDFVSDgxVQ==",
     "yoy_1y_pct": -7.6
   },
+  "923 NOOTKA ST VANCOUVER": {},
+  "925 NOOTKA ST VANCOUVER": {},
   "931 COMO LAKE AVE COQUITLAM": {
     "assessed_value": 1252000,
     "oid": "QTAwMDAzWE41NQ==",
@@ -4943,6 +7651,11 @@
     "oid": "QTAwMDAzVloxRg==",
     "yoy_1y_pct": -5.91
   },
+  "970 W 64TH AVE VANCOUVER": {
+    "assessed_value": 1641700,
+    "oid": "QTAwMDAwMUdVUw==",
+    "yoy_1y_pct": -15.78
+  },
   "971 ROCHESTER AVE COQUITLAM": {
     "assessed_value": 1415000,
     "oid": "QTAwMDAzWDhSOA==",
@@ -4953,6 +7666,11 @@
     "assessed_value": 2302000,
     "oid": "QTAwMDA1V1hLOA==",
     "yoy_1y_pct": -11.9
+  },
+  "9E 199 DRAKE ST VANCOUVER": {
+    "assessed_value": 838000,
+    "oid": "QTAwMDAwNEJWMA==",
+    "yoy_1y_pct": -2.44
   },
   "A13 3075 SKEENA ST PORT COQUITLAM": {
     "assessed_value": 915000,
@@ -4984,24 +7702,36 @@
     "oid": "SjAwMDAwRzVGUg==",
     "yoy_1y_pct": null
   },
+  "D 3439 E 43RD AVE VANCOUVER": {
+    "assessed_value": 786000,
+    "oid": "QTAwMDAwM0M0WA==",
+    "yoy_1y_pct": -4.73
+  },
   "F 4845 LINDEN DR DELTA": {
     "assessed_value": 777600,
     "oid": "QTAwMDA1VlgzTQ==",
     "yoy_1y_pct": -6.38
   },
   "LOT 1 4628 53 ST DELTA": {},
+  "N 3004 W 15TH AVE VANCOUVER": {},
   "PH 2805 1323 HOMER ST VANCOUVER": {},
   "PH1 418 E BROADWAY VANCOUVER": {
     "assessed_value": 615000,
     "oid": "QTAwMDAwMVFXMg==",
     "yoy_1y_pct": -4.8
   },
+  "PH17 1861 BEACH AVE VANCOUVER": {},
   "PH18 9250 UNIVERSITY HIGH ST BURNABY": {
     "assessed_value": 524000,
     "oid": "RDAwMDBHN0xHRQ==",
     "yoy_1y_pct": -9.5
   },
   "PH204 4377 ASH ST VANCOUVER": {},
+  "PH4 2533 PENTICTON ST VANCOUVER": {
+    "assessed_value": 708000,
+    "oid": "QTAwMDAwMlc4Rw==",
+    "yoy_1y_pct": -6.47
+  },
   "PH5 202 E 24TH AVE VANCOUVER": {
     "assessed_value": 883000,
     "oid": "RDAwMDBTM1pGVA==",
@@ -5017,5 +7747,10 @@
     "assessed_value": 716000,
     "oid": "SjAwMDAwRDA1Vg==",
     "yoy_1y_pct": -12.04
+  },
+  "TH6 4182 DAWSON ST BURNABY": {
+    "assessed_value": 753000,
+    "oid": "RDAwMDAzR0pVRQ==",
+    "yoy_1y_pct": -5.4
   }
 }

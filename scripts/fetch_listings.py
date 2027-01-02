@@ -102,7 +102,10 @@ def normalize_for_bca(street_address: str, city: str) -> str:
     return s.strip()
 
 
-def fetch_zealty_listings(session: requests.Session, region_code: str, limit: int) -> List[Dict]:
+FOCUS_REGIONS = {"vancouver-downtown", "vancouver-westside", "vancouver-eastside", "mapby"}
+
+
+def fetch_zealty_listings(session: requests.Session, region_code: str, limit: int, page: int = 1) -> List[Dict]:
     safe_limit = max(1, min(int(limit), 50))  # Zealty MCP max limit is 50 per call
     payload = {
         "jsonrpc": "2.0",
@@ -110,7 +113,7 @@ def fetch_zealty_listings(session: requests.Session, region_code: str, limit: in
         "method": "tools/call",
         "params": {
             "name": "search_listings",
-            "arguments": {"cityOrRegion": region_code, "limit": safe_limit},
+            "arguments": {"cityOrRegion": region_code, "limit": safe_limit, "page": max(1, int(page))},
         },
     }
     try:
@@ -186,7 +189,9 @@ def lookup_bca(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Fetch live Zealty listings matched to BC Assessment.")
-    parser.add_argument("--limit-per-region", type=int, default=50, help="Max active listings to scan per region (Zealty max: 50).")
+    parser.add_argument("--limit-per-region", type=int, default=50, help="Max active listings per page (Zealty max: 50).")
+    parser.add_argument("--pages", type=int, default=1, help="Pages to fetch for standard regions.")
+    parser.add_argument("--focus-pages", type=int, default=4, help="Pages to fetch for Burnaby & Vancouver focus regions.")
     parser.add_argument("--delay", type=float, default=0.5, help="Base delay between BC Assessment calls.")
     parser.add_argument("--below-only", action="store_true", default=True, help="Save only listings priced below assessment.")
     parser.add_argument("--include-all", action="store_true", help="Include listings at/above assessment.")
@@ -207,55 +212,65 @@ def main() -> None:
     rows: List[Dict] = []
 
     for code, label in REGIONS:
-        print(f"[ZEALTY] {label} ({code})...")
-        props = fetch_zealty_listings(session, code, args.limit_per_region)
+        n_pages = args.focus_pages if code in FOCUS_REGIONS else args.pages
+        print(f"[ZEALTY] {label} ({code}) — {n_pages} page(s)...")
+        region_fetched = 0
         matched = 0
-        for p in props:
-            url = p.get("url") or ""
-            if not url or url in seen_urls:
-                continue
-            seen_urls.add(url)
+        for page in range(1, n_pages + 1):
+            props = fetch_zealty_listings(session, code, args.limit_per_region, page=page)
+            if not props:
+                break
+            region_fetched += len(props)
+            for p in props:
+                url = p.get("url") or ""
+                if not url or url in seen_urls:
+                    continue
+                seen_urls.add(url)
 
-            addr = p.get("streetAddress") or ""
-            city = p.get("city") or ""
-            price = p.get("listingPrice")
-            lat = p.get("latitude")
-            lon = p.get("longitude")
-            if not addr or not price or lat is None or lon is None:
-                continue
+                addr = p.get("streetAddress") or ""
+                city = p.get("city") or ""
+                price = p.get("listingPrice")
+                lat = p.get("latitude")
+                lon = p.get("longitude")
+                if not addr or not price or lat is None or lon is None:
+                    continue
 
-            bca = lookup_bca(session, cache, addr, city, args.delay)
-            assessed = bca.get("assessed_value") if bca else None
-            oid = bca.get("oid") if bca else ""
-            diff_amt = (price - assessed) if assessed else None
-            diff_pct = round(((price - assessed) / assessed) * 100, 2) if assessed else None
-            below = bool(assessed and price < assessed)
-            if assessed:
-                matched += 1
+                bca = lookup_bca(session, cache, addr, city, args.delay)
+                assessed = bca.get("assessed_value") if bca else None
+                oid = bca.get("oid") if bca else ""
+                diff_amt = (price - assessed) if assessed else None
+                diff_pct = round(((price - assessed) / assessed) * 100, 2) if assessed else None
+                below = bool(assessed and price < assessed)
+                if assessed:
+                    matched += 1
 
-            rows.append(
-                {
-                    "region": label,
-                    "area_name": p.get("areaName") or "",
-                    "address": addr,
-                    "city": city,
-                    "property_type": p.get("type") or "",
-                    "listing_price": price,
-                    "assessed_value": assessed,
-                    "diff_amount": diff_amt,
-                    "diff_pct": diff_pct,
-                    "below_assessment": below,
-                    "beds": p.get("bedroomCount"),
-                    "baths": p.get("bathroomCount"),
-                    "sqft": p.get("houseSize"),
-                    "lat": round(float(lat), 6),
-                    "lon": round(float(lon), 6),
-                    "zealty_url": url,
-                    "bca_oid": oid,
-                    "bca_yoy_1y_pct": bca.get("yoy_1y_pct") if bca else None,
-                }
-            )
-        print(f"  -> {len(props)} listings fetched, {matched} matched to BC Assessment")
+                rows.append(
+                    {
+                        "region": label,
+                        "area_name": p.get("areaName") or "",
+                        "address": addr,
+                        "city": city,
+                        "property_type": p.get("type") or "",
+                        "listing_price": price,
+                        "assessed_value": assessed,
+                        "diff_amount": diff_amt,
+                        "diff_pct": diff_pct,
+                        "below_assessment": below,
+                        "beds": p.get("bedroomCount"),
+                        "baths": p.get("bathroomCount"),
+                        "sqft": p.get("houseSize"),
+                        "lat": round(float(lat), 6),
+                        "lon": round(float(lon), 6),
+                        "zealty_url": url,
+                        "bca_oid": oid,
+                        "bca_yoy_1y_pct": bca.get("yoy_1y_pct") if bca else None,
+                    }
+                )
+            # Save cache incrementally after each page so progress is never lost
+            CACHE_JSON.write_text(json.dumps(cache, indent=2, sort_keys=True), encoding="utf-8")
+            if len(props) < min(args.limit_per_region, 50):
+                break
+        print(f"  -> {region_fetched} listings fetched, {matched} matched to BC Assessment")
 
     # Save cache
     CACHE_JSON.write_text(json.dumps(cache, indent=2, sort_keys=True), encoding="utf-8")
