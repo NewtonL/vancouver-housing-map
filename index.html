@@ -232,6 +232,67 @@
         .popup-btn.zealty { background: #059669; }
         .popup-btn.zealty:hover { background: #047857; }
         .listing-meta { font-size: 10.5px; color: rgba(248, 250, 252, 0.58); margin-top: 4px; }
+        .price-slider-wrap { margin-top: 7px; }
+        .price-slider-head {
+            display: flex;
+            justify-content: space-between;
+            font-size: 10.5px;
+            color: rgba(248, 250, 252, 0.78);
+            margin-bottom: 4px;
+            font-variant-numeric: tabular-nums;
+        }
+        .dual-range {
+            position: relative;
+            height: 20px;
+            display: flex;
+            align-items: center;
+        }
+        .dual-range-track {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 4px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.16);
+        }
+        .dual-range-fill {
+            position: absolute;
+            height: 4px;
+            border-radius: 999px;
+            background: #10b981;
+        }
+        .dual-range input[type="range"] {
+            position: absolute;
+            left: 0;
+            right: 0;
+            width: 100%;
+            margin: 0;
+            pointer-events: none;
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+        }
+        .dual-range input[type="range"]::-webkit-slider-thumb {
+            pointer-events: auto;
+            -webkit-appearance: none;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #10b981;
+            border: 2px solid #fef08a;
+            cursor: pointer;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+        }
+        .dual-range input[type="range"]::-moz-range-thumb {
+            pointer-events: auto;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #10b981;
+            border: 2px solid #fef08a;
+            cursor: pointer;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+        }
         .file-fallback {
             padding: 12px;
             margin: 10px 14px;
@@ -280,6 +341,18 @@
                     <button data-listings="off" class="active">Off</button>
                     <button data-listings="below">Show Below Assessed</button>
                 </div>
+                <div class="price-slider-wrap">
+                    <div class="price-slider-head">
+                        <span>Listing Price Range</span>
+                        <span id="price-range-label">$0 – $5M+</span>
+                    </div>
+                    <div class="dual-range">
+                        <div class="dual-range-track"></div>
+                        <div class="dual-range-fill" id="price-range-fill"></div>
+                        <input type="range" id="price-min" min="0" max="5000000" step="50000" value="0" aria-label="Minimum listing price" />
+                        <input type="range" id="price-max" min="0" max="5000000" step="50000" value="5000000" aria-label="Maximum listing price" />
+                    </div>
+                </div>
                 <div class="listing-meta" id="listings-status">Updated daily via GitHub Actions</div>
             </div>
         </div>
@@ -321,6 +394,9 @@ let allProperties = [];
 let activeMetric = 'yoy_1y_pct';
 let activeType = 'all';
 let listingsMode = 'off';
+let listingPriceMin = 0;
+let listingPriceMax = 5000000;
+const PRICE_SLIDER_MAX = 5000000;
 let focusedOid = null;
 let tempMarker = null;
 
@@ -707,6 +783,27 @@ function loadCSVText(text) {
     if (coords.length) map.fitBounds(L.latLngBounds(coords).pad(0.12));
 }
 
+function fmtShortPrice(v, isMax) {
+    if (isMax && v >= PRICE_SLIDER_MAX) return '$5M+';
+    if (v >= 1000000) return `$${(v / 1000000).toFixed(v % 1000000 === 0 ? 0 : 2).replace(/\.?0+$/, '')}M`;
+    if (v >= 1000) return `$${Math.round(v / 1000)}k`;
+    return `$${v}`;
+}
+
+function updatePriceSliderUI() {
+    const fill = document.getElementById('price-range-fill');
+    const lbl = document.getElementById('price-range-label');
+    if (fill) {
+        const leftPct = (listingPriceMin / PRICE_SLIDER_MAX) * 100;
+        const rightPct = (listingPriceMax / PRICE_SLIDER_MAX) * 100;
+        fill.style.left = `${leftPct}%`;
+        fill.style.width = `${Math.max(0, rightPct - leftPct)}%`;
+    }
+    if (lbl) {
+        lbl.textContent = `${fmtShortPrice(listingPriceMin, false)} – ${fmtShortPrice(listingPriceMax, true)}`;
+    }
+}
+
 function normalizeListingType(typeStr) {
     const t = (typeStr || '').toLowerCase();
     if (t.includes('condo') || t.includes('apartment')) return 'condo';
@@ -722,21 +819,33 @@ function renderListings() {
     const allListings = (data && Array.isArray(data.listings))
         ? data.listings.filter((l) => l.below_assessment)
         : [];
-    const filteredListings = activeType === 'all'
-        ? allListings
-        : allListings.filter((l) => normalizeListingType(l.property_type) === activeType);
+    const filteredListings = allListings.filter((l) => {
+        if (activeType !== 'all' && normalizeListingType(l.property_type) !== activeType) return false;
+        const price = Number(l.listing_price);
+        if (Number.isFinite(price)) {
+            if (price < listingPriceMin) return false;
+            if (listingPriceMax < PRICE_SLIDER_MAX && price > listingPriceMax) return false;
+        }
+        return true;
+    });
+    const filterTags = [];
+    if (activeType !== 'all') filterTags.push(activeType);
+    if (listingPriceMin > 0 || listingPriceMax < PRICE_SLIDER_MAX) {
+        filterTags.push(`${fmtShortPrice(listingPriceMin, false)}–${fmtShortPrice(listingPriceMax, true)}`);
+    }
+    const tagStr = filterTags.length ? ` (${filterTags.join(', ')})` : '';
     const scannedTxt = data && data.total_scanned ? ` (from ${data.total_scanned} scanned)` : '';
     const updatedTxt = data && data.updated_at ? `Updated ${data.updated_at.slice(0, 10)}` : 'No listings snapshot yet';
 
     if (listingsMode === 'off') {
         statusEl.textContent = filteredListings.length
-            ? `${filteredListings.length} below assessment${activeType !== 'all' ? ' (' + activeType + ')' : ''}${scannedTxt} • ${updatedTxt}`
-            : (allListings.length ? `0 ${activeType} below assessment • ${updatedTxt}` : updatedTxt);
+            ? `${filteredListings.length} below assessment${tagStr}${scannedTxt} • ${updatedTxt}`
+            : (allListings.length ? `0 below assessment${tagStr} • ${updatedTxt}` : updatedTxt);
         return;
     }
 
     const shown = filteredListings;
-    statusEl.textContent = `Showing ${shown.length} below assessment${activeType !== 'all' ? ' (' + activeType + ')' : ''}${scannedTxt} • ${updatedTxt}`;
+    statusEl.textContent = `Showing ${shown.length} below assessment${tagStr}${scannedTxt} • ${updatedTxt}`;
 
     for (const l of shown) {
         if (l.lat === null || l.lat === undefined || l.lon === null || l.lon === undefined) continue;
@@ -784,6 +893,23 @@ document.querySelectorAll('#listings-seg button').forEach((btn) => {
     });
 });
 
+document.getElementById('price-min').addEventListener('input', (e) => {
+    const val = Number(e.target.value);
+    listingPriceMin = Math.min(val, listingPriceMax);
+    e.target.value = String(listingPriceMin);
+    updatePriceSliderUI();
+    renderListings();
+});
+
+document.getElementById('price-max').addEventListener('input', (e) => {
+    const val = Number(e.target.value);
+    listingPriceMax = Math.max(val, listingPriceMin);
+    e.target.value = String(listingPriceMax);
+    updatePriceSliderUI();
+    renderListings();
+});
+
+updatePriceSliderUI();
 renderListings();
 
 document.querySelectorAll('#metric-seg button').forEach((btn) => {
